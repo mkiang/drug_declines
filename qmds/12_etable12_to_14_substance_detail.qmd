@@ -1,0 +1,191 @@
+---
+title: "eTable: Substance-Specific Contributions"
+params:
+  year_j: 2018
+  etable_num: "12"
+format:
+  html:
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+## Rendering
+
+<!--
+Rendered automatically by ../_quarto_param_qmds.sh (pre-render hook in _quarto.yml).
+Manual render commands (run from project root):
+
+  quarto render qmds/12_etable12_to_14_substance_detail.qmd -P year_j:2018 -P etable_num:12 -o 12_etable12_substance_detail_2018.html
+  quarto render qmds/12_etable12_to_14_substance_detail.qmd -P year_j:2023 -P etable_num:13 -o 12_etable13_substance_detail_2023.html
+  quarto render qmds/12_etable12_to_14_substance_detail.qmd -P year_j:2024 -P etable_num:14 -o 12_etable14_substance_detail_2024.html
+-->
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+source(here::here("code", "utils.R"))
+
+YR <- params$year_j
+ETABLE <- params$etable_num
+PERIOD <- sprintf("%d-%d", YR - 1, YR)
+```
+
+**eTable `r ETABLE`.** Substance-specific mortality rate contributions to year-over-year changes in the age-standardized drug overdose mortality rate (per 100,000), by race/ethnicity, `r PERIOD`, United States.
+
+```{r}
+#| label: etable-substance-detail
+
+decomp_summary <- readRDS(here::here("data", "decomposition_summary.RDS"))
+race_sub <- decomp_summary$race_substance
+nat_sub  <- decomp_summary$substance_contributions
+rm(decomp_summary)
+
+RACE_ORDER <- c("all", "hispanic", "nhaian", "nhapi", "nhb", "nhw")
+RACE_COL_LABELS <- c(
+    "all"      = "Total\npopulation",
+    "hispanic" = "Hispanic",
+    "nhaian"   = "NH AIAN",
+    "nhapi"    = "NH API",
+    "nhb"      = "NH Black",
+    "nhw"      = "NH White"
+)
+
+SUBSTANCE_ORDER <- c(
+    "fentanyl_alone", "fentanyl_cocaine", "fentanyl_meth",
+    "fentanyl_heroin", "fentanyl_benzo", "fentanyl_prescription",
+    "fentanyl_involved",
+    "cocaine_alone", "meth_alone", "heroin_alone",
+    "prescription_alone", "methadone_alone", "benzo_alone",
+    "other_narcotic_alone", "unspecified_alone", "other_drug_known", "other_drug_unspecified"
+)
+
+SUBSTANCE_LABELS <- c(
+    "fentanyl_alone"        = "Fentanyl alone",
+    "fentanyl_cocaine"      = "Fentanyl + cocaine",
+    "fentanyl_meth"         = "Fentanyl + methamphetamine",
+    "fentanyl_heroin"       = "Fentanyl + heroin",
+    "fentanyl_benzo"        = "Fentanyl + benzodiazepine",
+    "fentanyl_prescription" = "Fentanyl + prescription opioid",
+    "fentanyl_involved"     = "Other fentanyl-involved",
+    "cocaine_alone"         = "Cocaine alone",
+    "meth_alone"            = "Methamphetamine alone",
+    "heroin_alone"          = "Heroin alone",
+    "prescription_alone"    = "Prescription opioid alone",
+    "methadone_alone"       = "Methadone alone",
+    "benzo_alone"           = "Benzodiazepine alone",
+    "other_narcotic_alone"  = "Other narcotic alone",
+    "unspecified_alone"     = "Unspecified drug alone",
+    "other_drug_known"       = "Other drug combination (known)",
+    "other_drug_unspecified"  = "Other drug combination (unspecified)"
+)
+
+FENT_GROUP <- c(
+    "fentanyl_alone", "fentanyl_cocaine", "fentanyl_meth",
+    "fentanyl_heroin", "fentanyl_benzo", "fentanyl_prescription",
+    "fentanyl_involved"
+)
+
+fmt_val <- function(val, lo, hi) {
+    sprintf("%0.2f (%0.2f to %0.2f)", val, lo, hi)
+}
+
+## National data
+nat_yr <- nat_sub |>
+    dplyr::filter(year_j == YR, state_abb == "US") |>
+    dplyr::transmute(
+        race_eth = "all",
+        death_type,
+        formatted = fmt_val(contribution, contribution_lower, contribution_upper)
+    )
+
+## Race-specific data
+race_yr <- race_sub |>
+    dplyr::filter(year_j == YR) |>
+    dplyr::transmute(
+        race_eth,
+        death_type,
+        formatted = fmt_val(contribution, contribution_lower, contribution_upper)
+    )
+
+## Combine and pivot
+tbl_long <- dplyr::bind_rows(nat_yr, race_yr) |>
+    dplyr::filter(death_type %in% SUBSTANCE_ORDER) |>
+    dplyr::mutate(
+        substance = factor(SUBSTANCE_LABELS[death_type], levels = SUBSTANCE_LABELS),
+        race_eth = factor(race_eth, levels = RACE_ORDER)
+    ) |>
+    dplyr::select(substance, race_eth, formatted)
+
+tbl_wide <- tbl_long |>
+    tidyr::pivot_wider(
+        names_from = race_eth,
+        values_from = formatted
+    ) |>
+    dplyr::arrange(substance) |>
+    dplyr::select(substance, all_of(RACE_ORDER))
+
+## Identify fentanyl vs non-fentanyl vs unspecified rows for grouping
+fent_labels <- SUBSTANCE_LABELS[FENT_GROUP]
+UNSPEC_GROUP <- c("unspecified_alone", "other_drug_unspecified")
+unspec_labels <- SUBSTANCE_LABELS[UNSPEC_GROUP]
+
+## Save CSV/XLSX with output filename matching the -o flag in _quarto_param_qmds.sh
+out_stem <- sprintf("12_etable%s_substance_detail_%d", ETABLE, YR)
+tbl_wide |>
+    dplyr::rename(
+        "Substance category" = substance,
+        "Total population"   = all,
+        "Hispanic"           = hispanic,
+        "NH AIAN"            = nhaian,
+        "NH API"             = nhapi,
+        "NH Black"           = nhb,
+        "NH White"           = nhw
+    ) |>
+    save_table(out_stem)
+
+tbl_wide |>
+    gt::gt() |>
+    gt::cols_label(
+        substance = "Substance category",
+        all      = RACE_COL_LABELS["all"],
+        hispanic = RACE_COL_LABELS["hispanic"],
+        nhaian   = RACE_COL_LABELS["nhaian"],
+        nhapi    = RACE_COL_LABELS["nhapi"],
+        nhb      = RACE_COL_LABELS["nhb"],
+        nhw      = RACE_COL_LABELS["nhw"]
+    ) |>
+    gt::tab_row_group(
+        label = "Fentanyl-involved",
+        rows = substance %in% fent_labels
+    ) |>
+    gt::tab_row_group(
+        label = "Non-fentanyl-involved",
+        rows = !(substance %in% c(fent_labels, unspec_labels))
+    ) |>
+    gt::tab_row_group(
+        label = "Unspecified",
+        rows = substance %in% unspec_labels
+    ) |>
+    gt::row_group_order(groups = c("Fentanyl-involved", "Non-fentanyl-involved", "Unspecified")) |>
+    gt::cols_align(align = "right", columns = -substance) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "x-small"),
+        locations = gt::cells_body(columns = -substance)
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_column_labels()
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body(columns = substance)
+    )
+```
+
+Values represent the mortality rate component of the Kitagawa decomposition (per 100,000). 95% UI = 95% uncertainty interval from 10,000 Monte Carlo simulations. Age-standardized to the 2000 US standard population. Negative values indicate mortality declines. NH = Non-Hispanic; AIAN = American Indian or Alaska Native; API = Asian or Pacific Islander; Rx = prescription. "Total population" reflects the national age-standardized mortality rate decomposed by state. Race/ethnicity-specific columns reflect each group's own age-standardized mortality rate decomposed by state using race-specific population shares. Substance categories are mutually exclusive.

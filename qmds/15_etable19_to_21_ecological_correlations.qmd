@@ -1,0 +1,118 @@
+---
+title: "eTables 19-21: Ecological Correlations"
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+source(here::here("code", "utils.R"))
+```
+
+```{r}
+#| label: helpers
+
+msr <- readRDS(here::here("data", "ecological_correlations_msr_adjusted.RDS"))
+
+PERIOD_LABELS <- c("2018" = "2017-2018", "2023" = "2022-2023", "2024" = "2023-2024")
+
+FENT_LABELS <- c(
+    "total" = "All drug deaths",
+    "fentanyl-involved" = "Fentanyl-involved",
+    "non-fentanyl" = "Non-fentanyl",
+    "unspecified" = "Unspecified"
+)
+
+fmt_p <- function(p) {
+    dplyr::case_when(
+        is.na(p) ~ "\u2014",
+        p < 0.001 ~ "< .001",
+        .default = sub("^0\\.", ".", sprintf("%0.3f", p))
+    )
+}
+
+build_corr_table <- function(data) {
+    data |>
+        dplyr::mutate(
+            fent_label = FENT_LABELS[fentanyl_involved],
+            period = PERIOD_LABELS[as.character(year_j)],
+            rho_fmt = sprintf("%0.2f", rho_weighted),
+            msr_p_fmt = fmt_p(msr_pval_weighted),
+            fdr_q_fmt = fmt_p(fdr_q_weighted)
+        ) |>
+        dplyr::arrange(year_j, fentanyl_involved) |>
+        dplyr::transmute(
+            period, fent_label,
+            rho_fmt, msr_p_fmt, fdr_q_fmt
+        ) |>
+        gt::gt(groupname_col = "period") |>
+        gt::cols_label(
+            fent_label = "Substance",
+            rho_fmt = gt::md("&rho;<sub>s</sub>"),
+            msr_p_fmt = gt::md("MSR *P*"),
+            fdr_q_fmt = gt::md("FDR *q*")
+        ) |>
+        gt::cols_align(align = "right",
+            columns = c(rho_fmt, msr_p_fmt, fdr_q_fmt)) |>
+        gt::tab_style(
+            style = gt::cell_text(size = "small"),
+            locations = gt::cells_body()
+        ) |>
+        gt::tab_style(
+            style = gt::cell_text(size = "small"),
+            locations = gt::cells_column_labels()
+        )
+}
+
+# Combined display tibble for CSV/XLSX export — one row per (analysis x period x substance)
+msr |>
+    dplyr::mutate(
+        analysis_label = dplyr::case_when(
+            analysis == "Fentanyl market duration" ~ "Fentanyl market duration (eTable 19)",
+            analysis == "Geographic" & measure == "Longitude" ~ "Longitude (eTable 20)",
+            analysis == "Geographic" & measure == "Latitude" ~ "Latitude (eTable 21)",
+            .default = NA_character_
+        ),
+        fent_label = FENT_LABELS[fentanyl_involved],
+        period = PERIOD_LABELS[as.character(year_j)],
+        rho_fmt = sprintf("%0.2f", rho_weighted),
+        msr_p_fmt = fmt_p(msr_pval_weighted),
+        fdr_q_fmt = fmt_p(fdr_q_weighted)
+    ) |>
+    dplyr::filter(!is.na(analysis_label)) |>
+    dplyr::arrange(analysis_label, year_j, fentanyl_involved) |>
+    dplyr::transmute(
+        "Analysis" = analysis_label,
+        "Period" = period,
+        "Substance" = fent_label,
+        "rho_s" = rho_fmt,
+        "MSR P" = msr_p_fmt,
+        "FDR q" = fdr_q_fmt
+    ) |>
+    save_table()
+```
+
+**eTable 19.** Population-weighted Spearman correlation between fentanyl market duration and year-over-year change in the age-standardized drug overdose mortality rate, United States.
+
+```{r}
+#| label: etable-s18
+msr |> dplyr::filter(analysis == "Fentanyl market duration") |> build_corr_table()
+```
+
+**eTable 20.** Population-weighted Spearman correlation between longitude of the state center of population and year-over-year change in the age-standardized drug overdose mortality rate, United States.
+
+```{r}
+#| label: etable-s19
+msr |> dplyr::filter(analysis == "Geographic", measure == "Longitude") |> build_corr_table()
+```
+
+**eTable 21.** Population-weighted Spearman correlation between latitude of the state center of population and year-over-year change in the age-standardized drug overdose mortality rate, United States.
+
+```{r}
+#| label: etable-s20
+msr |> dplyr::filter(analysis == "Geographic", measure == "Latitude") |> build_corr_table()
+```
+
+Population-weighted Spearman rank correlations between state-level covariates and year-over-year changes in the age-standardized drug overdose mortality rate. MSR P = Moran spectral randomization P value (100,000 spatially-constrained permutations), robust to spatial autocorrelation among neighboring states (k = 5 nearest-neighbor weights, row-standardized). State coordinates are the 2020 Census centers of population, the population-weighted mean of block centroids; neighbors are ranked by great-circle distance. FDR q = Benjamini-Hochberg false discovery rate q-value across all 36 tests.

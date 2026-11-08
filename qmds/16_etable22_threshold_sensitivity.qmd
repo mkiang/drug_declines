@@ -1,0 +1,138 @@
+---
+title: "eTable 22: Threshold sensitivity for fentanyl market duration correlations"
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+source(here::here("code", "utils.R"))
+```
+
+```{r}
+#| label: helpers
+
+corr <- readRDS(here::here("data", "fentanyl_exposure_delta_rate_correlations.RDS"))
+
+FENT_LABELS <- c(
+    "total" = "All drug deaths",
+    "fentanyl-involved" = "Fentanyl-involved",
+    "non-fentanyl" = "Non-fentanyl",
+    "unspecified" = "Unspecified"
+)
+
+THRESH_LABELS <- c(
+    "2.5" = "2.5 per 100,000",
+    "5"   = "5 per 100,000 (primary)",
+    "10"  = "10 per 100,000"
+)
+
+fmt_p <- function(p) {
+    dplyr::case_when(
+        is.na(p) ~ "—",
+        p < 0.001 ~ "< .001",
+        .default = sub("^0\\.", ".", sprintf("%0.3f", p))
+    )
+}
+```
+
+**eTable 22.** Sensitivity of fentanyl market duration correlations to alternative thresholds. Population-weighted Spearman correlation between fentanyl market duration (years since the state-level fentanyl-involved age-standardized mortality rate first exceeded the threshold) and the year-over-year change in the age-standardized drug overdose mortality rate, by substance involvement and decline period, at three thresholds.
+
+```{r}
+#| label: etable-s20
+
+s20_wide <- corr |>
+    dplyr::mutate(
+        fent_label = factor(
+            FENT_LABELS[fentanyl_involved],
+            levels = FENT_LABELS
+        ),
+        period_label = factor(
+            period_label,
+            levels = c("2017-2018", "2022-2023", "2023-2024")
+        ),
+        rho_fmt = sprintf("%0.2f", w_spearman_rho),
+        msr_p_fmt = fmt_p(w_msr_pval),
+        n_label = sprintf("%d", n_states),
+        thresh_key = sprintf("t%s", gsub("\\.", "p", as.character(threshold)))
+    ) |>
+    dplyr::arrange(period_label, fent_label, threshold) |>
+    dplyr::select(period_label, fent_label, thresh_key, n_label, rho_fmt, msr_p_fmt) |>
+    tidyr::pivot_wider(
+        names_from = thresh_key,
+        values_from = c(n_label, rho_fmt, msr_p_fmt),
+        names_glue = "{thresh_key}_{.value}"
+    ) |>
+    dplyr::select(
+        period_label, fent_label,
+        t2p5_n_label, t2p5_rho_fmt, t2p5_msr_p_fmt,
+        t5_n_label,   t5_rho_fmt,   t5_msr_p_fmt,
+        t10_n_label,  t10_rho_fmt,  t10_msr_p_fmt
+    )
+
+s20_wide |>
+    dplyr::rename(
+        "Period"                          = period_label,
+        "Substance"                       = fent_label,
+        "n (2.5 per 100,000)"             = t2p5_n_label,
+        "rho_s (2.5 per 100,000)"         = t2p5_rho_fmt,
+        "MSR P (2.5 per 100,000)"         = t2p5_msr_p_fmt,
+        "n (5 per 100,000, primary)"      = t5_n_label,
+        "rho_s (5 per 100,000, primary)"  = t5_rho_fmt,
+        "MSR P (5 per 100,000, primary)"  = t5_msr_p_fmt,
+        "n (10 per 100,000)"              = t10_n_label,
+        "rho_s (10 per 100,000)"          = t10_rho_fmt,
+        "MSR P (10 per 100,000)"          = t10_msr_p_fmt
+    ) |>
+    save_table()
+
+s20_wide |>
+    gt::gt() |>
+    gt::cols_label(
+        period_label = "Period",
+        fent_label = "Substance",
+        t2p5_n_label = "n",
+        t2p5_rho_fmt = gt::md("&rho;<sub>s</sub>"),
+        t2p5_msr_p_fmt = gt::md("MSR *P*"),
+        t5_n_label = "n",
+        t5_rho_fmt = gt::md("&rho;<sub>s</sub>"),
+        t5_msr_p_fmt = gt::md("MSR *P*"),
+        t10_n_label = "n",
+        t10_rho_fmt = gt::md("&rho;<sub>s</sub>"),
+        t10_msr_p_fmt = gt::md("MSR *P*")
+    ) |>
+    gt::tab_spanner(
+        label = THRESH_LABELS[["2.5"]],
+        columns = c(t2p5_n_label, t2p5_rho_fmt, t2p5_msr_p_fmt)
+    ) |>
+    gt::tab_spanner(
+        label = THRESH_LABELS[["5"]],
+        columns = c(t5_n_label, t5_rho_fmt, t5_msr_p_fmt)
+    ) |>
+    gt::tab_spanner(
+        label = THRESH_LABELS[["10"]],
+        columns = c(t10_n_label, t10_rho_fmt, t10_msr_p_fmt)
+    ) |>
+    gt::cols_align(
+        align = "right",
+        columns = c(
+            t2p5_n_label, t2p5_rho_fmt, t2p5_msr_p_fmt,
+            t5_n_label,   t5_rho_fmt,   t5_msr_p_fmt,
+            t10_n_label,  t10_rho_fmt,  t10_msr_p_fmt
+        )
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body()
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_column_labels()
+    )
+```
+
+Population-weighted Spearman rank correlations between fentanyl market duration and year-over-year changes in the age-standardized drug overdose mortality rate, computed at three thresholds for declaring a state to have entered the fentanyl era. n = number of jurisdictions that reached the threshold by the period start. MSR P = Moran spectral randomization P value (100,000 spatially-constrained permutations, k = 5 nearest-neighbor spatial weights). MSR P values reported here are unadjusted; the primary inference set (threshold = 5 per 100,000) is reported with Benjamini-Hochberg false discovery rate q-values in eTables 19-21. Alternative-threshold MSR P values are not included in the primary BH-FDR family because they are robustness checks for the primary inference rather than additions to it. Results are qualitatively similar across thresholds. Both 2023-2024 correlations are strongest at the primary threshold of 5 per 100,000 (all drug deaths -0.67, -0.84, -0.73; fentanyl-involved -0.70, -0.87, -0.79 at 2.5, 5, and 10 per 100,000). Two coefficients change sign across thresholds -- 2023-2024 non-fentanyl and 2022-2023 unspecified -- but both are near zero at every threshold and neither is distinguishable from zero, so their sign carries no interpretation.
+
+

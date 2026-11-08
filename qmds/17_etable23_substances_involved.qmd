@@ -1,0 +1,220 @@
+---
+title: "eTable 23: Substances involved in drug deaths, 1999-2024"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(error = FALSE)
+knitr::opts_chunk$set(message = FALSE)
+knitr::opts_chunk$set(warning = FALSE)
+```
+
+```{r}
+## Imports ----
+library(here)
+library(tidyverse)
+library(duckdb)
+library(gt)
+source(here::here("code", "utils.R"))
+
+## Data ----
+parquet_glob <- here::here("data_private", "mcod_processed", "*.parquet")
+con <- duckdb::dbConnect(duckdb::duckdb(), read_only = TRUE)
+drug_deaths <- dplyr::tbl(con, sprintf("read_parquet('%s')", parquet_glob)) |>
+    dplyr::filter(as.numeric(state_fips) <= 56,
+           drug_death == 1,
+           !is.na(race_eth),
+           !is.na(age_group)) |>
+    dplyr::select(
+        year,
+        state_abb,
+        ends_with("_present"),
+        f_records_all
+    ) |>
+    dplyr::collect()
+duckdb::dbDisconnect(con, shutdown = TRUE)
+```
+
+```{r}
+drug_combos <- drug_deaths |> 
+    dplyr::select(-year, -f_records_all, -state_abb) |> 
+    dplyr::group_by(dplyr::across(dplyr::everything())) |> 
+    dplyr::summarize(n = dplyr::n()) |> 
+    dplyr::ungroup() |> 
+    dplyr::mutate(prop = n / sum(n)) |> 
+    dplyr::arrange(dplyr::desc(n)) |> 
+    dplyr::mutate(cume_n = cumsum(n), cume_prop = cumsum(prop)) |>
+    tibble::rowid_to_column() |>
+    tidyr::pivot_longer(cols = ends_with("present"), names_to = "substance") |>
+    dplyr::mutate(substance = gsub("\\_present", "", substance)) |>
+    dplyr::group_by(rowid) |> 
+    dplyr::filter(value == 1) |> 
+    dplyr::arrange(substance, .by_group = TRUE) |> 
+    dplyr::summarize(n = dplyr::first(n),
+              prop = dplyr::first(prop), 
+              cume_n = dplyr::first(cume_n), 
+              cume_prop = dplyr::first(cume_prop), 
+              substance = paste(substance, collapse = ", ")) |> 
+    dplyr::transmute(n = prettyNum(n, big.mark = ","), 
+              cume_n = prettyNum(cume_n, big.mark = ","), 
+              prop = sprintf("%0.3f", round(prop, 3)), 
+              cume_prop = sprintf("%0.3f", round(cume_prop, 3)), 
+              substance)
+
+drug_combos <- drug_combos |> dplyr::mutate(
+    unspecified_drug = dplyr::if_else(grepl("unspecified_drug", substance), 1, 0),
+    fentanyl = dplyr::if_else(grepl("fentanyl", substance), 1, 0),
+    ## Anchored so methadone does not register as methamphetamine
+    meth = dplyr::if_else(grepl("(^|, )meth($|,)", substance), 1, 0),
+    cocaine = dplyr::if_else(grepl("cocaine", substance), 1, 0),
+    prescription_opioid = dplyr::if_else(grepl("prescription_opioid", substance), 1, 0),
+    heroin = dplyr::if_else(grepl("heroin", substance), 1, 0),
+    methadone = dplyr::if_else(grepl("methadone", substance), 1, 0),
+    other_narcotic = dplyr::if_else(grepl("other_narcotic", substance), 1, 0),
+    benzo = dplyr::if_else(grepl("benzo", substance), 1, 0)
+)
+```
+
+```{r}
+COLS_OF_INTEREST <- c("unspecified_drug", "fentanyl", "meth", "cocaine",
+                "prescription_opioid", "heroin", "methadone",
+                "other_narcotic", "benzo")
+
+print_tbl <- drug_combos |>
+    dplyr::slice_head(n = 20) |>
+    dplyr::mutate(
+        n_prop = sprintf("%s (%s)", n, prop),
+        cume_n = sprintf("%s (%s)", cume_n, cume_prop),
+    ) |>
+    dplyr::select(substance, n_prop, cume_n, dplyr::all_of(COLS_OF_INTEREST)) 
+
+print_tbl <- print_tbl |>
+    dplyr::mutate(description = dplyr::case_when(
+        substance == "unspecified_drug" ~ "Unspecified drug alone (T50.9)", 
+        substance == "fentanyl" ~ "Fentanyl alone (T40.4)", 
+        substance == "meth" ~ "Methamphetamine alone (T43.6)", 
+        substance == "cocaine" ~ "Cocaine alone (T40.5)",
+        substance == "prescription_opioid" ~ "Prescription opioid (T40.2)",
+        substance == "cocaine, fentanyl" ~ "Fentanyl and cocaine",
+        substance == "fentanyl, unspecified_drug" ~ "Fentanyl and unspecified", 
+        substance == "heroin" ~ "Heroin alone (T40.1)",
+        substance == "fentanyl, meth" ~ "Fentanyl and methamphetamine", 
+        substance == "prescription_opioid, unspecified_drug" ~ "Prescription opioid and unspecified",
+        substance == "methadone" ~ "Methadone alone (T40.3)",
+        substance == "fentanyl, meth, unspecified_drug" ~ "Fentanyl, methamphetamine, and unspecified drug",
+        substance == "meth, unspecified_drug" ~ "Methamphetamine and unspecified",
+        substance == "other_narcotic" ~ "Other narcotic alone (T40.6)", 
+        substance == "cocaine, fentanyl, unspecified_drug" ~ "Cocaine, fentanyl, and unspecified",
+        substance == "fentanyl, heroin" ~ "Fentanyl and heroin",
+        substance == "cocaine, unspecified_drug" ~ "Cocaine and unspecified",
+        substance == "psychotropic" ~ "Psychotropic alone (T43.0-T43.5, T43.7-T43.9)", 
+        substance == "psychotropic, unspecified_drug" ~ "Psychotropic and unspecified",
+        substance == "heroin, unspecified_drug" ~ "Heroin and unspecified",
+        .default = "ADD LABEL"
+    ), 
+    .before = 1) |>
+    dplyr::select(-substance)
+
+SUBSTANCE_LABELS <- c(
+    unspecified_drug = "Unspecified (T50.9)",
+    fentanyl = "Fentanyl (T40.4)",
+    meth = "Methamphetamine (T43.6)",
+    cocaine = "Cocaine (T40.5)",
+    prescription_opioid = "Prescription opioid (T40.2)",
+    heroin = "Heroin (T40.1)",
+    methadone = "Methadone (T40.3)",
+    other_narcotic = "Other narcotic (T40.6)",
+    benzo = "Benzodiazepine (T42.4)"
+)
+
+print_tbl |>
+    dplyr::rename(
+        "Drug grouping" = description,
+        "N deaths involved (proportion)" = n_prop,
+        "Cumulative number of deaths (proportion)" = cume_n
+    ) |>
+    dplyr::rename_with(\(x) unname(SUBSTANCE_LABELS[x]), .cols = dplyr::all_of(COLS_OF_INTEREST)) |>
+    save_table()
+
+print_tbl <- print_tbl |>
+    gt::gt() |> 
+    gt::tab_style(
+        style = gt::css(
+            "writing-mode" = "vertical-rl",
+            "transform"    = "rotate(180deg)",
+            "white-space"  = "nowrap",
+            "height"       = "200px",
+            "text-align"   = "left"
+        ),
+        locations = gt::cells_column_labels(columns = dplyr::all_of(COLS_OF_INTEREST))
+    )
+
+for (col in COLS_OF_INTEREST) {
+  print_tbl <- print_tbl |>
+    gt::tab_style(
+      style = list(gt::cell_fill(color = "black"), gt::cell_text(color = "black")),
+      locations = gt::cells_body(
+        columns = dplyr::all_of(col),
+        rows = .data[[col]] == 1
+      )
+    ) |>
+    gt::tab_style(
+      style = list(gt::cell_fill(color = "white"), gt::cell_text(color = "white")),
+      locations = gt::cells_body(
+        columns = dplyr::all_of(col),
+        rows = .data[[col]] == 0
+      )
+    )
+}
+
+print_tbl |>
+    gt::tab_footnote(
+        footnote = "In the analysis, fentanyl and methamphetamine is collapsed with fentanyl, methamphetamine, and unspecified.",
+        locations = gt::cells_body(
+            columns = description,
+            rows = description %in% c(
+                "Fentanyl and methamphetamine",
+                "Fentanyl, methamphetamine, and unspecified drug"
+            )
+        )
+    ) |>
+    gt::tab_footnote(
+        footnote = 'In the analysis, this counts as "fentanyl-involved".',
+        locations = gt::cells_body(
+            columns = description,
+            rows = description == "Fentanyl and unspecified"
+        )
+    ) |>
+    gt::tab_footnote(
+        footnote = "In the analysis, fentanyl and cocaine is collapsed with fentanyl, cocaine, and unspecified.",
+        locations = gt::cells_body(
+            columns = description,
+            rows = description %in% c(
+                "Fentanyl and cocaine",
+                "Cocaine, fentanyl, and unspecified"
+            )
+        )
+    ) |>
+    gt::tab_footnote(
+        footnote = "For parsimony, psychotropics were not included as an analytic drug category.",
+        locations = gt::cells_body(
+            columns = description,
+            rows = description %in% c(
+                "Psychotropic alone (T43.0-T43.5, T43.7-T43.9)",
+                "Psychotropic and unspecified"
+            )
+        )
+    ) |>
+    gt::cols_label(
+        description = "Drug grouping",
+        n_prop = "N deaths involved (proportion)",
+        cume_n = "Cumulative number of deaths (proportion)",
+        .list = as.list(SUBSTANCE_LABELS)
+    ) |>
+    gt::tab_spanner(
+        label = "Specific substance",
+        columns = c(unspecified_drug, fentanyl, meth, cocaine, prescription_opioid, heroin, methadone, other_narcotic, benzo)
+    )
+```
+
+The 20 most common drug combinations recorded on death certificates, 1999-2024. Counts are drawn from the analytic sample of `r prettyNum(nrow(drug_deaths), big.mark = ",")` drug overdose deaths, which excludes records with missing race and ethnicity or missing age, so proportions here reconcile with the sample size reported throughout. Shaded cells mark the substances present in each combination.
+

@@ -1,0 +1,71 @@
+---
+title: "eTable 3: Non-Hispanic White Age-Standardized Drug Overdose Mortality Rates"
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+
+source(here::here("code", "utils.R"))
+
+temp_x <- readRDS(
+  here::here("data_private", "age_standardized_rates.RDS")
+) |>
+  categorize_race() |>
+  categorize_sex() |>
+  categorize_death() |>
+  categorize_fentanyl_involved()
+
+age_std_df <- temp_x |>
+  dplyr::filter(measure == "age_std_rate") |>
+  dplyr::rename(std_rate = value) |>
+  dplyr::select(-measure)
+
+rm(temp_x)
+```
+
+**eTable 3.** Age-standardized drug overdose mortality rates, number of deaths, and population among the non-Hispanic White population, United States, 1999-2024.
+
+```{r}
+#| label: etable-nhw-rates
+
+display_df <- age_std_df |>
+  dplyr::filter(
+    race_eth == "nhw",
+    sex == "all",
+    state_abb == "US",
+    death_type == "all_drugs"
+  ) |>
+  dplyr::transmute(
+    Year = year,
+    n_deaths_str = prettyNum(n_deaths, big.mark = ","),
+    population_str = prettyNum(population, big.mark = ","),
+    rate_ci = sprintf("%0.2f (%0.2f to %0.2f)",
+      round(std_rate * 100000, 2),
+      round(p025 * 100000, 2),
+      round(p975 * 100000, 2))
+  )
+
+display_df |>
+  dplyr::rename(
+    "Deaths (N)" = n_deaths_str,
+    "Population (N)" = population_str,
+    "Age-standardized mortality rate (95% UI; per 100,000)" = rate_ci
+  ) |>
+  save_table()
+
+display_df |>
+  gt::gt() |>
+  gt::cols_label(
+    n_deaths_str = "Deaths (N)",
+    population_str = "Population (N)",
+    rate_ci = gt::md("Age-standardized mortality rate<br>(95% UI; per 100,000)")
+  ) |>
+  gt::cols_align(align = "right", columns = -Year) |>
+  gt::cols_align(align = "center", columns = Year)
+```
+
+Table notes: Age-standardized to the 2000 US standard population. 95% UI = 95% uncertainty interval from 10,000 Monte Carlo simulations with negative binomial overdispersion.

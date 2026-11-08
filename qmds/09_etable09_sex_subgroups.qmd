@@ -1,0 +1,120 @@
+---
+title: "eTable 9: Mortality Rate Contributions by Sex and Race/Ethnicity"
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+source(here::here("code", "utils.R"))
+```
+
+**eTable 9.** Mortality rate contributions to year-over-year changes in the age-standardized drug overdose mortality rate (per 100,000), by sex and race/ethnicity, United States.
+
+```{r}
+#| label: etable-s8
+
+csv_data <- readr::read_csv(
+  here::here("output", "efig01_sex_race_deltas.csv"),
+  show_col_types = FALSE
+)
+
+RACE_ORDER <- c(
+  "Total population",
+  "Hispanic",
+  "Non-Hispanic American Indian\nor Alaska Native",
+  "Non-Hispanic Asian\nor Pacific Islander",
+  "Non-Hispanic Black",
+  "Non-Hispanic White"
+)
+RACE_LABELS <- c(
+  "Total population"                                  = "Total population",
+  "Hispanic"                                          = "Hispanic",
+  "Non-Hispanic American Indian\nor Alaska Native"    = "Non-Hispanic American Indian or Alaska Native",
+  "Non-Hispanic Asian\nor Pacific Islander"           = "Non-Hispanic Asian or Pacific Islander",
+  "Non-Hispanic Black"                                = "Non-Hispanic Black",
+  "Non-Hispanic White"                                = "Non-Hispanic White"
+)
+
+PERIOD_LABELS <- c(
+  "2017-\n2018" = "2017-2018",
+  "2022-\n2023" = "2022-2023",
+  "2023-\n2024" = "2023-2024"
+)
+
+tbl_data <- csv_data |>
+  dplyr::filter(sex %in% c("Female", "Male")) |>
+  dplyr::mutate(
+    race_label = factor(
+      RACE_LABELS[race_abbr],
+      levels = RACE_LABELS
+    ),
+    period_clean = PERIOD_LABELS[as.character(period)],
+    formatted = sprintf(
+      "%0.2f (%0.2f to %0.2f)",
+      contribution, contribution_lower, contribution_upper
+    )
+  ) |>
+  dplyr::mutate(
+    col_name = paste0(
+      tolower(sex), "_",
+      gsub("-", "_", period_clean)
+    )
+  ) |>
+  dplyr::select(race_label, col_name, formatted) |>
+  tidyr::pivot_wider(
+    names_from = col_name,
+    values_from = formatted
+  ) |>
+  dplyr::arrange(race_label)
+
+col_order <- c("race_label",
+  "female_2017_2018", "male_2017_2018",
+  "female_2022_2023", "male_2022_2023",
+  "female_2023_2024", "male_2023_2024"
+)
+tbl_data <- tbl_data |> dplyr::select(dplyr::all_of(col_order))
+
+tbl_data |>
+  dplyr::rename(
+    "Race/Ethnicity"        = race_label,
+    "Female (2017-2018)"    = female_2017_2018,
+    "Male (2017-2018)"      = male_2017_2018,
+    "Female (2022-2023)"    = female_2022_2023,
+    "Male (2022-2023)"      = male_2022_2023,
+    "Female (2023-2024)"    = female_2023_2024,
+    "Male (2023-2024)"      = male_2023_2024
+  ) |>
+  save_table()
+
+tbl_data |>
+  gt::gt() |>
+  gt::cols_label(
+    race_label = "Race/Ethnicity",
+    female_2017_2018 = "Female",
+    male_2017_2018 = "Male",
+    female_2022_2023 = "Female",
+    male_2022_2023 = "Male",
+    female_2023_2024 = "Female",
+    male_2023_2024 = "Male"
+  ) |>
+  gt::tab_spanner("2017-2018",
+    columns = c(female_2017_2018, male_2017_2018)) |>
+  gt::tab_spanner("2022-2023",
+    columns = c(female_2022_2023, male_2022_2023)) |>
+  gt::tab_spanner("2023-2024",
+    columns = c(female_2023_2024, male_2023_2024)) |>
+  gt::cols_align(align = "right", columns = -race_label) |>
+  gt::tab_style(
+    style = gt::cell_text(size = "small"),
+    locations = gt::cells_body(columns = -race_label)
+  ) |>
+  gt::tab_style(
+    style = gt::cell_text(size = "small"),
+    locations = gt::cells_column_labels()
+  )
+```
+
+Values represent the mortality rate component of the Kitagawa decomposition (per 100,000). 95% UI = 95% uncertainty interval from 10,000 Monte Carlo simulations. Age-standardized to the 2000 US standard population. Negative values indicate mortality declines. For the total population row, contributions reflect the national age-standardized mortality rate decomposed by state. For race/ethnicity-specific rows, contributions reflect each group's own age-standardized mortality rate decomposed by state using race-specific population shares.

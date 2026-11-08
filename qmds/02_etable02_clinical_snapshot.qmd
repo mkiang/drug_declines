@@ -1,0 +1,117 @@
+---
+title: "eTable 2: Drug Overdose Mortality by Race/Ethnicity"
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+
+source(here::here("code", "utils.R"))
+```
+
+**eTable 2.** Drug overdose mortality by race/ethnicity after the 2023-2024 decline.
+
+```{r}
+#| label: table1-clinical-snapshot
+
+temp_snapshot <- readRDS(here::here("data_private", "age_standardized_rates.RDS")) |>
+    categorize_race() |> categorize_sex() |> categorize_death() |>
+    categorize_fentanyl_involved()
+
+rates_all <- temp_snapshot |>
+    dplyr::filter(measure == "age_std_rate", state_abb == "US", sex == "all",
+                  race_eth %in% c("all", "nhaian", "nhb", "nhw", "hispanic", "nhapi"),
+                  death_type == "all_drugs") |>
+    dplyr::transmute(year, race_eth,
+        rate = value * 100000, lower = p025 * 100000, upper = p975 * 100000)
+
+r2024 <- rates_all |> dplyr::filter(year == 2024)
+peaks <- rates_all |>
+    dplyr::group_by(race_eth) |>
+    dplyr::slice_max(rate, n = 1) |>
+    dplyr::ungroup()
+
+analytic_snap <- readRDS(here::here("data_private", "analytic_data.RDS"))
+get_fent_pct <- function(yr, race_code) {
+    d <- analytic_snap |>
+        dplyr::filter(sex == "all", race_eth == race_code, year == yr,
+                      death_type %in% c("all_drugs", "all_fentanyl")) |>
+        dplyr::group_by(death_type) |>
+        dplyr::summarize(n = sum(n_deaths), .groups = "drop")
+    sprintf("%0.0f", d$n[d$death_type == "all_fentanyl"] / d$n[d$death_type == "all_drugs"] * 100)
+}
+
+equity_data <- readRDS(here::here("data", "equity_metrics.RDS"))
+rr <- equity_data$rate_ratios |>
+    dplyr::filter(year == 2024, race_eth %in% c("nhaian", "nhb", "nhw", "hispanic", "nhapi"))
+
+decomp <- readRDS(here::here("data", "decomposition_summary.RDS"))
+race_substance <- decomp$race_substance
+
+dominant <- race_substance |>
+    dplyr::filter(year_j == 2024,
+        death_type %in% c("fentanyl_alone", "fentanyl_cocaine", "fentanyl_meth")) |>
+    dplyr::group_by(race_eth) |>
+    dplyr::slice_min(contribution, n = 1) |>
+    dplyr::ungroup()
+
+national_sub <- decomp$substance_contributions |>
+    dplyr::filter(year_j == 2024,
+        death_type %in% c("fentanyl_alone", "fentanyl_cocaine", "fentanyl_meth")) |>
+    dplyr::slice_min(contribution, n = 1)
+national_total_decline <- decomp$fent_nonfent |>
+    dplyr::filter(year_j == 2024) |>
+    dplyr::summarize(total = sum(contribution)) |>
+    dplyr::pull(total)
+dominant <- dplyr::bind_rows(
+    dominant,
+    tibble::tibble(race_eth = "all", death_type = national_sub$death_type,
+        pct_of_total = national_sub$contribution / national_total_decline * 100)
+)
+
+COMBO_LABELS <- c("fentanyl_alone" = "Fentanyl alone",
+    "fentanyl_cocaine" = "Fentanyl + cocaine", "fentanyl_meth" = "Fentanyl + meth")
+RACE_ORDER <- c("all", "hispanic", "nhaian", "nhapi", "nhb", "nhw")
+RACE_LABELS <- c("all" = "Total population", "hispanic" = "Hispanic",
+    "nhaian" = "Non-Hispanic American Indian/Alaska Native",
+    "nhapi" = "Non-Hispanic Asian or Pacific Islander",
+    "nhb" = "Non-Hispanic Black", "nhw" = "Non-Hispanic White")
+
+tbl_rows <- purrr::map_dfr(RACE_ORDER, function(rc) {
+    r24 <- r2024 |> dplyr::filter(race_eth == rc)
+    pk <- peaks |> dplyr::filter(race_eth == rc)
+    ratio <- rr |> dplyr::filter(race_eth == rc)
+    dom <- dominant |> dplyr::filter(race_eth == rc)
+    tibble::tibble(
+        `Race/Ethnicity` = RACE_LABELS[rc],
+        `2024 ASMR (95% UI)` = sprintf("%0.1f (%0.1f, %0.1f)", r24$rate, r24$lower, r24$upper),
+        `Peak ASMR (95% UI)` = sprintf("%0.1f (%0.1f, %0.1f) [%d]",
+            pk$rate, pk$lower, pk$upper, pk$year),
+        `Fentanyl % (peak)` = sprintf("%s [%d]", get_fent_pct(pk$year, rc), pk$year),
+        `Fentanyl % (2024)` = get_fent_pct(2024, rc),
+        `Dominant fentanyl combination` = sprintf("%s (%0.0f%%)",
+            COMBO_LABELS[dom$death_type], abs(dom$pct_of_total)),
+        `2024 rate ratio vs NHW (95% UI)` = if (rc == "nhw") {
+            "1 (ref.)"
+        } else if (rc == "all") {
+            "\u2014"
+        } else {
+            sprintf("%0.2f (%0.2f, %0.2f)", ratio$rr, ratio$rr_lower, ratio$rr_upper)
+        }
+    )
+})
+
+save_table(tbl_rows)
+
+tbl_rows |>
+    gt::gt() |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body(columns = -`Race/Ethnicity`)
+    )
+```
+
+ASMR = age-standardized mortality rate per 100,000 (2000 US standard population). Peak year shown in brackets. Fentanyl % = proportion of drug overdose deaths with fentanyl involvement. Dominant fentanyl combination = whichever of fentanyl alone, fentanyl plus cocaine, and fentanyl plus methamphetamine contributed the largest absolute rate decline in 2023-2024, with its share of the group's total decline; broader fentanyl-involved categories were not candidates. Rate ratios and 95% UIs from 10,000 Monte Carlo simulations.

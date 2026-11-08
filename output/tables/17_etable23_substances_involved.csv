@@ -1,0 +1,21 @@
+Drug grouping,N deaths involved (proportion),Cumulative number of deaths (proportion),Unspecified (T50.9),Fentanyl (T40.4),Methamphetamine (T43.6),Cocaine (T40.5),Prescription opioid (T40.2),Heroin (T40.1),Methadone (T40.3),Other narcotic (T40.6),Benzodiazepine (T42.4)
+Unspecified drug alone (T50.9),"177,659 (0.135)","177,659 (0.135)",1,0,0,0,0,0,0,0,0
+Fentanyl alone (T40.4),"101,431 (0.077)","279,090 (0.212)",0,1,0,0,0,0,0,0,0
+Methamphetamine alone (T43.6),"58,367 (0.044)","337,457 (0.256)",0,0,1,0,0,0,0,0,0
+Cocaine alone (T40.5),"55,781 (0.042)","393,238 (0.299)",0,0,0,1,0,0,0,0,0
+Fentanyl and cocaine,"44,119 (0.034)","437,357 (0.332)",0,1,0,1,0,0,0,0,0
+Prescription opioid (T40.2),"40,994 (0.031)","478,351 (0.363)",0,0,0,0,1,0,0,0,0
+Fentanyl and unspecified,"39,133 (0.030)","517,484 (0.393)",1,1,0,0,0,0,0,0,0
+Heroin alone (T40.1),"36,190 (0.027)","553,674 (0.421)",0,0,0,0,0,1,0,0,0
+Fentanyl and methamphetamine,"32,239 (0.024)","585,913 (0.445)",0,1,1,0,0,0,0,0,0
+Prescription opioid and unspecified,"25,285 (0.019)","611,198 (0.464)",1,0,0,0,1,0,0,0,0
+"Fentanyl, methamphetamine, and unspecified drug","23,810 (0.018)","635,008 (0.482)",1,1,1,0,0,0,0,0,0
+Methadone alone (T40.3),"22,705 (0.017)","657,713 (0.500)",0,0,0,0,0,0,1,0,0
+Methamphetamine and unspecified,"22,579 (0.017)","680,292 (0.517)",1,0,1,0,0,0,0,0,0
+Other narcotic alone (T40.6),"19,162 (0.015)","699,454 (0.531)",0,0,0,0,0,0,0,1,0
+"Cocaine, fentanyl, and unspecified","18,224 (0.014)","717,678 (0.545)",1,1,0,1,0,0,0,0,0
+Fentanyl and heroin,"15,704 (0.012)","733,382 (0.557)",0,1,0,0,0,1,0,0,0
+Cocaine and unspecified,"15,009 (0.011)","748,391 (0.569)",1,0,0,1,0,0,0,0,0
+"Psychotropic alone (T43.0-T43.5, T43.7-T43.9)","13,609 (0.010)","762,000 (0.579)",0,0,0,0,0,0,0,0,0
+Psychotropic and unspecified,"13,317 (0.010)","775,317 (0.589)",1,0,0,0,0,0,0,0,0
+Heroin and unspecified,"11,559 (0.009)","786,876 (0.598)",1,0,0,0,0,1,0,0,0

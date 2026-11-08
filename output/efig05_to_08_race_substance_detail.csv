@@ -1,0 +1,307 @@
+race_label,substance_label,fentanyl_involved_cat,year_j,contribution,contribution_lower,contribution_upper,significant_cat
+Non-Hispanic White,Fentanyl + heroin,Fentanyl-involved,2018,0.0895502291600893,-0.014340036227651197,0.19373474206452496,Nonsignificant
+Non-Hispanic Black,Methamphetamine alone,Non-fentanyl,2018,0.15280021343167022,0.028372490861181866,0.27659185346936127,Significant
+Non-Hispanic White,Fentanyl + prescription opioid,Fentanyl-involved,2018,-0.07382489179934582,-0.13035884674076886,-0.017323216712050095,Significant
+Non-Hispanic White,Other narcotic alone,Non-fentanyl,2018,-0.049871740575685476,-0.07397304904659387,-0.025718774857656723,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + methamphetamine,Fentanyl-involved,2018,0.3200922606394261,-0.1778128698896765,0.8319067158536335,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Heroin alone,Non-fentanyl,2018,-0.029480696776848957,-0.07583607030680173,0.01566355651082282,Nonsignificant
+Non-Hispanic Black,Fentanyl + methamphetamine,Fentanyl-involved,2018,0.10472112720413074,0.051750963161653674,0.1590529128161096,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl alone,Fentanyl-involved,2018,0.6180988002717402,-0.216175429182152,1.4663502941109012,Nonsignificant
+Non-Hispanic Black,Other fentanyl-involved,Fentanyl-involved,2018,0.5641960648544533,0.2893864841522373,0.8465209298472929,Significant
+Non-Hispanic White,Other fentanyl-involved,Fentanyl-involved,2018,0.41546704624642433,0.20413119510349614,0.6270838082501046,Significant
+Non-Hispanic Black,Cocaine alone,Non-fentanyl,2018,0.007090429618335363,-0.23063380252850152,0.24301020336136092,Nonsignificant
+Non-Hispanic Black,Heroin alone,Non-fentanyl,2018,-0.15247284801623587,-0.25004646571665406,-0.05232683250088197,Significant
+Non-Hispanic White,Other drug combination (unspecified),Unspecified,2018,-0.5018612679212567,-0.6688927101559962,-0.3349074773765969,Significant
+Non-Hispanic White,Heroin alone,Non-fentanyl,2018,-0.26599538715308724,-0.32947402504331175,-0.2015193922810855,Significant
+Hispanic,Benzodiazepine alone,Non-fentanyl,2018,-0.003033154760713972,-0.03100736870552438,0.023656369865225468,Nonsignificant
+Hispanic,Methamphetamine alone,Non-fentanyl,2018,0.16930455506078249,0.008716058692810601,0.3382754397183962,Significant
+Non-Hispanic Asian or Pacific Islander,Cocaine alone,Non-fentanyl,2018,-0.004699675782176622,-0.08910695366368361,0.07932694501786892,Nonsignificant
+Hispanic,Fentanyl + benzodiazepine,Fentanyl-involved,2018,0.051611642405547165,0.005913747849352181,0.09851312502814535,Significant
+Hispanic,Fentanyl + prescription opioid,Fentanyl-involved,2018,0.012676861805362743,-0.03592247684707398,0.060859603479131136,Nonsignificant
+Hispanic,Unspecified drug alone,Unspecified,2018,-0.4718851699445999,-0.6423505361404079,-0.3092709479647364,Significant
+Non-Hispanic American Indian or Alaska Native,Unspecified drug alone,Unspecified,2018,-0.1970409625170779,-0.9786340424919571,0.6188259408178916,Nonsignificant
+Non-Hispanic White,Unspecified drug alone,Unspecified,2018,-1.2987549474449436,-1.4792075236962714,-1.1196330233510658,Significant
+Hispanic,Fentanyl + cocaine,Fentanyl-involved,2018,0.26404278099648815,0.15400940837821156,0.3746355422423109,Significant
+Non-Hispanic White,Benzodiazepine alone,Non-fentanyl,2018,-0.009705302879882962,-0.032140240059351864,0.013010750802138272,Nonsignificant
+Non-Hispanic White,Methamphetamine alone,Non-fentanyl,2018,0.2323612233641952,0.14606115317820376,0.3194366008380681,Significant
+Non-Hispanic Asian or Pacific Islander,Methamphetamine alone,Non-fentanyl,2018,0.22001538932483164,0.04746560778994668,0.39358260842270754,Significant
+Non-Hispanic Black,Other non-fentanyl combination,Non-fentanyl,2018,-0.22196414341927945,-0.44780592681488834,0.007108536442996736,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other drug combination (unspecified),Unspecified,2018,-0.36898334166936564,-2.100686564272499,1.350420568777986,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Other non-fentanyl combination,Non-fentanyl,2018,-0.01262083661856437,-0.16781162193785018,0.14425628376253044,Nonsignificant
+Non-Hispanic Black,Fentanyl + cocaine,Fentanyl-involved,2018,0.6580704119607929,0.43773154604727577,0.8778987569431249,Significant
+Non-Hispanic Black,Unspecified drug alone,Unspecified,2018,-1.094071977887355,-1.3034797887274558,-0.8836625061068704,Significant
+Non-Hispanic White,Methadone alone,Non-fentanyl,2018,-0.029307172694345712,-0.05910311368431064,1.719602383735981e-4,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl alone,Fentanyl-involved,2018,0.11255615268206509,0.011412454376115965,0.2131995909234964,Significant
+Hispanic,Fentanyl + heroin,Fentanyl-involved,2018,0.0808421688693649,-0.021156037600413905,0.18363465893855266,Nonsignificant
+Hispanic,Other fentanyl-involved,Fentanyl-involved,2018,0.3072674211942165,0.11924597932257594,0.4983895055047436,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + benzodiazepine,Fentanyl-involved,2018,-0.17669266070536682,-0.4506870900749645,0.07738906316938084,Nonsignificant
+Non-Hispanic Black,Prescription opioid alone,Non-fentanyl,2018,-0.043209461434240815,-0.11825086551667896,0.031279961198036416,Nonsignificant
+Non-Hispanic White,Fentanyl + methamphetamine,Fentanyl-involved,2018,0.19638281287262527,0.14000090024512538,0.25273787668144665,Significant
+Non-Hispanic Black,Other drug combination (unspecified),Unspecified,2018,-0.17436178308641626,-0.41200099394518724,0.06449130586121618,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Methadone alone,Non-fentanyl,2018,-0.2877547084529232,-0.6430159403043791,0.036764776310522614,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other fentanyl-involved,Fentanyl-involved,2018,-0.2510237492855988,-1.1763325889035892,0.7021476741997359,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + heroin,Fentanyl-involved,2018,-0.052505850162649914,-0.10883177121575079,0.0025079538756744325,Nonsignificant
+Hispanic,Fentanyl alone,Fentanyl-involved,2018,0.18205138974710008,0.02003049368598005,0.34688783006824847,Significant
+Non-Hispanic White,Other non-fentanyl combination,Non-fentanyl,2018,-0.3937306330564054,-0.5395671759244665,-0.2501017583857065,Significant
+Non-Hispanic Asian or Pacific Islander,Benzodiazepine alone,Non-fentanyl,2018,-0.011282588181862542,-0.045159973608989684,0.020971119466803884,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + benzodiazepine,Fentanyl-involved,2018,0.01715699831599332,-0.031214750277992847,0.06742825103931663,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Prescription opioid alone,Non-fentanyl,2018,-0.007968738276997197,-0.06379459484592256,0.04650746309546353,Nonsignificant
+Non-Hispanic Black,Fentanyl + benzodiazepine,Fentanyl-involved,2018,0.016490915776809927,-0.03741328849771554,0.06946430516114627,Nonsignificant
+Non-Hispanic Black,Methadone alone,Non-fentanyl,2018,-0.019665991415274198,-0.06364860510956818,0.024107335242681733,Nonsignificant
+Hispanic,Cocaine alone,Non-fentanyl,2018,-0.048849626121866205,-0.15735451335089737,0.05844208618907337,Nonsignificant
+Non-Hispanic White,Fentanyl + cocaine,Fentanyl-involved,2018,0.09381873627148456,0.005052152655312334,0.18236886348757667,Significant
+Non-Hispanic American Indian or Alaska Native,Methamphetamine alone,Non-fentanyl,2018,1.4780187098213227,0.39844238919170133,2.5865094549615746,Significant
+Non-Hispanic American Indian or Alaska Native,Benzodiazepine alone,Non-fentanyl,2018,-0.03126728900796413,-0.18315565224232183,0.13415677711106003,Nonsignificant
+Non-Hispanic Black,Benzodiazepine alone,Non-fentanyl,2018,-0.005762423495746367,-0.02821129051793529,0.015839939413344564,Nonsignificant
+Hispanic,Methadone alone,Non-fentanyl,2018,-0.010165155912383208,-0.03979663707829177,0.018734030854360782,Nonsignificant
+Non-Hispanic Black,Fentanyl + prescription opioid,Fentanyl-involved,2018,0.06719097421538249,-0.024276328124590442,0.1579754716587596,Nonsignificant
+Non-Hispanic Black,Fentanyl + heroin,Fentanyl-involved,2018,0.2666472426935695,0.08790613979487066,0.4432332830762994,Significant
+Non-Hispanic White,Cocaine alone,Non-fentanyl,2018,-0.07474129403765273,-0.12328697162753839,-0.027905761975179695,Significant
+Non-Hispanic White,Fentanyl + benzodiazepine,Fentanyl-involved,2018,-0.001830257349134515,-0.051632220677437515,0.048550028886331455,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + cocaine,Fentanyl-involved,2018,0.024634290256956994,-0.035996349814670266,0.08518182445657543,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Other narcotic alone,Non-fentanyl,2018,2.8591383228682653e-4,-0.016868096346232275,0.017946269464771153,Nonsignificant
+Hispanic,Other non-fentanyl combination,Non-fentanyl,2018,0.004037234088839582,-0.18245865555531723,0.18907109470400088,Nonsignificant
+Hispanic,Heroin alone,Non-fentanyl,2018,-0.10415394527747528,-0.1932732610338173,-0.015613912546993493,Significant
+Non-Hispanic Asian or Pacific Islander,Methadone alone,Non-fentanyl,2018,-0.004946217220953545,-0.01471504528248769,0,Nonsignificant
+Non-Hispanic White,Fentanyl alone,Fentanyl-involved,2018,0.017983859473298766,-0.18663441833777597,0.2201212615850833,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Other fentanyl-involved,Fentanyl-involved,2018,-0.02950571568671423,-0.14053324712019352,0.08275930156581066,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Cocaine alone,Non-fentanyl,2018,0.36289679402077907,-0.06606591700614244,0.79435736817689,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + cocaine,Fentanyl-involved,2018,0.20726833327383284,-0.2347977272963905,0.6619215598917514,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + heroin,Fentanyl-involved,2018,0.22876118821091876,-0.18525058884931037,0.6720287973343317,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + prescription opioid,Fentanyl-involved,2018,0.0045300313608333705,-0.037272499500993754,0.04430691782010173,Nonsignificant
+Non-Hispanic Black,Fentanyl alone,Fentanyl-involved,2018,0.412715668359177,0.16258898950674305,0.6633572019309237,Significant
+Hispanic,Other narcotic alone,Non-fentanyl,2018,-0.012572227710156394,-0.044621663655956156,0.018763533700035875,Nonsignificant
+Hispanic,Prescription opioid alone,Non-fentanyl,2018,-0.08578971297622055,-0.1423008859686342,-0.028759067172592703,Significant
+Non-Hispanic Asian or Pacific Islander,Unspecified drug alone,Unspecified,2018,-0.07699327709991076,-0.18635978847241885,0.02989081707741574,Nonsignificant
+Non-Hispanic White,Prescription opioid alone,Non-fentanyl,2018,-0.1890593980184307,-0.24506941099077342,-0.13336248241440166,Significant
+Non-Hispanic American Indian or Alaska Native,Heroin alone,Non-fentanyl,2018,-0.06648828120468217,-0.6122054210608922,0.48537990664517533,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other non-fentanyl combination,Non-fentanyl,2018,0.2820443549351291,-0.8196814661000583,1.413124792290616,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other narcotic alone,Non-fentanyl,2018,-0.02228244311309503,-0.1987510806701031,0.14209818747570946,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Prescription opioid alone,Non-fentanyl,2018,-0.6637213391877533,-1.290786743910747,-0.05655619305799439,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + prescription opioid,Fentanyl-involved,2018,-0.18122594213517051,-0.5980643828947642,0.22525103240727506,Nonsignificant
+Hispanic,Fentanyl + methamphetamine,Fentanyl-involved,2018,0.04339120122953649,0.004665664540881941,0.08429231376580852,Significant
+Hispanic,Other drug combination (unspecified),Unspecified,2018,-0.007599908434782499,-0.25699335504525117,0.24409167060836465,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + methamphetamine,Fentanyl-involved,2018,0.01580875025855686,-0.01676364218182593,0.04951577578912,Nonsignificant
+Non-Hispanic Black,Other narcotic alone,Non-fentanyl,2018,-0.008190783179058773,-0.047695353566817526,0.030497387582649124,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Other drug combination (unspecified),Unspecified,2018,-0.029529619227168735,-0.20800132326565404,0.147954682436887,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Cocaine alone,Non-fentanyl,2023,-0.007203748401033802,-0.08492472464069123,0.07240139208592858,Nonsignificant
+Hispanic,Benzodiazepine alone,Non-fentanyl,2023,0.007638900039667058,-0.02123642204940544,0.036150641021793085,Nonsignificant
+Hispanic,Methamphetamine alone,Non-fentanyl,2023,-0.05090950674500668,-0.28463812567171,0.17378824331342044,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Methamphetamine alone,Non-fentanyl,2023,-0.09507842557876629,-0.2514787777396389,0.06193130944099114,Nonsignificant
+Non-Hispanic White,Benzodiazepine alone,Non-fentanyl,2023,-0.010667242685018384,-0.03006932190633362,0.008681861316593131,Nonsignificant
+Non-Hispanic White,Methamphetamine alone,Non-fentanyl,2023,-0.1719558134798648,-0.2826931650253115,-0.058451802605088504,Significant
+Hispanic,Fentanyl + cocaine,Fentanyl-involved,2023,-0.08384193790020926,-0.3943661734321407,0.22803827779550684,Nonsignificant
+Non-Hispanic Black,Other fentanyl-involved,Fentanyl-involved,2023,0.8388835144204567,0.30866914757115865,1.3800119790100578,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl alone,Fentanyl-involved,2023,-0.8583642477994486,-3.3167907023652496,1.5416175983379437,Nonsignificant
+Non-Hispanic White,Other fentanyl-involved,Fentanyl-involved,2023,-0.22647213732255264,-0.5130895897898023,0.06152900954307429,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + benzodiazepine,Fentanyl-involved,2023,-0.006292674958140875,-0.4963051151166478,0.4726535011034366,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl alone,Fentanyl-involved,2023,0.06670328841428742,-0.13013482737430201,0.2669331851309327,Nonsignificant
+Hispanic,Fentanyl + heroin,Fentanyl-involved,2023,-0.16901541050162908,-0.2423069157581787,-0.09598417710039221,Significant
+Hispanic,Other fentanyl-involved,Fentanyl-involved,2023,0.3120474869625569,-0.06747249570040381,0.6900870652153503,Nonsignificant
+Non-Hispanic Black,Prescription opioid alone,Non-fentanyl,2023,-0.10101180159391324,-0.17195131024993962,-0.03230870765749489,Significant
+Non-Hispanic White,Fentanyl + methamphetamine,Fentanyl-involved,2023,0.07983409426496,-0.15442088152616545,0.3082406384866769,Nonsignificant
+Non-Hispanic White,Fentanyl + heroin,Fentanyl-involved,2023,-0.1597587703094833,-0.1967207976977353,-0.12360118692114554,Significant
+Hispanic,Fentanyl alone,Fentanyl-involved,2023,-0.19185049631288909,-0.7062849061224163,0.3343244562484233,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Methadone alone,Non-fentanyl,2023,0.25108261424847705,-0.010174770810847018,0.5377292387557343,Nonsignificant
+Non-Hispanic White,Other non-fentanyl combination,Non-fentanyl,2023,-0.31333533371843475,-0.4190218791804893,-0.20960621647667524,Significant
+Non-Hispanic American Indian or Alaska Native,Other fentanyl-involved,Fentanyl-involved,2023,0.11273487138913196,-1.6536200840749657,1.8840741223790165,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + heroin,Fentanyl-involved,2023,-0.0103616645101225,-0.04827075772543321,0.026964443250488017,Nonsignificant
+Non-Hispanic Black,Other drug combination (unspecified),Unspecified,2023,-0.1263675017628114,-0.373079296921454,0.12231411166254959,Nonsignificant
+Non-Hispanic Black,Other non-fentanyl combination,Non-fentanyl,2023,-0.1784523316112795,-0.3915970348228764,0.039985675113371574,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other drug combination (unspecified),Unspecified,2023,-1.4408434285869813,-2.7918517116871016,-0.027171959414801942,Significant
+Non-Hispanic Asian or Pacific Islander,Other non-fentanyl combination,Non-fentanyl,2023,-0.13658739190740601,-0.28643761974396165,0.009537014553333372,Nonsignificant
+Non-Hispanic Black,Fentanyl + cocaine,Fentanyl-involved,2023,0.8793792682503401,0.2770715351532725,1.481988690204876,Significant
+Non-Hispanic Black,Unspecified drug alone,Unspecified,2023,0.11982282125016586,-0.10623340247068326,0.345403349293643,Nonsignificant
+Non-Hispanic White,Methadone alone,Non-fentanyl,2023,-0.01996047095917412,-0.04532526750368455,0.005306633773369816,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Heroin alone,Non-fentanyl,2023,-0.17041395919800886,-0.3914639299694608,7.277511959769521e-4,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other non-fentanyl combination,Non-fentanyl,2023,0.2568037588712773,-0.6376437215145032,1.151463391782549,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other narcotic alone,Non-fentanyl,2023,-0.19855463642377527,-0.4267749154766808,-0.010120453554230371,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + prescription opioid,Fentanyl-involved,2023,-0.11534749322400596,-0.5095170398629923,0.2690294250992992,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Other drug combination (unspecified),Unspecified,2023,-0.05081623709956733,-0.227002727034344,0.13029251648273443,Nonsignificant
+Hispanic,Fentanyl + methamphetamine,Fentanyl-involved,2023,0.680267114402463,0.18117343206674796,1.1950501497555737,Significant
+Hispanic,Other drug combination (unspecified),Unspecified,2023,-0.13188948938862552,-0.4162437857903866,0.1537602813221417,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Prescription opioid alone,Non-fentanyl,2023,0.19397405145288654,-0.13085031973235495,0.5295368451245244,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + methamphetamine,Fentanyl-involved,2023,0.2533612494906596,0.09411159062555077,0.411722323202004,Significant
+Non-Hispanic Black,Other narcotic alone,Non-fentanyl,2023,-0.03558055144847887,-0.06585548501571982,-0.0059678752544705775,Significant
+Non-Hispanic Asian or Pacific Islander,Benzodiazepine alone,Non-fentanyl,2023,-0.014159000922397288,-0.03611154019298325,0.0037222650144482622,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + benzodiazepine,Fentanyl-involved,2023,-0.026756062431079124,-0.08527424150416923,0.029880045003921118,Nonsignificant
+Non-Hispanic Black,Fentanyl + benzodiazepine,Fentanyl-involved,2023,-0.02705075719926664,-0.11096623012972379,0.0589779510594027,Nonsignificant
+Non-Hispanic Black,Methadone alone,Non-fentanyl,2023,0.018457492051864064,-0.02415292074692894,0.061868966496765904,Nonsignificant
+Hispanic,Cocaine alone,Non-fentanyl,2023,0.04818946994196371,-0.09738915820139833,0.19573882801826648,Nonsignificant
+Non-Hispanic White,Fentanyl + cocaine,Fentanyl-involved,2023,0.07714118474113132,-0.06212484316990026,0.21559625022986392,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Prescription opioid alone,Non-fentanyl,2023,-0.0019182854194868333,-0.04057119225350873,0.0369795834485953,Nonsignificant
+Non-Hispanic Black,Cocaine alone,Non-fentanyl,2023,0.1989508728224908,-0.09946253120475149,0.4990196597155163,Nonsignificant
+Non-Hispanic Black,Heroin alone,Non-fentanyl,2023,-0.030636839639696586,-0.05783830892419393,-0.004255127031478597,Significant
+Non-Hispanic White,Other drug combination (unspecified),Unspecified,2023,-0.266558827523013,-0.4048485150049153,-0.1288359144893605,Significant
+Non-Hispanic White,Heroin alone,Non-fentanyl,2023,-0.03713031489032824,-0.05470422323309625,-0.019601895034043228,Significant
+Non-Hispanic Black,Methamphetamine alone,Non-fentanyl,2023,0.11695410054195991,-0.06699238084857823,0.3007968772457447,Nonsignificant
+Non-Hispanic White,Other narcotic alone,Non-fentanyl,2023,-0.021113425812789605,-0.035079601562833525,-0.007580009016046094,Significant
+Non-Hispanic White,Fentanyl + prescription opioid,Fentanyl-involved,2023,-0.14555833391186826,-0.19970061054563343,-0.09210751247894179,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + methamphetamine,Fentanyl-involved,2023,4.008782718863351,1.5903948147246105,6.383392323511688,Significant
+Non-Hispanic Asian or Pacific Islander,Heroin alone,Non-fentanyl,2023,-0.007978104182362404,-0.029540171370280213,0.011762694211305883,Nonsignificant
+Non-Hispanic Black,Fentanyl + methamphetamine,Fentanyl-involved,2023,0.574891110501654,0.27353881051931805,0.877577662263248,Significant
+Non-Hispanic American Indian or Alaska Native,Unspecified drug alone,Unspecified,2023,-0.48151973474980003,-1.2308196699683873,0.25163657620585855,Nonsignificant
+Hispanic,Fentanyl + benzodiazepine,Fentanyl-involved,2023,-0.019047737861380802,-0.09027748211879656,0.05186708317337797,Nonsignificant
+Hispanic,Unspecified drug alone,Unspecified,2023,-0.04369915596100503,-0.167424816851835,0.0823179737408445,Nonsignificant
+Non-Hispanic White,Unspecified drug alone,Unspecified,2023,-0.17471878935522517,-0.2747749646899503,-0.07564040914925081,Significant
+Hispanic,Fentanyl + prescription opioid,Fentanyl-involved,2023,-0.056795571538769664,-0.11965666510098977,0.00689434374551807,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Methamphetamine alone,Non-fentanyl,2023,-1.0941087234706175,-2.7194762275226028,0.4803568018352785,Nonsignificant
+Non-Hispanic Black,Fentanyl + prescription opioid,Fentanyl-involved,2023,-0.17983465335331156,-0.28651383310738543,-0.07114066910030194,Significant
+Hispanic,Methadone alone,Non-fentanyl,2023,-0.013018419008642871,-0.04279272392803454,0.016342977698749907,Nonsignificant
+Non-Hispanic Black,Benzodiazepine alone,Non-fentanyl,2023,0.01731494656096928,-0.009883070731902116,0.04482945824616644,Nonsignificant
+Non-Hispanic Black,Fentanyl + heroin,Fentanyl-involved,2023,-0.2318563734214446,-0.3318100434375667,-0.13299957633541495,Significant
+Non-Hispanic White,Fentanyl + benzodiazepine,Fentanyl-involved,2023,-0.07425717423798157,-0.13217232950559285,-0.016268420595862438,Significant
+Non-Hispanic American Indian or Alaska Native,Benzodiazepine alone,Non-fentanyl,2023,-0.0938666953850807,-0.2804313976992745,0.06569850526267805,Nonsignificant
+Non-Hispanic White,Cocaine alone,Non-fentanyl,2023,0.05316715749560085,5.569923407285289e-4,0.1061232278359761,Significant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + cocaine,Fentanyl-involved,2023,0.024529409299307022,-0.10506182523605737,0.15224098731034544,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Other fentanyl-involved,Fentanyl-involved,2023,-0.03972464723297781,-0.21658401759744195,0.1376983651618331,Nonsignificant
+Hispanic,Other non-fentanyl combination,Non-fentanyl,2023,-0.12117315447364449,-0.2639586597902986,0.02244506606192144,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Methadone alone,Non-fentanyl,2023,-0.010032621025582108,-0.028135696387311337,0.005248165931910191,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Other narcotic alone,Non-fentanyl,2023,-9.726703084856455e-4,-0.019592712436063416,0.01746990190096507,Nonsignificant
+Hispanic,Heroin alone,Non-fentanyl,2023,-0.05071135576712158,-0.08373632354579467,-0.019703527320841217,Significant
+Non-Hispanic White,Fentanyl alone,Fentanyl-involved,2023,-1.1361214314808141,-1.4087314817232395,-0.8616593116728254,Significant
+Non-Hispanic American Indian or Alaska Native,Cocaine alone,Non-fentanyl,2023,0.010670249974791152,-0.5142414619300666,0.5442019949328595,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + cocaine,Fentanyl-involved,2023,-0.1765795039880328,-1.1790014409464924,0.8091505480262733,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Unspecified drug alone,Unspecified,2023,0.013674133654402192,-0.05389016422065231,0.08043686050252481,Nonsignificant
+Non-Hispanic Black,Fentanyl alone,Fentanyl-involved,2023,-0.596705566331561,-1.1137752030266839,-0.07755843022565821,Significant
+Hispanic,Prescription opioid alone,Non-fentanyl,2023,-0.008236129667844014,-0.04973898131473535,0.0334205400145311,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + heroin,Fentanyl-involved,2023,-0.2914331554502314,-0.6146362532747943,0.016943810791757424,Nonsignificant
+Non-Hispanic White,Prescription opioid alone,Non-fentanyl,2023,-0.051468374448765675,-0.08897504375656391,-0.014100972287025034,Significant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + prescription opioid,Fentanyl-involved,2023,-0.0153272482111697,-0.062463180123154,0.03205457146107639,Nonsignificant
+Hispanic,Other narcotic alone,Non-fentanyl,2023,0.013944115885745657,-0.006163767024643176,0.03410403680690545,Nonsignificant
+Non-Hispanic White,Fentanyl + heroin,Fentanyl-involved,2024,-0.09344531597470479,-0.11972920728365499,-0.06715946247796564,Significant
+Hispanic,Fentanyl + cocaine,Fentanyl-involved,2024,-1.0619182162849068,-1.3246979484786516,-0.7999412315419894,Significant
+Non-Hispanic White,Methamphetamine alone,Non-fentanyl,2024,0.012629296132409795,-0.10000038557875604,0.12026098380354654,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Methamphetamine alone,Non-fentanyl,2024,0.11579838324725637,-0.03701920482402994,0.26873190587930834,Nonsignificant
+Non-Hispanic White,Benzodiazepine alone,Non-fentanyl,2024,-0.017530652396943104,-0.035732436730180395,2.2558538716680978e-4,Nonsignificant
+Non-Hispanic Black,Cocaine alone,Non-fentanyl,2024,0.04716514249916202,-0.2711813615823929,0.35391000342421625,Nonsignificant
+Non-Hispanic Black,Heroin alone,Non-fentanyl,2024,-0.005854000828608274,-0.025203827357381265,0.012812221050236196,Nonsignificant
+Non-Hispanic White,Heroin alone,Non-fentanyl,2024,-0.020551927194622826,-0.033753106424469256,-0.007365741313393779,Significant
+Non-Hispanic White,Other drug combination (unspecified),Unspecified,2024,-0.008396065283839233,-0.14391713069199372,0.12421991547175906,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Unspecified drug alone,Unspecified,2024,-0.3864369369022199,-1.0240441151886874,0.25693188885598983,Nonsignificant
+Hispanic,Fentanyl + benzodiazepine,Fentanyl-involved,2024,-0.09974364269418472,-0.16276585101068788,-0.03651351033090067,Significant
+Hispanic,Unspecified drug alone,Unspecified,2024,-0.15799983307553897,-0.2695388523489422,-0.047492612518631745,Significant
+Non-Hispanic White,Unspecified drug alone,Unspecified,2024,-0.3583286823280796,-0.4468123904543063,-0.27111320441450737,Significant
+Hispanic,Fentanyl + prescription opioid,Fentanyl-involved,2024,-0.12125461521696945,-0.17119598835606484,-0.07154554969918143,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + benzodiazepine,Fentanyl-involved,2024,-0.24712669979451357,-0.6749588529512776,0.17488591141064153,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl alone,Fentanyl-involved,2024,-0.2884036280670539,-0.4686185800216477,-0.11026257384457125,Significant
+Hispanic,Fentanyl + heroin,Fentanyl-involved,2024,-0.0855881598899514,-0.138220893040181,-0.03362627957953084,Significant
+Hispanic,Other fentanyl-involved,Fentanyl-involved,2024,-1.0621533318743543,-1.412717610152856,-0.7121535826518923,Significant
+Non-Hispanic White,Fentanyl + methamphetamine,Fentanyl-involved,2024,-1.763196922875092,-1.9709769640676331,-1.5585001889976484,Significant
+Non-Hispanic Black,Prescription opioid alone,Non-fentanyl,2024,-0.06672013822128207,-0.12355764393657435,-0.009660995502234801,Significant
+Non-Hispanic Black,Methamphetamine alone,Non-fentanyl,2024,0.1341661720625668,-0.060625057785324135,0.32534927198712643,Nonsignificant
+Non-Hispanic White,Fentanyl + prescription opioid,Fentanyl-involved,2024,-0.23202764797363928,-0.27655238625233286,-0.1879830259375005,Significant
+Non-Hispanic White,Other narcotic alone,Non-fentanyl,2024,-0.008526954165440767,-0.019592504363072694,0.0021024910929491433,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Fentanyl alone,Fentanyl-involved,2024,-4.549708205933511,-6.646042518447341,-2.5156917960456955,Significant
+Non-Hispanic Black,Other fentanyl-involved,Fentanyl-involved,2024,-2.859261404744796,-3.3732093998368167,-2.3533871135147693,Significant
+Non-Hispanic White,Other fentanyl-involved,Fentanyl-involved,2024,-1.8249820640717525,-2.0815713693958378,-1.5719458831258122,Significant
+Non-Hispanic Black,Other non-fentanyl combination,Non-fentanyl,2024,0.07997551356371223,-0.12833726183668553,0.286947458891425,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other drug combination (unspecified),Unspecified,2024,0.616602351245965,-0.6945169879751806,1.9389768011964157,Nonsignificant
+Non-Hispanic Black,Fentanyl + cocaine,Fentanyl-involved,2024,-5.355374175723165,-5.884690360803408,-4.838773158327864,Significant
+Non-Hispanic Asian or Pacific Islander,Other non-fentanyl combination,Non-fentanyl,2024,0.08365068622097778,-0.06004202978507704,0.22435536975820575,Nonsignificant
+Non-Hispanic Black,Unspecified drug alone,Unspecified,2024,-0.5726948078232628,-0.7767183105092905,-0.364638640481298,Significant
+Non-Hispanic White,Methadone alone,Non-fentanyl,2024,0.0011523853640160394,-0.023508142022971013,0.02565000193575717,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Other fentanyl-involved,Fentanyl-involved,2024,-0.18590156233041316,-0.34529742737733565,-0.027030229280748486,Significant
+Non-Hispanic Asian or Pacific Islander,Methadone alone,Non-fentanyl,2024,0.0012024705921798563,-0.009599288548656753,0.013007347108579063,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Other narcotic alone,Non-fentanyl,2024,-0.004581929953052717,-0.02032799440030059,0.007293721305771438,Nonsignificant
+Hispanic,Other non-fentanyl combination,Non-fentanyl,2024,-0.03017273246043339,-0.16510404901366094,0.10402361491674726,Nonsignificant
+Hispanic,Heroin alone,Non-fentanyl,2024,-0.00902622037361488,-0.03420169569129262,0.014788225704918095,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + cocaine,Fentanyl-involved,2024,-0.15690076525906874,-0.27006710124907624,-0.04621122671865659,Significant
+Non-Hispanic White,Fentanyl alone,Fentanyl-involved,2024,-2.5814009490821093,-2.8022023987526667,-2.3694885416140767,Significant
+Non-Hispanic American Indian or Alaska Native,Methamphetamine alone,Non-fentanyl,2024,0.2751017351303682,-1.3170241927258575,1.8498272922993717,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Benzodiazepine alone,Non-fentanyl,2024,0.07321079519320127,-0.0648347096471161,0.23463505742286395,Nonsignificant
+Non-Hispanic Black,Benzodiazepine alone,Non-fentanyl,2024,0.0015136027037939493,-0.028864058256919272,0.0317881744612795,Nonsignificant
+Non-Hispanic Black,Fentanyl + heroin,Fentanyl-involved,2024,-0.17856743479973844,-0.25405005765656297,-0.10236890849634503,Significant
+Non-Hispanic Black,Fentanyl + prescription opioid,Fentanyl-involved,2024,-0.2157984049439211,-0.3033986244701887,-0.13175200186194422,Significant
+Hispanic,Methadone alone,Non-fentanyl,2024,-2.8072652045767492e-5,-0.028011578273824722,0.027818862945926247,Nonsignificant
+Non-Hispanic White,Fentanyl + benzodiazepine,Fentanyl-involved,2024,-0.19327088203979412,-0.24553772695542206,-0.14322338914103122,Significant
+Non-Hispanic White,Cocaine alone,Non-fentanyl,2024,0.03757699611130429,-0.01705201436408189,0.09192918126509216,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Cocaine alone,Non-fentanyl,2024,0.18858207112972605,-0.3688110876990883,0.7576042005046583,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + prescription opioid,Fentanyl-involved,2024,-0.022804033850124687,-0.061054256586857224,0.013545837181501923,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Unspecified drug alone,Unspecified,2024,-0.036806712819605646,-0.10000074827112548,0.02508724413765965,Nonsignificant
+Non-Hispanic Black,Fentanyl alone,Fentanyl-involved,2024,-4.050482273404428,-4.4802329834685,-3.6242888380975855,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + cocaine,Fentanyl-involved,2024,-1.1016002588443718,-1.9609911936764235,-0.2662103906537703,Significant
+Hispanic,Other narcotic alone,Non-fentanyl,2024,-0.02414960385642432,-0.04248790567841707,-0.006683593984819945,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + heroin,Fentanyl-involved,2024,-0.16096353637438338,-0.3469226708463244,-0.03240851905392767,Significant
+Non-Hispanic White,Prescription opioid alone,Non-fentanyl,2024,-0.04616847141221711,-0.08173083943784612,-0.011063288781138235,Significant
+Hispanic,Prescription opioid alone,Non-fentanyl,2024,-0.02924075239208044,-0.06711750547910046,0.008853518396904604,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Cocaine alone,Non-fentanyl,2024,0.07565505660947323,-0.009165270352673161,0.16003209052571843,Nonsignificant
+Hispanic,Benzodiazepine alone,Non-fentanyl,2024,-0.03698226757466748,-0.061182626143605895,-0.014136546856496113,Significant
+Hispanic,Methamphetamine alone,Non-fentanyl,2024,0.12713790043362083,-0.10640105463934668,0.3615619622430738,Nonsignificant
+Non-Hispanic Black,Other drug combination (unspecified),Unspecified,2024,0.02350547889206676,-0.2216381102064872,0.26531131016747334,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + heroin,Fentanyl-involved,2024,-0.027254923533286173,-0.055911512984438375,-0.0015776755901165038,Significant
+Non-Hispanic American Indian or Alaska Native,Methadone alone,Non-fentanyl,2024,-0.20941754480231667,-0.5111229481653765,0.0895466835574479,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other fentanyl-involved,Fentanyl-involved,2024,-1.900592486451193,-3.567768095523662,-0.26251175519516995,Significant
+Hispanic,Fentanyl alone,Fentanyl-involved,2024,-2.026778903390453,-2.48011944730856,-1.6047229112803354,Significant
+Non-Hispanic White,Other non-fentanyl combination,Non-fentanyl,2024,-6.426309035601082e-5,-0.09698605566067388,0.09692612407089321,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Prescription opioid alone,Non-fentanyl,2024,-6.679675595869076e-4,-0.03732578556527412,0.03656345900948378,Nonsignificant
+Non-Hispanic Black,Fentanyl + benzodiazepine,Fentanyl-involved,2024,-0.11589856773035785,-0.19210836314443,-0.04039116416165947,Significant
+Non-Hispanic Black,Methadone alone,Non-fentanyl,2024,-0.00915172341114254,-0.05357046171633859,0.03512190579266762,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + benzodiazepine,Fentanyl-involved,2024,0.003878818521518933,-0.048383884989036126,0.055543988456473875,Nonsignificant
+Hispanic,Cocaine alone,Non-fentanyl,2024,0.08539313527750984,-0.06821716811574534,0.23996965486591768,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Benzodiazepine alone,Non-fentanyl,2024,0.021078481403152268,0.0012331329496852465,0.045444129252929434,Significant
+Non-Hispanic White,Fentanyl + cocaine,Fentanyl-involved,2024,-1.1253738331426888,-1.247412676057758,-1.0042763496823375,Significant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + methamphetamine,Fentanyl-involved,2024,-4.63680093789399,-7.046322140006864,-2.2504201982984147,Significant
+Non-Hispanic Black,Fentanyl + methamphetamine,Fentanyl-involved,2024,-1.132080905238629,-1.4233182273401614,-0.842814765385445,Significant
+Non-Hispanic Asian or Pacific Islander,Heroin alone,Non-fentanyl,2024,-0.0039564123673902114,-0.02013334108040136,0.008771494394721989,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Heroin alone,Non-fentanyl,2024,0.04233223793030159,-0.06169080297165099,0.1789233773714343,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Prescription opioid alone,Non-fentanyl,2024,-0.05392678192678834,-0.4206578108879768,0.31259742381170275,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Fentanyl + prescription opioid,Fentanyl-involved,2024,-0.06869309822290798,-0.42497256033971564,0.2904696423136493,Nonsignificant
+Non-Hispanic Asian or Pacific Islander,Fentanyl + methamphetamine,Fentanyl-involved,2024,-0.2721351184236577,-0.430086994506509,-0.11482580280728845,Significant
+Non-Hispanic Asian or Pacific Islander,Other drug combination (unspecified),Unspecified,2024,0.08201098768768243,-0.09508616183634809,0.25807667347469987,Nonsignificant
+Hispanic,Fentanyl + methamphetamine,Fentanyl-involved,2024,-0.9303303311337461,-1.425411186200194,-0.4565653948621595,Significant
+Non-Hispanic American Indian or Alaska Native,Other narcotic alone,Non-fentanyl,2024,0.04997177611391081,-0.06386609219506018,0.19975893558081784,Nonsignificant
+Non-Hispanic American Indian or Alaska Native,Other non-fentanyl combination,Non-fentanyl,2024,0.250217361200305,-0.7006769398732943,1.1828611110700564,Nonsignificant
+Non-Hispanic Black,Other narcotic alone,Non-fentanyl,2024,-0.004052271184906726,-0.026769370640626785,0.018591234668766856,Nonsignificant
+Hispanic,Other drug combination (unspecified),Unspecified,2024,0.017136914973650757,-0.25285747869906094,0.292179482248826,Nonsignificant
+Total population,Benzodiazepine alone,Non-fentanyl,2018,-0.00631402238034787,-0.021123276282675456,0.008227499989393303,Nonsignificant
+Total population,Other drug combination (unspecified),Unspecified,2018,-0.3359756982147707,-0.45376680125122876,-0.22204483383819612,Significant
+Total population,Fentanyl + prescription opioid,Fentanyl-involved,2018,-0.034057660533606066,-0.07069145132810974,0.0016950273154656614,Nonsignificant
+Total population,Other fentanyl-involved,Fentanyl-involved,2018,0.3626820646096128,0.2333711134660248,0.4937772610116176,Significant
+Total population,Fentanyl + cocaine,Fentanyl-involved,2018,0.1967875636923206,0.13346718165035448,0.2596008855477881,Significant
+Total population,Cocaine alone,Non-fentanyl,2018,-0.051185648913104564,-0.09743721393321211,-0.005872797724165934,Significant
+Total population,Methamphetamine alone,Non-fentanyl,2018,0.21948190929515546,0.15613458939184496,0.28370124966843224,Significant
+Total population,Prescription opioid alone,Non-fentanyl,2018,-0.1394257421705379,-0.1759309231916113,-0.1034257876897878,Significant
+Total population,Other narcotic alone,Non-fentanyl,2018,-0.032970010244531424,-0.049420459259628235,-0.01674239088728273,Significant
+Total population,Unspecified drug alone,Unspecified,2018,-1.0098473782540436,-1.1251545104814762,-0.8945022438908262,Significant
+Total population,Heroin alone,Non-fentanyl,2018,-0.19859848645895514,-0.24189808172898017,-0.1559834057187516,Significant
+Total population,Fentanyl alone,Fentanyl-involved,2018,0.11382522505845064,-0.011318025980725397,0.2388412893642835,Nonsignificant
+Total population,Fentanyl + benzodiazepine,Fentanyl-involved,2018,0.013212400606256449,-0.017936108065344798,0.0447860818884817,Nonsignificant
+Total population,Other non-fentanyl combination,Non-fentanyl,2018,-0.2609070810610128,-0.35953075934810175,-0.16177564078678355,Significant
+Total population,Fentanyl + heroin,Fentanyl-involved,2018,0.10127754773583844,0.03508081587792579,0.1681270982445308,Significant
+Total population,Fentanyl + methamphetamine,Fentanyl-involved,2018,0.14055729721710122,0.10648204254404582,0.1749356195180854,Significant
+Total population,Methadone alone,Non-fentanyl,2018,-0.02321757471959775,-0.042882993603600976,-0.003851102875806314,Significant
+Total population,Other fentanyl-involved,Fentanyl-involved,2023,0.04715219236304607,-0.1519063043449157,0.24327180573800608,Nonsignificant
+Total population,Methamphetamine alone,Non-fentanyl,2023,-0.10124145277749776,-0.18568414517210077,-0.016462004490782004,Significant
+Total population,Other drug combination (unspecified),Unspecified,2023,-0.2051077441671518,-0.3096939464712897,-0.10129979278607085,Significant
+Total population,Fentanyl alone,Fentanyl-involved,2023,-0.7706505331179545,-0.9740003330730157,-0.576047836667802,Significant
+Total population,Fentanyl + cocaine,Fentanyl-involved,2023,0.14149727330450057,0.00802582428515324,0.2684106715137406,Significant
+Total population,Methadone alone,Non-fentanyl,2023,-0.0109974752373697,-0.027798869846367355,0.005790147127059614,Nonsignificant
+Total population,Fentanyl + heroin,Fentanyl-involved,2023,-0.15346765782924035,-0.1816106153479811,-0.12591040144823656,Significant
+Total population,Other non-fentanyl combination,Non-fentanyl,2023,-0.2408450154507878,-0.3144495461425817,-0.16508869282143726,Significant
+Total population,Fentanyl + benzodiazepine,Fentanyl-involved,2023,-0.05124295674354395,-0.08880511803597868,-0.013695908179060459,Significant
+Total population,Unspecified drug alone,Unspecified,2023,-0.09561178353968018,-0.16661071237745873,-0.02571916229536415,Significant
+Total population,Benzodiazepine alone,Non-fentanyl,2023,-0.004048764089674696,-0.017347130331066333,0.009467659997962567,Nonsignificant
+Total population,Heroin alone,Non-fentanyl,2023,-0.037506030564982584,-0.05000892580074294,-0.025085769828260274,Significant
+Total population,Prescription opioid alone,Non-fentanyl,2023,-0.04518657747697695,-0.07099137003603784,-0.019945810945041883,Significant
+Total population,Cocaine alone,Non-fentanyl,2023,0.0596403459360013,0.002376523011988064,0.1170615618243949,Significant
+Total population,Other narcotic alone,Non-fentanyl,2023,-0.01544906502850353,-0.02518994582383385,-0.005531579680954616,Significant
+Total population,Fentanyl + methamphetamine,Fentanyl-involved,2023,0.32376431771256786,0.14901770104024756,0.49453914872513594,Significant
+Total population,Fentanyl + prescription opioid,Fentanyl-involved,2023,-0.11911642572651335,-0.15550117248403592,-0.08271031292180779,Significant
+Total population,Benzodiazepine alone,Non-fentanyl,2024,-0.014918034497322742,-0.027097612942314404,-0.002454986379690139,Significant
+Total population,Prescription opioid alone,Non-fentanyl,2024,-0.039751132574027834,-0.06312617996162599,-0.01682720219887736,Significant
+Total population,Unspecified drug alone,Unspecified,2024,-0.32137584395593805,-0.3836709760221651,-0.2603553672138747,Significant
+Total population,Methamphetamine alone,Non-fentanyl,2024,0.06680455653658789,-0.015447397756354939,0.15065993175846154,Nonsignificant
+Total population,Other narcotic alone,Non-fentanyl,2024,-0.010343808266234116,-0.01841316819991188,-0.002485232803781617,Significant
+Total population,Methadone alone,Non-fentanyl,2024,-0.0020555959873362318,-0.01850931427428167,0.014522475060817075,Nonsignificant
+Total population,Other fentanyl-involved,Fentanyl-involved,2024,-1.6617797306971116,-1.837702717826351,-1.4859386279375932,Significant
+Total population,Fentanyl + heroin,Fentanyl-involved,2024,-0.09646097125973781,-0.11702836733626472,-0.07572182833694126,Significant
+Total population,Fentanyl + prescription opioid,Fentanyl-involved,2024,-0.18849890808203595,-0.21850229764400933,-0.1590137496101359,Significant
+Total population,Cocaine alone,Non-fentanyl,2024,0.051962497114664406,-0.007809662020120314,0.11256649135497035,Nonsignificant
+Total population,Fentanyl alone,Fentanyl-involved,2024,-2.4851465836595485,-2.6547885971522662,-2.3209087228545813,Significant
+Total population,Heroin alone,Non-fentanyl,2024,-0.0140421914336227,-0.023287059558026596,-0.00489065157527753,Significant
+Total population,Fentanyl + methamphetamine,Fentanyl-involved,2024,-1.4062383608798386,-1.5682980740268644,-1.2484638987237182,Significant
+Total population,Other non-fentanyl combination,Non-fentanyl,2024,0.011089863589557512,-0.05949146104019991,0.07931400509403076,Nonsignificant
+Total population,Other drug combination (unspecified),Unspecified,2024,0.013878592897723172,-0.08711622418995041,0.11627221301460476,Nonsignificant
+Total population,Fentanyl + benzodiazepine,Fentanyl-involved,2024,-0.14769608674277734,-0.18158053814613584,-0.1149008290604326,Significant
+Total population,Fentanyl + cocaine,Fentanyl-involved,2024,-1.5932846236849694,-1.704085512532297,-1.4825465442073773,Significant

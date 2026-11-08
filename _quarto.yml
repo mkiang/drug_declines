@@ -1,0 +1,30 @@
+project:
+  type: default
+  execute-dir: project
+  pre-render: ./_quarto_param_qmds.sh
+  render:
+    - qmds/00_numbers_in_text.qmd
+    - qmds/01_etable01_national_rates.qmd
+    - qmds/02_etable02_clinical_snapshot.qmd
+    - qmds/03_etable03_nhw_rates.qmd
+    - qmds/04_etable04_nhb_rates.qmd
+    - qmds/05_etable05_hispanic_rates.qmd
+    - qmds/06_etable06_nhaian_rates.qmd
+    - qmds/07_etable07_nhapi_rates.qmd
+    - qmds/08_etable08_race_contributions.qmd
+    - qmds/09_etable09_sex_subgroups.qmd
+    - qmds/10_etable10_age_subgroup_decomposition.qmd
+    - qmds/11_etable11_composition_sensitivity.qmd
+    - qmds/14_etable18_concentration_metrics.qmd
+    - qmds/15_etable19_to_21_ecological_correlations.qmd
+    - qmds/16_etable22_threshold_sensitivity.qmd
+    - qmds/17_etable23_substances_involved.qmd
+
+execute:
+  echo: false
+  warning: false
+  message: false
+
+format:
+  html:
+    embed-resources: true

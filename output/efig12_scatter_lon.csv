@@ -1,0 +1,613 @@
+state_abb,period_label,fentanyl_involved,st_lon,delta_rate,sig_change
+AL,2017-2018,All drugs,-86.753353,-1.2662683321895847,No significant change
+AL,2022-2023,All drugs,-86.753353,2.2934910945145877,No significant change
+AL,2023-2024,All drugs,-86.753353,-8.682173730466285,Significant decline
+AK,2017-2018,All drugs,-148.961508,-5.705537294738665,Significant decline
+AK,2022-2023,All drugs,-148.961508,15.928133877948655,Significant increase
+AK,2023-2024,All drugs,-148.961508,-4.3294943394073995,No significant change
+AZ,2017-2018,All drugs,-111.882468,2.2137563773086573,No significant change
+AZ,2022-2023,All drugs,-111.882468,-1.5278553410843922,No significant change
+AZ,2023-2024,All drugs,-111.882468,-2.672719631403468,No significant change
+AR,2017-2018,All drugs,-92.713212,0.1935941764201509,No significant change
+AR,2022-2023,All drugs,-92.713212,-3.9567512460662373,Significant decline
+AR,2023-2024,All drugs,-92.713212,-3.8198245361122263,Significant decline
+CA,2017-2018,All drugs,-119.347852,1.0980730006683528,No significant change
+CA,2022-2023,All drugs,-119.347852,0.8393127113796037,No significant change
+CA,2023-2024,All drugs,-119.347852,-5.835424847204609,Significant decline
+CO,2017-2018,All drugs,-105.185361,-0.9999402384478341,No significant change
+CO,2022-2023,All drugs,-105.185361,0.8417433755386031,No significant change
+CO,2023-2024,All drugs,-105.185361,-4.664682091059147,No significant change
+CT,2017-2018,All drugs,-72.878714,-0.4137017048724497,No significant change
+CT,2022-2023,All drugs,-72.878714,-4.8995662079808,No significant change
+CT,2023-2024,All drugs,-72.878714,-8.512846348734541,Significant decline
+DE,2017-2018,All drugs,-75.547709,6.378600217746608,No significant change
+DE,2022-2023,All drugs,-75.547709,-2.771746783246018,No significant change
+DE,2023-2024,All drugs,-75.547709,-19.96471188318321,Significant decline
+DC,2017-2018,All drugs,-77.013993,-7.949079196152359,No significant change
+DC,2022-2023,All drugs,-77.013993,-4.032223321412181,No significant change
+DC,2023-2024,All drugs,-77.013993,-17.58410362897624,Significant decline
+FL,2017-2018,All drugs,-81.636016,-2.200548848060952,No significant change
+FL,2022-2023,All drugs,-81.636016,-3.8046735569376047,No significant change
+FL,2023-2024,All drugs,-81.636016,-9.806071704275126,Significant decline
+GA,2017-2018,All drugs,-83.891248,-1.5398258045725999,No significant change
+GA,2022-2023,All drugs,-83.891248,-1.3071240025993247,No significant change
+GA,2023-2024,All drugs,-83.891248,-5.429784547902043,Significant decline
+HI,2017-2018,All drugs,-157.485304,-0.06971930876820163,No significant change
+HI,2022-2023,All drugs,-157.485304,2.3301155610227013,No significant change
+HI,2023-2024,All drugs,-157.485304,-0.9531867250864914,No significant change
+ID,2017-2018,All drugs,-115.22461,0.15099238380478794,No significant change
+ID,2022-2023,All drugs,-115.22461,-0.2215955208923723,No significant change
+ID,2023-2024,All drugs,-115.22461,-3.1191607108470967,No significant change
+IL,2017-2018,All drugs,-88.372974,-0.22552299225818395,No significant change
+IL,2022-2023,All drugs,-88.372974,-2.7349508037999066,No significant change
+IL,2023-2024,All drugs,-88.372974,-7.619150832376576,Significant decline
+IN,2017-2018,All drugs,-86.251589,-3.8043834351540036,No significant change
+IN,2022-2023,All drugs,-86.251589,-6.8148429117156875,Significant decline
+IN,2023-2024,All drugs,-86.251589,-8.615036270656981,Significant decline
+IA,2017-2018,All drugs,-93.037218,-1.9275784596385752,No significant change
+IA,2022-2023,All drugs,-93.037218,-0.43513168199380003,No significant change
+IA,2023-2024,All drugs,-93.037218,-0.9649006210493032,No significant change
+KS,2017-2018,All drugs,-96.409286,0.5180967529452702,No significant change
+KS,2022-2023,All drugs,-96.409286,-3.4550295332484406,No significant change
+KS,2023-2024,All drugs,-96.409286,-2.8247825098107233,No significant change
+KY,2017-2018,All drugs,-85.261296,-6.08552828928603,No significant change
+KY,2022-2023,All drugs,-85.261296,-5.401609618526178,No significant change
+KY,2023-2024,All drugs,-85.261296,-14.210954773947705,Significant decline
+LA,2017-2018,All drugs,-91.474266,0.9356074949131994,No significant change
+LA,2022-2023,All drugs,-91.474266,-4.086040976495058,No significant change
+LA,2023-2024,All drugs,-91.474266,-17.040239756578,Significant decline
+ME,2017-2018,All drugs,-69.764596,-6.411016441603724,No significant change
+ME,2022-2023,All drugs,-69.764596,-9.308129680690355,No significant change
+ME,2023-2024,All drugs,-69.764596,-9.299961723636642,No significant change
+MD,2017-2018,All drugs,-76.802227,0.6536295975988367,No significant change
+MD,2022-2023,All drugs,-76.802227,-1.1306957223594973,No significant change
+MD,2023-2024,All drugs,-76.802227,-12.041852089856718,Significant decline
+MA,2017-2018,All drugs,-71.350366,1.0076990239475734,No significant change
+MA,2022-2023,All drugs,-71.350366,-3.333422838003503,No significant change
+MA,2023-2024,All drugs,-71.350366,-11.679188813376175,Significant decline
+MI,2017-2018,All drugs,-84.213172,-0.8606659653014157,No significant change
+MI,2022-2023,All drugs,-84.213172,-1.7652935807568264,No significant change
+MI,2023-2024,All drugs,-84.213172,-9.226643602956946,Significant decline
+MN,2017-2018,All drugs,-93.558751,-1.7656386993096147,No significant change
+MN,2022-2023,All drugs,-93.558751,-1.4502687249363,No significant change
+MN,2023-2024,All drugs,-93.558751,-5.680817623166153,Significant decline
+MS,2017-2018,All drugs,-89.566275,-1.0741478304372005,No significant change
+MS,2022-2023,All drugs,-89.566275,-2.497023792608061,No significant change
+MS,2023-2024,All drugs,-89.566275,-6.583766543541704,Significant decline
+MO,2017-2018,All drugs,-92.234929,4.1558667761872865,No significant change
+MO,2022-2023,All drugs,-92.234929,-3.33884681161618,No significant change
+MO,2023-2024,All drugs,-92.234929,-9.605108265922587,Significant decline
+MT,2017-2018,All drugs,-111.318567,0.5609470836008927,No significant change
+MT,2022-2023,All drugs,-111.318567,-2.5383060901095256,No significant change
+MT,2023-2024,All drugs,-111.318567,-1.5280539611434207,No significant change
+NE,2017-2018,All drugs,-97.222143,-0.814660320140209,No significant change
+NE,2022-2023,All drugs,-97.222143,-2.849675394857605,Significant decline
+NE,2023-2024,All drugs,-97.222143,-0.6898813405401696,No significant change
+NV,2017-2018,All drugs,-116.173753,-0.5531014849158332,No significant change
+NV,2022-2023,All drugs,-116.173753,7.054817148951923,Significant increase
+NV,2023-2024,All drugs,-116.173753,-2.8744303278004577,No significant change
+NH,2017-2018,All drugs,-71.455608,-0.6986563791881403,No significant change
+NH,2022-2023,All drugs,-71.455608,-3.6821374857781786,No significant change
+NH,2023-2024,All drugs,-71.455608,-10.886702104456251,Significant decline
+NJ,2017-2018,All drugs,-74.424465,2.479024806686887,No significant change
+NJ,2022-2023,All drugs,-74.424465,-3.6210372661038646,No significant change
+NJ,2023-2024,All drugs,-74.424465,-7.786838094423821,Significant decline
+NM,2017-2018,All drugs,-106.332167,1.9619595751576397,No significant change
+NM,2022-2023,All drugs,-106.332167,-1.4580896016483,No significant change
+NM,2023-2024,All drugs,-106.332167,-11.697667681382718,Significant decline
+NY,2017-2018,All drugs,-74.590827,-1.208559078344265,No significant change
+NY,2022-2023,All drugs,-74.590827,-0.6235139371332505,No significant change
+NY,2023-2024,All drugs,-74.590827,-9.381295165331725,Significant decline
+NC,2017-2018,All drugs,-79.675021,-1.7501338318931337,No significant change
+NC,2022-2023,All drugs,-79.675021,-8.281067750627807,Significant decline
+NC,2023-2024,All drugs,-79.675021,-7.639171575360491,Significant decline
+ND,2017-2018,All drugs,-99.444952,1.0299273453282687,No significant change
+ND,2022-2023,All drugs,-99.444952,-2.5670423591349487,No significant change
+ND,2023-2024,All drugs,-99.444952,-2.109431093411831,No significant change
+OH,2017-2018,All drugs,-82.796902,-10.652396527001384,Significant decline
+OH,2022-2023,All drugs,-82.796902,-4.166078176936425,No significant change
+OH,2023-2024,All drugs,-82.796902,-14.253868430989124,Significant decline
+OK,2017-2018,All drugs,-96.854171,-1.6551940610680502,No significant change
+OK,2022-2023,All drugs,-96.854171,1.9217907023548366,No significant change
+OK,2023-2024,All drugs,-96.854171,-6.802201303964523,Significant decline
+OR,2017-2018,All drugs,-122.588257,0.3191159663330941,No significant change
+OR,2022-2023,All drugs,-122.588257,9.671681051830856,Significant increase
+OR,2023-2024,All drugs,-122.588257,-6.668018445284157,No significant change
+PA,2017-2018,All drugs,-76.965232,-7.961516904785216,Significant decline
+PA,2022-2023,All drugs,-76.965232,-3.75643092288692,No significant change
+PA,2023-2024,All drugs,-76.965232,-11.621406804000701,Significant decline
+RI,2017-2018,All drugs,-71.450484,-1.8758301568668811,No significant change
+RI,2022-2023,All drugs,-71.450484,-0.7523476957138608,No significant change
+RI,2023-2024,All drugs,-71.450484,-8.960466517315535,Significant decline
+SC,2017-2018,All drugs,-80.996482,2.2443779878883805,No significant change
+SC,2022-2023,All drugs,-80.996482,-3.6415457459997165,No significant change
+SC,2023-2024,All drugs,-80.996482,-13.565788226659324,Significant decline
+SD,2017-2018,All drugs,-98.922285,-1.6626349857837714,No significant change
+SD,2022-2023,All drugs,-98.922285,0.24821072533162486,No significant change
+SD,2023-2024,All drugs,-98.922285,0.11161017809361039,No significant change
+TN,2017-2018,All drugs,-86.332487,0.923280748499301,No significant change
+TN,2022-2023,All drugs,-86.332487,-3.8088034397567183,No significant change
+TN,2023-2024,All drugs,-86.332487,-16.768998286402383,Significant decline
+TX,2017-2018,All drugs,-97.328656,-0.06249652897676191,No significant change
+TX,2022-2023,All drugs,-97.328656,0.07154223899077006,No significant change
+TX,2023-2024,All drugs,-97.328656,-2.446467291229533,No significant change
+UT,2017-2018,All drugs,-111.948021,-1.3941786021368199,No significant change
+UT,2022-2023,All drugs,-111.948021,1.704769607629788,No significant change
+UT,2023-2024,All drugs,-111.948021,-1.097207552690262,No significant change
+VT,2017-2018,All drugs,-72.82424,3.5971879155465754,No significant change
+VT,2022-2023,All drugs,-72.82424,-2.952387726935904,No significant change
+VT,2023-2024,All drugs,-72.82424,-9.578587278626717,No significant change
+VA,2017-2018,All drugs,-77.765608,-0.687262889273056,No significant change
+VA,2022-2023,All drugs,-77.765608,-0.45333009336933616,No significant change
+VA,2023-2024,All drugs,-77.765608,-10.758760294532992,Significant decline
+WA,2017-2018,All drugs,-121.63262,-0.29763385404696036,No significant change
+WA,2022-2023,All drugs,-121.63262,8.133805549547814,Significant increase
+WA,2023-2024,All drugs,-121.63262,-4.573209621934054,No significant change
+WV,2017-2018,All drugs,-80.671314,-6.029370211981064,No significant change
+WV,2022-2023,All drugs,-80.671314,0.5262696428631145,No significant change
+WV,2023-2024,All drugs,-80.671314,-31.766800149235724,Significant decline
+WI,2017-2018,All drugs,-89.031445,-1.9004047874631786,No significant change
+WI,2022-2023,All drugs,-89.031445,-1.0351566844215145,No significant change
+WI,2023-2024,All drugs,-89.031445,-10.972634085281985,Significant decline
+WY,2017-2018,All drugs,-106.984779,-1.0340099079380984,No significant change
+WY,2022-2023,All drugs,-106.984779,1.6838143440515383,No significant change
+WY,2023-2024,All drugs,-106.984779,-3.6816434476149293,No significant change
+AL,2017-2018,Fentanyl-involved,-86.753353,-1.079569716002272,Significant decline
+AL,2022-2023,Fentanyl-involved,-86.753353,2.603562970139283,No significant change
+AL,2023-2024,Fentanyl-involved,-86.753353,-7.980808649737551,Significant decline
+AK,2017-2018,Fentanyl-involved,-148.961508,-2.6705592537012066,Significant decline
+AK,2022-2023,Fentanyl-involved,-148.961508,16.592596147903855,Significant increase
+AK,2023-2024,Fentanyl-involved,-148.961508,-4.45454680746249,No significant change
+AZ,2017-2018,Fentanyl-involved,-111.882468,3.8148194328320226,Significant increase
+AZ,2022-2023,Fentanyl-involved,-111.882468,-0.0925605392649838,No significant change
+AZ,2023-2024,Fentanyl-involved,-111.882468,-4.100330749877716,No significant change
+AR,2017-2018,Fentanyl-involved,-92.713212,1.0244026528753385,Significant increase
+AR,2022-2023,Fentanyl-involved,-92.713212,-1.9383284890852555,No significant change
+AR,2023-2024,Fentanyl-involved,-92.713212,-4.3952423221240515,Significant decline
+CA,2017-2018,Fentanyl-involved,-119.347852,0.8091442508233772,Significant increase
+CA,2022-2023,Fentanyl-involved,-119.347852,1.5180940503659681,No significant change
+CA,2023-2024,Fentanyl-involved,-119.347852,-5.776069812045597,Significant decline
+CO,2017-2018,Fentanyl-involved,-105.185361,0.20061698332271907,No significant change
+CO,2022-2023,Fentanyl-involved,-105.185361,2.7309795401791,No significant change
+CO,2023-2024,Fentanyl-involved,-105.185361,-5.812999934571997,Significant decline
+CT,2017-2018,Fentanyl-involved,-72.878714,2.147876162228568,No significant change
+CT,2022-2023,Fentanyl-involved,-72.878714,-4.133206712687897,No significant change
+CT,2023-2024,Fentanyl-involved,-72.878714,-8.97217336820201,Significant decline
+DE,2017-2018,Fentanyl-involved,-75.547709,12.813107197745072,Significant increase
+DE,2022-2023,Fentanyl-involved,-75.547709,-2.6932068449898385,No significant change
+DE,2023-2024,Fentanyl-involved,-75.547709,-18.36721691165065,Significant decline
+DC,2017-2018,Fentanyl-involved,-77.013993,-2.450533953493494,No significant change
+DC,2022-2023,Fentanyl-involved,-77.013993,1.901145581622817,No significant change
+DC,2023-2024,Fentanyl-involved,-77.013993,-15.642766554509219,Significant decline
+FL,2017-2018,Fentanyl-involved,-81.636016,-0.2874900777014502,No significant change
+FL,2022-2023,Fentanyl-involved,-81.636016,-3.177065220138443,No significant change
+FL,2023-2024,Fentanyl-involved,-81.636016,-8.039746974897065,Significant decline
+GA,2017-2018,Fentanyl-involved,-83.891248,-0.6949966116187232,No significant change
+GA,2022-2023,Fentanyl-involved,-83.891248,-0.5762743747007805,No significant change
+GA,2023-2024,Fentanyl-involved,-83.891248,-5.526366057308674,Significant decline
+HI,2017-2018,Fentanyl-involved,-157.485304,0.5147663134515028,No significant change
+HI,2022-2023,Fentanyl-involved,-157.485304,2.405977655524804,Significant increase
+HI,2023-2024,Fentanyl-involved,-157.485304,-1.5520529013817195,No significant change
+ID,2017-2018,Fentanyl-involved,-115.22461,0.4331190499172023,No significant change
+ID,2022-2023,Fentanyl-involved,-115.22461,0.5266700312536409,No significant change
+ID,2023-2024,Fentanyl-involved,-115.22461,-3.903510993214041,Significant decline
+IL,2017-2018,Fentanyl-involved,-88.372974,2.6343527445546835,Significant increase
+IL,2022-2023,Fentanyl-involved,-88.372974,-2.1882103275615927,No significant change
+IL,2023-2024,Fentanyl-involved,-88.372974,-7.437145540519556,Significant decline
+IN,2017-2018,Fentanyl-involved,-86.251589,0.9115864230230738,No significant change
+IN,2022-2023,Fentanyl-involved,-86.251589,-5.156181675212393,No significant change
+IN,2023-2024,Fentanyl-involved,-86.251589,-8.574713866792363,Significant decline
+IA,2017-2018,Fentanyl-involved,-93.037218,-0.36531490108460857,No significant change
+IA,2022-2023,Fentanyl-involved,-93.037218,0.0093073958810756,No significant change
+IA,2023-2024,Fentanyl-involved,-93.037218,-2.543364960270156,Significant decline
+KS,2017-2018,Fentanyl-involved,-96.409286,0.5540713503901559,No significant change
+KS,2022-2023,Fentanyl-involved,-96.409286,-2.5777026198673814,No significant change
+KS,2023-2024,Fentanyl-involved,-96.409286,-2.0808905655688514,No significant change
+KY,2017-2018,Fentanyl-involved,-85.261296,-1.0985075396033008,No significant change
+KY,2022-2023,Fentanyl-involved,-85.261296,-3.497574306299598,No significant change
+KY,2023-2024,Fentanyl-involved,-85.261296,-14.186873115495596,Significant decline
+LA,2017-2018,Fentanyl-involved,-91.474266,1.3637986601172374,Significant increase
+LA,2022-2023,Fentanyl-involved,-91.474266,-4.094704821378198,No significant change
+LA,2023-2024,Fentanyl-involved,-91.474266,-9.041564224398124,Significant decline
+ME,2017-2018,Fentanyl-involved,-69.764596,-3.694197133100345,No significant change
+ME,2022-2023,Fentanyl-involved,-69.764596,-6.956681434010091,No significant change
+ME,2023-2024,Fentanyl-involved,-69.764596,-11.298960883626805,Significant decline
+MD,2017-2018,Fentanyl-involved,-76.802227,4.23985173542776,No significant change
+MD,2022-2023,Fentanyl-involved,-76.802227,-1.052551354297713,No significant change
+MD,2023-2024,Fentanyl-involved,-76.802227,-11.406177944508608,Significant decline
+MA,2017-2018,Fentanyl-involved,-71.350366,2.2905782313908842,No significant change
+MA,2022-2023,Fentanyl-involved,-71.350366,-2.7229030707030213,No significant change
+MA,2023-2024,Fentanyl-involved,-71.350366,-11.147904372213892,Significant decline
+MI,2017-2018,Fentanyl-involved,-84.213172,1.7816226925685525,No significant change
+MI,2022-2023,Fentanyl-involved,-84.213172,-1.2199659260546147,No significant change
+MI,2023-2024,Fentanyl-involved,-84.213172,-9.489334982632476,Significant decline
+MN,2017-2018,Fentanyl-involved,-93.558751,0.3246964384237936,No significant change
+MN,2022-2023,Fentanyl-involved,-93.558751,-0.5190886823959912,No significant change
+MN,2023-2024,Fentanyl-involved,-93.558751,-5.813944043337358,Significant decline
+MS,2017-2018,Fentanyl-involved,-89.566275,-0.24145791419080526,No significant change
+MS,2022-2023,Fentanyl-involved,-89.566275,-1.6468494921310213,No significant change
+MS,2023-2024,Fentanyl-involved,-89.566275,-6.898082206984708,Significant decline
+MO,2017-2018,Fentanyl-involved,-92.234929,4.378366020644951,Significant increase
+MO,2022-2023,Fentanyl-involved,-92.234929,-1.7619545271095767,No significant change
+MO,2023-2024,Fentanyl-involved,-92.234929,-9.38767308276804,Significant decline
+MT,2017-2018,Fentanyl-involved,-111.318567,0.49946409314562007,No significant change
+MT,2022-2023,Fentanyl-involved,-111.318567,-0.16133311398838643,No significant change
+MT,2023-2024,Fentanyl-involved,-111.318567,-2.1788067535105275,No significant change
+NE,2017-2018,Fentanyl-involved,-97.222143,0.19070521921087422,No significant change
+NE,2022-2023,Fentanyl-involved,-97.222143,-2.203180975987388,Significant decline
+NE,2023-2024,Fentanyl-involved,-97.222143,-0.5931092008475055,No significant change
+NV,2017-2018,Fentanyl-involved,-116.173753,0.5720510381366577,No significant change
+NV,2022-2023,Fentanyl-involved,-116.173753,7.25388453094318,Significant increase
+NV,2023-2024,Fentanyl-involved,-116.173753,-1.6949972542075942,No significant change
+NH,2017-2018,Fentanyl-involved,-71.455608,1.2701534333244804,No significant change
+NH,2022-2023,Fentanyl-involved,-71.455608,-2.625631910818367,No significant change
+NH,2023-2024,Fentanyl-involved,-71.455608,-11.472721828656752,Significant decline
+NJ,2017-2018,Fentanyl-involved,-74.424465,9.597645152151813,Significant increase
+NJ,2022-2023,Fentanyl-involved,-74.424465,-3.409746948139302,No significant change
+NJ,2023-2024,Fentanyl-involved,-74.424465,-7.698966088448236,Significant decline
+NM,2017-2018,Fentanyl-involved,-106.332167,1.6218972435347285,No significant change
+NM,2022-2023,Fentanyl-involved,-106.332167,0.29224798768822463,No significant change
+NM,2023-2024,Fentanyl-involved,-106.332167,-12.037263085432414,Significant decline
+NY,2017-2018,Fentanyl-involved,-74.590827,-0.22686629365430086,No significant change
+NY,2022-2023,Fentanyl-involved,-74.590827,-0.38226327593514037,No significant change
+NY,2023-2024,Fentanyl-involved,-74.590827,-9.292230659575974,Significant decline
+NC,2017-2018,Fentanyl-involved,-79.675021,-0.26453765783807687,No significant change
+NC,2022-2023,Fentanyl-involved,-79.675021,-6.3925776353544,No significant change
+NC,2023-2024,Fentanyl-involved,-79.675021,-8.182542787152087,Significant decline
+ND,2017-2018,Fentanyl-involved,-99.444952,-0.10577739373361036,No significant change
+ND,2022-2023,Fentanyl-involved,-99.444952,-1.0329304499449365,No significant change
+ND,2023-2024,Fentanyl-involved,-99.444952,-4.1748338031379815,Significant decline
+OH,2017-2018,Fentanyl-involved,-82.796902,-6.867934103583047,Significant decline
+OH,2022-2023,Fentanyl-involved,-82.796902,-3.9007001912609205,No significant change
+OH,2023-2024,Fentanyl-involved,-82.796902,-13.553542300487857,Significant decline
+OK,2017-2018,Fentanyl-involved,-96.854171,-0.5739476602713025,No significant change
+OK,2022-2023,Fentanyl-involved,-96.854171,2.832807870957566,No significant change
+OK,2023-2024,Fentanyl-involved,-96.854171,-6.013600264800107,Significant decline
+OR,2017-2018,Fentanyl-involved,-122.588257,0.2997309024761504,No significant change
+OR,2022-2023,Fentanyl-involved,-122.588257,9.641741692652483,Significant increase
+OR,2023-2024,Fentanyl-involved,-122.588257,-6.5455239276957204,Significant decline
+PA,2017-2018,Fentanyl-involved,-76.965232,3.542964537397696,No significant change
+PA,2022-2023,Fentanyl-involved,-76.965232,-3.2095230306193114,No significant change
+PA,2023-2024,Fentanyl-involved,-76.965232,-10.364379302102948,Significant decline
+RI,2017-2018,Fentanyl-involved,-71.450484,0.23969997296160897,No significant change
+RI,2022-2023,Fentanyl-involved,-71.450484,0.916887178597863,No significant change
+RI,2023-2024,Fentanyl-involved,-71.450484,-11.254078097906376,Significant decline
+SC,2017-2018,Fentanyl-involved,-80.996482,2.249240874063433,No significant change
+SC,2022-2023,Fentanyl-involved,-80.996482,-2.4869851772501876,No significant change
+SC,2023-2024,Fentanyl-involved,-80.996482,-12.447311947524272,Significant decline
+SD,2017-2018,Fentanyl-involved,-98.922285,-0.11732600387580948,No significant change
+SD,2022-2023,Fentanyl-involved,-98.922285,0.6543487482822238,No significant change
+SD,2023-2024,Fentanyl-involved,-98.922285,-1.438682133805459,No significant change
+TN,2017-2018,Fentanyl-involved,-86.332487,3.4955201016079873,Significant increase
+TN,2022-2023,Fentanyl-involved,-86.332487,-1.3878439868599055,No significant change
+TN,2023-2024,Fentanyl-involved,-86.332487,-16.428231172506482,Significant decline
+TX,2017-2018,Fentanyl-involved,-97.328656,-0.0030766671085821905,No significant change
+TX,2022-2023,Fentanyl-involved,-97.328656,0.30943141905625726,No significant change
+TX,2023-2024,Fentanyl-involved,-97.328656,-2.312508968716238,Significant decline
+UT,2017-2018,Fentanyl-involved,-111.948021,-0.22515193233083042,No significant change
+UT,2022-2023,Fentanyl-involved,-111.948021,3.767510596333547,Significant increase
+UT,2023-2024,Fentanyl-involved,-111.948021,-1.4018707769490844,No significant change
+VT,2017-2018,Fentanyl-involved,-72.82424,5.249491000555107,No significant change
+VT,2022-2023,Fentanyl-involved,-72.82424,-1.6459865946963035,No significant change
+VT,2023-2024,Fentanyl-involved,-72.82424,-9.279992651825147,No significant change
+VA,2017-2018,Fentanyl-involved,-77.765608,0.1866879959857448,No significant change
+VA,2022-2023,Fentanyl-involved,-77.765608,-0.5180743487477314,No significant change
+VA,2023-2024,Fentanyl-involved,-77.765608,-10.304574221830013,Significant decline
+WA,2017-2018,Fentanyl-involved,-121.63262,0.9802721608853711,Significant increase
+WA,2022-2023,Fentanyl-involved,-121.63262,8.796702902598218,Significant increase
+WA,2023-2024,Fentanyl-involved,-121.63262,-4.719497380292054,No significant change
+WV,2017-2018,Fentanyl-involved,-80.671314,-3.0552919677227646,No significant change
+WV,2022-2023,Fentanyl-involved,-80.671314,1.639453270386006,No significant change
+WV,2023-2024,Fentanyl-involved,-80.671314,-31.838115638241895,Significant decline
+WI,2017-2018,Fentanyl-involved,-89.031445,0.8201392071956117,No significant change
+WI,2022-2023,Fentanyl-involved,-89.031445,-0.403951327508203,No significant change
+WI,2023-2024,Fentanyl-involved,-89.031445,-10.995341688532063,Significant decline
+WY,2017-2018,Fentanyl-involved,-106.984779,-1.2356280688461283,No significant change
+WY,2022-2023,Fentanyl-involved,-106.984779,-0.6194126219439592,No significant change
+WY,2023-2024,Fentanyl-involved,-106.984779,-3.695417439915268,No significant change
+AL,2017-2018,Non-fentanyl,-86.753353,0.9051602593757965,No significant change
+AL,2022-2023,Non-fentanyl,-86.753353,-0.3893403255964799,No significant change
+AL,2023-2024,Non-fentanyl,-86.753353,-1.0048056328413122,No significant change
+AK,2017-2018,Non-fentanyl,-148.961508,0.19572572689473347,No significant change
+AK,2022-2023,Non-fentanyl,-148.961508,-0.06672870150792606,No significant change
+AK,2023-2024,Non-fentanyl,-148.961508,0.7226254885629453,No significant change
+AZ,2017-2018,Non-fentanyl,-111.882468,-0.14083089215972847,No significant change
+AZ,2022-2023,Non-fentanyl,-111.882468,-1.119234794954229,No significant change
+AZ,2023-2024,Non-fentanyl,-111.882468,1.1457385051547893,No significant change
+AR,2017-2018,Non-fentanyl,-92.713212,2.1963516176930558,Significant increase
+AR,2022-2023,Non-fentanyl,-92.713212,-0.9193331177943974,No significant change
+AR,2023-2024,Non-fentanyl,-92.713212,0.8101389767310193,No significant change
+CA,2017-2018,Non-fentanyl,-119.347852,0.4721900519427464,No significant change
+CA,2022-2023,Non-fentanyl,-119.347852,-0.2920144311127446,No significant change
+CA,2023-2024,Non-fentanyl,-119.347852,0.3438099640259968,No significant change
+CO,2017-2018,Non-fentanyl,-105.185361,0.822762752188801,No significant change
+CO,2022-2023,Non-fentanyl,-105.185361,-1.507654696401524,No significant change
+CO,2023-2024,Non-fentanyl,-105.185361,0.5337245418453165,No significant change
+CT,2017-2018,Non-fentanyl,-72.878714,-2.6263191836948843,Significant decline
+CT,2022-2023,Non-fentanyl,-72.878714,-0.12989161689712203,No significant change
+CT,2023-2024,Non-fentanyl,-72.878714,0.2606941569128609,No significant change
+DE,2017-2018,Non-fentanyl,-75.547709,-2.486966170211519,No significant change
+DE,2022-2023,Non-fentanyl,-75.547709,0.2180673511219231,No significant change
+DE,2023-2024,Non-fentanyl,-75.547709,-1.9860629315926508,No significant change
+DC,2017-2018,Non-fentanyl,-77.013993,-5.171618358645397,Significant decline
+DC,2022-2023,Non-fentanyl,-77.013993,-3.58182644392003,No significant change
+DC,2023-2024,Non-fentanyl,-77.013993,-0.42361031218788797,No significant change
+FL,2017-2018,Non-fentanyl,-81.636016,-0.3942500219473953,No significant change
+FL,2022-2023,Non-fentanyl,-81.636016,-0.705444997843913,No significant change
+FL,2023-2024,Non-fentanyl,-81.636016,-0.1643284265301332,No significant change
+GA,2017-2018,Non-fentanyl,-83.891248,-0.4618515905958621,No significant change
+GA,2022-2023,Non-fentanyl,-83.891248,-0.4009354208543716,No significant change
+GA,2023-2024,Non-fentanyl,-83.891248,-0.6522431200413262,No significant change
+HI,2017-2018,Non-fentanyl,-157.485304,1.1826180223421465,No significant change
+HI,2022-2023,Non-fentanyl,-157.485304,0.4699321095936756,No significant change
+HI,2023-2024,Non-fentanyl,-157.485304,0.6619507183480495,No significant change
+ID,2017-2018,Non-fentanyl,-115.22461,0.7341554400909129,No significant change
+ID,2022-2023,Non-fentanyl,-115.22461,-0.5066016470164257,No significant change
+ID,2023-2024,Non-fentanyl,-115.22461,0.7142069812679699,No significant change
+IL,2017-2018,Non-fentanyl,-88.372974,-1.5236695839766294,Significant decline
+IL,2022-2023,Non-fentanyl,-88.372974,-0.42883191787618546,No significant change
+IL,2023-2024,Non-fentanyl,-88.372974,0.0895837885748147,No significant change
+IN,2017-2018,Non-fentanyl,-86.251589,-0.6899887957565837,No significant change
+IN,2022-2023,Non-fentanyl,-86.251589,-0.4726220871238625,No significant change
+IN,2023-2024,Non-fentanyl,-86.251589,0.15814268204136656,No significant change
+IA,2017-2018,Non-fentanyl,-93.037218,-0.3443671931532198,No significant change
+IA,2022-2023,Non-fentanyl,-93.037218,-1.4732295772934458,Significant decline
+IA,2023-2024,Non-fentanyl,-93.037218,1.2717202076341405,Significant increase
+KS,2017-2018,Non-fentanyl,-96.409286,-0.2559802388847016,No significant change
+KS,2022-2023,Non-fentanyl,-96.409286,-1.0716799499254164,No significant change
+KS,2023-2024,Non-fentanyl,-96.409286,-0.43006473510416643,No significant change
+KY,2017-2018,Non-fentanyl,-85.261296,-0.9482092044847243,No significant change
+KY,2022-2023,Non-fentanyl,-85.261296,-0.33620655340108346,No significant change
+KY,2023-2024,Non-fentanyl,-85.261296,0.2039649208503754,No significant change
+LA,2017-2018,Non-fentanyl,-91.474266,-1.1066068768315647,No significant change
+LA,2022-2023,Non-fentanyl,-91.474266,0.726134674636957,No significant change
+LA,2023-2024,Non-fentanyl,-91.474266,-1.996289956180607,Significant decline
+ME,2017-2018,Non-fentanyl,-69.764596,-1.8562210142150266,No significant change
+ME,2022-2023,Non-fentanyl,-69.764596,-1.4689065425883672,No significant change
+ME,2023-2024,Non-fentanyl,-69.764596,1.2630899116010166,No significant change
+MD,2017-2018,Non-fentanyl,-76.802227,-1.9926558137244272,Significant decline
+MD,2022-2023,Non-fentanyl,-76.802227,0.24590195238225793,No significant change
+MD,2023-2024,Non-fentanyl,-76.802227,-0.11533289755331626,No significant change
+MA,2017-2018,Non-fentanyl,-71.350366,-1.4124551490377144,Significant decline
+MA,2022-2023,Non-fentanyl,-71.350366,-0.03899442971525018,No significant change
+MA,2023-2024,Non-fentanyl,-71.350366,-0.4099587061383666,No significant change
+MI,2017-2018,Non-fentanyl,-84.213172,-1.093057219774301,No significant change
+MI,2022-2023,Non-fentanyl,-84.213172,-0.09410935942056584,No significant change
+MI,2023-2024,Non-fentanyl,-84.213172,0.06005948696803442,No significant change
+MN,2017-2018,Non-fentanyl,-93.558751,-2.117978199309551,Significant decline
+MN,2022-2023,Non-fentanyl,-93.558751,0.07592649782046723,No significant change
+MN,2023-2024,Non-fentanyl,-93.558751,0.27036333999094103,No significant change
+MS,2017-2018,Non-fentanyl,-89.566275,-0.38619019766755075,No significant change
+MS,2022-2023,Non-fentanyl,-89.566275,0.017859901113172993,No significant change
+MS,2023-2024,Non-fentanyl,-89.566275,0.7134256500132511,No significant change
+MO,2017-2018,Non-fentanyl,-92.234929,-0.4395362224376146,No significant change
+MO,2022-2023,Non-fentanyl,-92.234929,-1.1490358924136832,No significant change
+MO,2023-2024,Non-fentanyl,-92.234929,-0.090834181035616815,No significant change
+MT,2017-2018,Non-fentanyl,-111.318567,0.14984468794253894,No significant change
+MT,2022-2023,Non-fentanyl,-111.318567,-0.8179112949472594,No significant change
+MT,2023-2024,Non-fentanyl,-111.318567,0.6342304940090195,No significant change
+NE,2017-2018,Non-fentanyl,-97.222143,0.16160114187049024,No significant change
+NE,2022-2023,Non-fentanyl,-97.222143,-0.10779613818170201,No significant change
+NE,2023-2024,Non-fentanyl,-97.222143,-0.0808611913053495,No significant change
+NV,2017-2018,Non-fentanyl,-116.173753,1.5390950412463384,No significant change
+NV,2022-2023,Non-fentanyl,-116.173753,0.6022734764119709,No significant change
+NV,2023-2024,Non-fentanyl,-116.173753,-0.9064717992030217,No significant change
+NH,2017-2018,Non-fentanyl,-71.455608,-1.726986427967122,Significant decline
+NH,2022-2023,Non-fentanyl,-71.455608,-0.3638544835376198,No significant change
+NH,2023-2024,Non-fentanyl,-71.455608,-0.12247979248988572,No significant change
+NJ,2017-2018,Non-fentanyl,-74.424465,-0.9855187152674597,Significant decline
+NJ,2022-2023,Non-fentanyl,-74.424465,-0.12769568937211265,No significant change
+NJ,2023-2024,Non-fentanyl,-74.424465,0.15810445227406347,No significant change
+NM,2017-2018,Non-fentanyl,-106.332167,-0.22858388396014884,No significant change
+NM,2022-2023,Non-fentanyl,-106.332167,0.7123032414512791,No significant change
+NM,2023-2024,Non-fentanyl,-106.332167,0.35679906502297376,No significant change
+NY,2017-2018,Non-fentanyl,-74.590827,-0.41430583834208506,No significant change
+NY,2022-2023,Non-fentanyl,-74.590827,-0.07956663011221204,No significant change
+NY,2023-2024,Non-fentanyl,-74.590827,0.145864376367072,No significant change
+NC,2017-2018,Non-fentanyl,-79.675021,-1.250140777700255,No significant change
+NC,2022-2023,Non-fentanyl,-79.675021,-1.5585918239565764,Significant decline
+NC,2023-2024,Non-fentanyl,-79.675021,0.6194329944670146,No significant change
+ND,2017-2018,Non-fentanyl,-99.444952,1.3094011710595703,No significant change
+ND,2022-2023,Non-fentanyl,-99.444952,0.16266709907808696,No significant change
+ND,2023-2024,Non-fentanyl,-99.444952,-0.9614953381930456,No significant change
+OH,2017-2018,Non-fentanyl,-82.796902,-2.3976983347102334,Significant decline
+OH,2022-2023,Non-fentanyl,-82.796902,0.4878528919777127,No significant change
+OH,2023-2024,Non-fentanyl,-82.796902,-0.18412266279587747,No significant change
+OK,2017-2018,Non-fentanyl,-96.854171,-0.231041358509267,No significant change
+OK,2022-2023,Non-fentanyl,-96.854171,0.023592658025958172,No significant change
+OK,2023-2024,Non-fentanyl,-96.854171,-0.6765746206149288,No significant change
+OR,2017-2018,Non-fentanyl,-122.588257,0.030347117646047864,No significant change
+OR,2022-2023,Non-fentanyl,-122.588257,-0.3244571971524517,No significant change
+OR,2023-2024,Non-fentanyl,-122.588257,-0.31934031789904865,No significant change
+PA,2017-2018,Non-fentanyl,-76.965232,0.921335165871949,Significant increase
+PA,2022-2023,Non-fentanyl,-76.965232,-0.41498730247799,No significant change
+PA,2023-2024,Non-fentanyl,-76.965232,0.0341814164797357,No significant change
+RI,2017-2018,Non-fentanyl,-71.450484,-1.6991077889916326,No significant change
+RI,2022-2023,Non-fentanyl,-71.450484,-2.3060436997213127,Significant decline
+RI,2023-2024,Non-fentanyl,-71.450484,0.976679489490157,No significant change
+SC,2017-2018,Non-fentanyl,-80.996482,1.0949871347166118,No significant change
+SC,2022-2023,Non-fentanyl,-80.996482,-0.9769797767112299,No significant change
+SC,2023-2024,Non-fentanyl,-80.996482,-0.24101468792327607,No significant change
+SD,2017-2018,Non-fentanyl,-98.922285,0.3151266468422947,No significant change
+SD,2022-2023,Non-fentanyl,-98.922285,0.13619815057591303,No significant change
+SD,2023-2024,Non-fentanyl,-98.922285,1.9045795549742082,No significant change
+TN,2017-2018,Non-fentanyl,-86.332487,-1.8230173970210288,Significant decline
+TN,2022-2023,Non-fentanyl,-86.332487,-0.9701334798366366,No significant change
+TN,2023-2024,Non-fentanyl,-86.332487,0.2974512393976697,No significant change
+TX,2017-2018,Non-fentanyl,-97.328656,-0.17532078372819798,No significant change
+TX,2022-2023,Non-fentanyl,-97.328656,-0.3610240751092972,No significant change
+TX,2023-2024,Non-fentanyl,-97.328656,-0.3231620871790595,No significant change
+UT,2017-2018,Non-fentanyl,-111.948021,-0.8325842144721362,No significant change
+UT,2022-2023,Non-fentanyl,-111.948021,-0.6554105199516902,No significant change
+UT,2023-2024,Non-fentanyl,-111.948021,0.42247605128114507,No significant change
+VT,2017-2018,Non-fentanyl,-72.82424,-1.2702231598290508,No significant change
+VT,2022-2023,Non-fentanyl,-72.82424,0.22891939920194,No significant change
+VT,2023-2024,Non-fentanyl,-72.82424,-0.2447925173991954,No significant change
+VA,2017-2018,Non-fentanyl,-77.765608,-0.8199586731684703,No significant change
+VA,2022-2023,Non-fentanyl,-77.765608,-0.016297973207390078,No significant change
+VA,2023-2024,Non-fentanyl,-77.765608,-0.2259586737305043,No significant change
+WA,2017-2018,Non-fentanyl,-121.63262,-0.37396246153188173,No significant change
+WA,2022-2023,Non-fentanyl,-121.63262,-0.6140222430396718,No significant change
+WA,2023-2024,Non-fentanyl,-121.63262,-0.3355755708525702,No significant change
+WV,2017-2018,Non-fentanyl,-80.671314,-3.7480145610628455,Significant decline
+WV,2022-2023,Non-fentanyl,-80.671314,-3.8709233350690955,Significant decline
+WV,2023-2024,Non-fentanyl,-80.671314,1.3876473641877158,No significant change
+WI,2017-2018,Non-fentanyl,-89.031445,-2.1450611742033825,Significant decline
+WI,2022-2023,Non-fentanyl,-89.031445,-0.5942005051737707,No significant change
+WI,2023-2024,Non-fentanyl,-89.031445,0.4718408626415214,No significant change
+WY,2017-2018,Non-fentanyl,-106.984779,-0.7113303371985517,No significant change
+WY,2022-2023,Non-fentanyl,-106.984779,2.3907799930319573,No significant change
+WY,2023-2024,Non-fentanyl,-106.984779,0.7880161632968808,No significant change
+AL,2017-2018,Unspecified,-86.753353,-1.09185887556311,No significant change
+AL,2022-2023,Unspecified,-86.753353,0.0792684499717773,No significant change
+AL,2023-2024,Unspecified,-86.753353,0.3034405521125853,No significant change
+AK,2017-2018,Unspecified,-148.961508,-3.2307037679321944,No significant change
+AK,2022-2023,Unspecified,-148.961508,-0.597733568447261,No significant change
+AK,2023-2024,Unspecified,-148.961508,-0.5975730205078541,No significant change
+AZ,2017-2018,Unspecified,-111.882468,-1.460232163363637,No significant change
+AZ,2022-2023,Unspecified,-111.882468,-0.31606000686517816,No significant change
+AZ,2023-2024,Unspecified,-111.882468,0.28187261331945945,No significant change
+AR,2017-2018,Unspecified,-92.713212,-3.0271600941482424,Significant decline
+AR,2022-2023,Unspecified,-92.713212,-1.0990896391865883,Significant decline
+AR,2023-2024,Unspecified,-92.713212,-0.23472119071919378,No significant change
+CA,2017-2018,Unspecified,-119.347852,-0.18326130209777153,No significant change
+CA,2022-2023,Unspecified,-119.347852,-0.3867669078736238,No significant change
+CA,2023-2024,Unspecified,-119.347852,-0.4031649991850039,No significant change
+CO,2017-2018,Unspecified,-105.185361,-2.023319973959358,Significant decline
+CO,2022-2023,Unspecified,-105.185361,-0.38158146823897354,No significant change
+CO,2023-2024,Unspecified,-105.185361,0.6145933016675261,No significant change
+CT,2017-2018,Unspecified,-72.878714,0.06474131659387168,No significant change
+CT,2022-2023,Unspecified,-72.878714,-0.63646787839578,Significant decline
+CT,2023-2024,Unspecified,-72.878714,0.19863286255460474,No significant change
+DE,2017-2018,Unspecified,-75.547709,-3.9475408097869464,Significant decline
+DE,2022-2023,Unspecified,-75.547709,-0.29660728937809383,No significant change
+DE,2023-2024,Unspecified,-75.547709,0.3885679600601083,No significant change
+DC,2017-2018,Unspecified,-77.013993,-0.3269268840134757,No significant change
+DC,2022-2023,Unspecified,-77.013993,-2.3515424591149534,Significant decline
+DC,2023-2024,Unspecified,-77.013993,-1.5177267622791308,Significant decline
+FL,2017-2018,Unspecified,-81.636016,-1.5188087484120965,Significant decline
+FL,2022-2023,Unspecified,-81.636016,0.07783666104474628,No significant change
+FL,2023-2024,Unspecified,-81.636016,-1.6019963028479298,Significant decline
+GA,2017-2018,Unspecified,-83.891248,-0.38297760235801265,No significant change
+GA,2022-2023,Unspecified,-83.891248,-0.3299142070441613,No significant change
+GA,2023-2024,Unspecified,-83.891248,0.7488246294479525,Significant increase
+HI,2017-2018,Unspecified,-157.485304,-1.7671036445618558,Significant decline
+HI,2022-2023,Unspecified,-157.485304,-0.5457942040957773,No significant change
+HI,2023-2024,Unspecified,-157.485304,-0.06308454205281826,No significant change
+ID,2017-2018,Unspecified,-115.22461,-1.0162821062033212,No significant change
+ID,2022-2023,Unspecified,-115.22461,-0.2416639051295922,No significant change
+ID,2023-2024,Unspecified,-115.22461,0.07014330109896867,No significant change
+IL,2017-2018,Unspecified,-88.372974,-1.3362061528362408,Significant decline
+IL,2022-2023,Unspecified,-88.372974,-0.11790855836213328,No significant change
+IL,2023-2024,Unspecified,-88.372974,-0.27158908043182123,No significant change
+IN,2017-2018,Unspecified,-86.251589,-4.025981062420496,Significant decline
+IN,2022-2023,Unspecified,-86.251589,-1.186039149379444,No significant change
+IN,2023-2024,Unspecified,-86.251589,-0.19846508590598375,No significant change
+IA,2017-2018,Unspecified,-93.037218,-1.217896365400746,No significant change
+IA,2022-2023,Unspecified,-93.037218,1.0287904994185733,No significant change
+IA,2023-2024,Unspecified,-93.037218,0.30674413158671604,No significant change
+KS,2017-2018,Unspecified,-96.409286,0.22000564143981155,No significant change
+KS,2022-2023,Unspecified,-96.409286,0.1943530365443581,No significant change
+KS,2023-2024,Unspecified,-96.409286,-0.3138272091377101,No significant change
+KY,2017-2018,Unspecified,-85.261296,-4.03881154519802,Significant decline
+KY,2022-2023,Unspecified,-85.261296,-1.5678287588254936,No significant change
+KY,2023-2024,Unspecified,-85.261296,-0.2280465793024809,No significant change
+LA,2017-2018,Unspecified,-91.474266,0.6784157116275252,No significant change
+LA,2022-2023,Unspecified,-91.474266,-0.7174708297538089,No significant change
+LA,2023-2024,Unspecified,-91.474266,-6.002385575999268,Significant decline
+ME,2017-2018,Unspecified,-69.764596,-0.8605982942883493,No significant change
+ME,2022-2023,Unspecified,-69.764596,-0.8825417040918985,No significant change
+ME,2023-2024,Unspecified,-69.764596,0.7359092483891512,No significant change
+MD,2017-2018,Unspecified,-76.802227,-1.5935663241044915,Significant decline
+MD,2022-2023,Unspecified,-76.802227,-0.3240463204440586,No significant change
+MD,2023-2024,Unspecified,-76.802227,-0.5203412477947859,No significant change
+MA,2017-2018,Unspecified,-71.350366,0.12957594159440666,No significant change
+MA,2022-2023,Unspecified,-71.350366,-0.5715253375852561,Significant decline
+MA,2023-2024,Unspecified,-71.350366,-0.12132573502391467,No significant change
+MI,2017-2018,Unspecified,-84.213172,-1.549231438095667,Significant decline
+MI,2022-2023,Unspecified,-84.213172,-0.451218295281641,No significant change
+MI,2023-2024,Unspecified,-84.213172,0.202631892707501,No significant change
+MN,2017-2018,Unspecified,-93.558751,0.027643061576140066,No significant change
+MN,2022-2023,Unspecified,-93.558751,-1.0071065403607713,Significant decline
+MN,2023-2024,Unspecified,-93.558751,-0.1372369198197391,No significant change
+MS,2017-2018,Unspecified,-89.566275,-0.4464997185788434,No significant change
+MS,2022-2023,Unspecified,-89.566275,-0.8680342015902095,No significant change
+MS,2023-2024,Unspecified,-89.566275,-0.39910998657025093,No significant change
+MO,2017-2018,Unspecified,-92.234929,0.21703697797995553,No significant change
+MO,2022-2023,Unspecified,-92.234929,-0.42785639209292897,No significant change
+MO,2023-2024,Unspecified,-92.234929,-0.12660100211891104,No significant change
+MT,2017-2018,Unspecified,-111.318567,-0.08836169748727059,No significant change
+MT,2022-2023,Unspecified,-111.318567,-1.5590616811738842,No significant change
+MT,2023-2024,Unspecified,-111.318567,0.016522298358088224,No significant change
+NE,2017-2018,Unspecified,-97.222143,-1.1669666812215718,No significant change
+NE,2022-2023,Unspecified,-97.222143,-0.5386982806885122,No significant change
+NE,2023-2024,Unspecified,-97.222143,-0.015910948387313224,No significant change
+NV,2017-2018,Unspecified,-116.173753,-2.6642475642988206,Significant decline
+NV,2022-2023,Unspecified,-116.173753,-0.801340858403233,No significant change
+NV,2023-2024,Unspecified,-116.173753,-0.27296127438983797,No significant change
+NH,2017-2018,Unspecified,-71.455608,-0.24182338454550234,No significant change
+NH,2022-2023,Unspecified,-71.455608,-0.6926510914221827,No significant change
+NH,2023-2024,Unspecified,-71.455608,0.7084995166903907,No significant change
+NJ,2017-2018,Unspecified,-74.424465,-6.1331016301974595,Significant decline
+NJ,2022-2023,Unspecified,-74.424465,-0.08359462859244508,No significant change
+NJ,2023-2024,Unspecified,-74.424465,-0.24597645824966138,No significant change
+NM,2017-2018,Unspecified,-106.332167,0.5686462155830532,No significant change
+NM,2022-2023,Unspecified,-106.332167,-2.4626408307878047,No significant change
+NM,2023-2024,Unspecified,-106.332167,-0.01720366097327804,No significant change
+NY,2017-2018,Unspecified,-74.590827,-0.5673869463478839,Significant decline
+NY,2022-2023,Unspecified,-74.590827,-0.16168403108588933,No significant change
+NY,2023-2024,Unspecified,-74.590827,-0.23492888212281987,No significant change
+NC,2017-2018,Unspecified,-79.675021,-0.23545539635479815,No significant change
+NC,2022-2023,Unspecified,-79.675021,-0.32989829131682946,No significant change
+NC,2023-2024,Unspecified,-79.675021,-0.07606178267542472,No significant change
+ND,2017-2018,Unspecified,-99.444952,-0.17369643199768825,No significant change
+ND,2022-2023,Unspecified,-99.444952,-1.6967790082680905,No significant change
+ND,2023-2024,Unspecified,-99.444952,3.0268980479191927,Significant increase
+OH,2017-2018,Unspecified,-82.796902,-1.3867640887081125,Significant decline
+OH,2022-2023,Unspecified,-82.796902,-0.75323087765321906,No significant change
+OH,2023-2024,Unspecified,-82.796902,-0.516203467705388,No significant change
+OK,2017-2018,Unspecified,-96.854171,-0.8502050422874813,No significant change
+OK,2022-2023,Unspecified,-96.854171,-0.9346098266286887,No significant change
+OK,2023-2024,Unspecified,-96.854171,-0.1120264185494847,No significant change
+OR,2017-2018,Unspecified,-122.588257,-0.010962053789102194,No significant change
+OR,2022-2023,Unspecified,-122.588257,0.3543965563308246,No significant change
+OR,2023-2024,Unspecified,-122.588257,0.19684580031061258,No significant change
+PA,2017-2018,Unspecified,-76.965232,-12.425816608054864,Significant decline
+PA,2022-2023,Unspecified,-76.965232,-0.13192058978961504,No significant change
+PA,2023-2024,Unspecified,-76.965232,-1.2912089183774942,Significant decline
+RI,2017-2018,Unspecified,-71.450484,-0.4164223408368366,No significant change
+RI,2022-2023,Unspecified,-71.450484,0.6368088254095865,No significant change
+RI,2023-2024,Unspecified,-71.450484,1.3169320911006785,No significant change
+SC,2017-2018,Unspecified,-80.996482,-1.0998500208916664,No significant change
+SC,2022-2023,Unspecified,-80.996482,-0.17758079203828053,No significant change
+SC,2023-2024,Unspecified,-80.996482,-0.8774615912117838,No significant change
+SD,2017-2018,Unspecified,-98.922285,-1.8604356287502553,Significant decline
+SD,2022-2023,Unspecified,-98.922285,-0.5423361735265136,No significant change
+SD,2023-2024,Unspecified,-98.922285,-0.3542872430751393,No significant change
+TN,2017-2018,Unspecified,-86.332487,-0.7492219560876522,No significant change
+TN,2022-2023,Unspecified,-86.332487,-1.4508259730601878,Significant decline
+TN,2023-2024,Unspecified,-86.332487,-0.6382183532935616,No significant change
+TX,2017-2018,Unspecified,-97.328656,0.11590092186002013,No significant change
+TX,2022-2023,Unspecified,-97.328656,0.12313489504380798,No significant change
+TX,2023-2024,Unspecified,-97.328656,0.18920376466576705,No significant change
+UT,2017-2018,Unspecified,-111.948021,-0.3364424553338547,No significant change
+UT,2022-2023,Unspecified,-111.948021,-1.4073304687520642,No significant change
+UT,2023-2024,Unspecified,-111.948021,-0.11781282702232745,No significant change
+VT,2017-2018,Unspecified,-72.82424,-0.38207992517947936,No significant change
+VT,2022-2023,Unspecified,-72.82424,-1.5353205314415432,No significant change
+VT,2023-2024,Unspecified,-72.82424,-0.053802109402384675,No significant change
+VA,2017-2018,Unspecified,-77.765608,-0.05399221209033093,No significant change
+VA,2022-2023,Unspecified,-77.765608,0.08104222858578311,No significant change
+VA,2023-2024,Unspecified,-77.765608,-0.22822739897247676,No significant change
+WA,2017-2018,Unspecified,-121.63262,-0.9039435534004484,No significant change
+WA,2022-2023,Unspecified,-121.63262,-0.04887511001072466,No significant change
+WA,2023-2024,Unspecified,-121.63262,0.4818633292105592,No significant change
+WV,2017-2018,Unspecified,-80.671314,0.773936316804551,No significant change
+WV,2022-2023,Unspecified,-80.671314,2.7577397075461856,Significant increase
+WV,2023-2024,Unspecified,-80.671314,-1.3163318751815614,No significant change
+WI,2017-2018,Unspecified,-89.031445,-0.5754828204554077,No significant change
+WI,2022-2023,Unspecified,-89.031445,-0.03700485173954826,No significant change
+WI,2023-2024,Unspecified,-89.031445,-0.44913325939143456,No significant change
+WY,2017-2018,Unspecified,-106.984779,0.9129484981065779,No significant change
+WY,2022-2023,Unspecified,-106.984779,-0.0875530270364586,No significant change
+WY,2023-2024,Unspecified,-106.984779,-0.7742421709965377,No significant change

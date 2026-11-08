@@ -1,0 +1,37 @@
+Analysis,Period,Substance,rho_s,MSR P,FDR q
+Fentanyl market duration (eTable 19),2017-2018,Fentanyl-involved,0.14,.586,.729
+Fentanyl market duration (eTable 19),2017-2018,Non-fentanyl,-0.65,.008,.057
+Fentanyl market duration (eTable 19),2017-2018,All drug deaths,-0.31,.180,.413
+Fentanyl market duration (eTable 19),2017-2018,Unspecified,-0.35,.145,.387
+Fentanyl market duration (eTable 19),2022-2023,Fentanyl-involved,-0.68,.006,.057
+Fentanyl market duration (eTable 19),2022-2023,Non-fentanyl,0.05,.833,.882
+Fentanyl market duration (eTable 19),2022-2023,All drug deaths,-0.67,.008,.057
+Fentanyl market duration (eTable 19),2022-2023,Unspecified,-0.17,.505,.720
+Fentanyl market duration (eTable 19),2023-2024,Fentanyl-involved,-0.87,< .001,< .001
+Fentanyl market duration (eTable 19),2023-2024,Non-fentanyl,0.08,.734,.880
+Fentanyl market duration (eTable 19),2023-2024,All drug deaths,-0.84,< .001,< .001
+Fentanyl market duration (eTable 19),2023-2024,Unspecified,-0.38,.097,.316
+Latitude (eTable 21),2017-2018,Fentanyl-involved,0.27,.195,.413
+Latitude (eTable 21),2017-2018,Non-fentanyl,-0.38,.058,.234
+Latitude (eTable 21),2017-2018,All drug deaths,-0.17,.448,.713
+Latitude (eTable 21),2017-2018,Unspecified,-0.17,.587,.729
+Latitude (eTable 21),2022-2023,Fentanyl-involved,-0.05,.832,.882
+Latitude (eTable 21),2022-2023,Non-fentanyl,0.20,.362,.652
+Latitude (eTable 21),2022-2023,All drug deaths,-0.00,.989,.989
+Latitude (eTable 21),2022-2023,Unspecified,-0.22,.270,.511
+Latitude (eTable 21),2023-2024,Fentanyl-involved,-0.33,.150,.387
+Latitude (eTable 21),2023-2024,Non-fentanyl,0.18,.456,.713
+Latitude (eTable 21),2023-2024,All drug deaths,-0.16,.520,.720
+Latitude (eTable 21),2023-2024,Unspecified,0.18,.494,.720
+Longitude (eTable 20),2017-2018,Fentanyl-involved,-0.02,.953,.981
+Longitude (eTable 20),2017-2018,Non-fentanyl,-0.51,.186,.413
+Longitude (eTable 20),2017-2018,All drug deaths,-0.38,.117,.351
+Longitude (eTable 20),2017-2018,Unspecified,-0.30,.243,.485
+Longitude (eTable 20),2022-2023,Fentanyl-involved,-0.70,.025,.149
+Longitude (eTable 20),2022-2023,Non-fentanyl,0.08,.772,.882
+Longitude (eTable 20),2022-2023,All drug deaths,-0.63,.072,.259
+Longitude (eTable 20),2022-2023,Unspecified,0.06,.808,.882
+Longitude (eTable 20),2023-2024,Fentanyl-involved,-0.68,.041,.211
+Longitude (eTable 20),2023-2024,Non-fentanyl,-0.15,.548,.729
+Longitude (eTable 20),2023-2024,All drug deaths,-0.66,.059,.234
+Longitude (eTable 20),2023-2024,Unspecified,-0.19,.410,.703

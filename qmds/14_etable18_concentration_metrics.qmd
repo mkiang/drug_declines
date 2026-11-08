@@ -1,0 +1,64 @@
+---
+title: "eTable 18: Geographic Concentration Metrics"
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+source(here::here("code", "utils.R"))
+```
+
+**eTable 18.** Geographic concentration of state-level contributions to the national year-over-year change in the age-standardized drug overdose mortality rate, across three periods of decline, United States.
+
+```{r}
+#| label: etable-s16
+
+conc <- readRDS(here::here("data", "geographic_concentration.RDS"))$concentration_metrics
+
+PERIOD_LABELS <- c("2018" = "2017-2018", "2023" = "2022-2023", "2024" = "2023-2024")
+
+tbl <- conc |>
+    dplyr::transmute(
+        Period = PERIOD_LABELS[as.character(year_j)],
+        `States with\nsignificant decline` = n_sig_dec,
+        `States with\nsignificant increase` = n_sig_inc,
+        `States for\n50% of change` = n_for_50,
+        `States for\n80% of change` = n_for_80,
+        `Top 3 states\nshare (%)` = sprintf("%0.1f", top3_share),
+        `Top 10 states\nshare (%)` = sprintf("%0.1f", top10_share),
+        HHI = sprintf("%0.3f", hhi),
+        `Effective N` = sprintf("%0.1f", effective_n)
+    )
+
+tbl |>
+    dplyr::rename_with(~ gsub("\n", " ", .x)) |>
+    save_table()
+
+tbl |>
+    gt::gt() |>
+    gt::cols_align(align = "right", columns = -Period) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body()
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_column_labels()
+    )
+```
+
+```{r}
+#| label: footnote-values
+
+over_100 <- conc |>
+    dplyr::filter(top10_share > 100) |>
+    dplyr::mutate(
+        txt = sprintf("%0.1f%% of the %s change", top10_share,
+            PERIOD_LABELS[as.character(year_j)])
+    )
+```
+
+States for 50%/80% of change = minimum number of states, ordered from the largest decline to the largest increase, needed to account for 50% or 80% of the total national rate change. Top 3/10 states share = cumulative percentage of the total national rate change contributed by the 3 or 10 states with the largest declines. Shares can exceed 100% because states with rising rates offset states with falling rates, so the declining states must account for more than the net national change; the top 10 states account for `r paste(over_100$txt, collapse = " and ")`. HHI = Herfindahl-Hirschman Index of geographic concentration (1/N = all N declining states contribute equally, 1 = a single state accounts for the entire decline). Effective N = 1/HHI, the numbers-equivalent.

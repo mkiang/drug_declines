@@ -1,0 +1,116 @@
+---
+title: "eTable 11: Composition Sensitivity Analysis"
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+source(here::here("code", "utils.R"))
+```
+
+**eTable 11.** Sensitivity analysis comparing mortality-rate-only decomposition (primary analysis) with combined composition and mortality decomposition, by race/ethnicity and decline period, United States.
+
+```{r}
+#| label: etable-s9
+
+primary_full <- readRDS(here::here("data", "decomposition_summary.RDS"))
+combined_full <- readRDS(here::here("data", "decomposition_summary_combined.RDS"))
+
+primary <- dplyr::bind_rows(
+    primary_full$race_total,
+    primary_full$national_total |> dplyr::mutate(race_eth = "all")
+)
+combined <- dplyr::bind_rows(
+    combined_full$race_total,
+    combined_full$national_total |> dplyr::mutate(race_eth = "all")
+)
+
+RACE_LABELS <- c(
+    "all"      = "Total population",
+    "nhw"      = "Non-Hispanic White",
+    "nhb"      = "Non-Hispanic Black",
+    "hispanic" = "Hispanic",
+    "nhaian"   = "NH American Indian\nor Alaska Native",
+    "nhapi"    = "NH Asian\nor Pacific Islander"
+)
+
+PERIOD_LABELS <- c(
+    "2018" = "2017-2018",
+    "2023" = "2022-2023",
+    "2024" = "2023-2024"
+)
+
+fmt_est <- function(est, lo, hi) {
+    sprintf("%0.2f (%0.2f, %0.2f)", est, lo, hi)
+}
+
+tbl_df <- primary |>
+    dplyr::filter(race_eth %in% names(RACE_LABELS)) |>
+    dplyr::transmute(
+        race_eth,
+        year_j,
+        period = PERIOD_LABELS[as.character(year_j)],
+        race_label = RACE_LABELS[race_eth],
+        primary_est = fmt_est(contribution, contribution_lower, contribution_upper)
+    ) |>
+    dplyr::left_join(
+        combined |>
+            dplyr::filter(race_eth %in% names(RACE_LABELS)) |>
+            dplyr::transmute(
+                race_eth,
+                year_j,
+                combined_est = fmt_est(contribution, contribution_lower, contribution_upper),
+                combined_raw = contribution
+            ),
+        by = c("race_eth", "year_j")
+    ) |>
+    dplyr::left_join(
+        primary |>
+            dplyr::filter(race_eth %in% names(RACE_LABELS)) |>
+            dplyr::transmute(race_eth, year_j, primary_raw = contribution),
+        by = c("race_eth", "year_j")
+    ) |>
+    dplyr::mutate(
+        composition_pct = dplyr::if_else(
+            abs(combined_raw) > 0.001,
+            sprintf("%0.1f%%", (combined_raw - primary_raw) / combined_raw * 100),
+            "\u2014"
+        )
+    ) |>
+    dplyr::arrange(year_j, match(race_eth, names(RACE_LABELS))) |>
+    dplyr::select(period, race_label, primary_est, combined_est, composition_pct)
+
+tbl_df |>
+    dplyr::rename(
+        "Period"                            = period,
+        "Race/Ethnicity"                    = race_label,
+        "Mortality only (95% UI)"           = primary_est,
+        "Composition + mortality (95% UI)"  = combined_est,
+        "Composition %"                     = composition_pct
+    ) |>
+    save_table()
+
+tbl_df |>
+    gt::gt(groupname_col = "period") |>
+    gt::cols_label(
+        race_label = "Race/Ethnicity",
+        primary_est = gt::md("Mortality only<br>(95% UI)"),
+        combined_est = gt::md("Composition + mortality<br>(95% UI)"),
+        composition_pct = "Composition %"
+    ) |>
+    gt::cols_align(align = "right", columns = c(primary_est, combined_est, composition_pct)) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body()
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_column_labels()
+    ) |>
+    gt::tab_footnote(
+        footnote = "Rate changes in deaths per 100,000 population. 95% uncertainty intervals from 10,000 Monte Carlo simulations with negative binomial overdispersion. Composition % = (combined - mortality only) / combined x 100, representing the fraction of the total change attributable to shifting state population shares rather than changing state-level mortality rates."
+    )
+```

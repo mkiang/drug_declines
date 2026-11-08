@@ -1,0 +1,103 @@
+substance_label,period,fentanyl_involved_cat,contribution,contribution_lower,contribution_upper,significant_cat
+Benzodiazepine alone,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Non-fentanyl,-0.00631402238034787,-0.021123276282675456,0.008227499989393303,Nonsignificant
+Other drug combination (unspecified),"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Unspecified,-0.3359756982147707,-0.45376680125122876,-0.22204483383819612,Significant
+Fentanyl + prescription opioid,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Fentanyl-involved,-0.034057660533606066,-0.07069145132810974,0.0016950273154656614,Nonsignificant
+Other fentanyl-involved,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Fentanyl-involved,0.3626820646096128,0.2333711134660248,0.4937772610116176,Significant
+Fentanyl + cocaine,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Fentanyl-involved,0.1967875636923206,0.13346718165035448,0.2596008855477881,Significant
+Cocaine alone,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Non-fentanyl,-0.051185648913104564,-0.09743721393321211,-0.005872797724165934,Significant
+Methamphetamine alone,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Non-fentanyl,0.21948190929515546,0.15613458939184496,0.28370124966843224,Significant
+Prescription opioid alone,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Non-fentanyl,-0.1394257421705379,-0.1759309231916113,-0.1034257876897878,Significant
+Other narcotic alone,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Non-fentanyl,-0.032970010244531424,-0.049420459259628235,-0.01674239088728273,Significant
+Unspecified drug alone,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Unspecified,-1.0098473782540436,-1.1251545104814762,-0.8945022438908262,Significant
+Heroin alone,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Non-fentanyl,-0.19859848645895514,-0.24189808172898017,-0.1559834057187516,Significant
+Fentanyl alone,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Fentanyl-involved,0.11382522505845064,-0.011318025980725397,0.2388412893642835,Nonsignificant
+Fentanyl + benzodiazepine,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Fentanyl-involved,0.013212400606256449,-0.017936108065344798,0.0447860818884817,Nonsignificant
+Other non-fentanyl combination,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Non-fentanyl,-0.2609070810610128,-0.35953075934810175,-0.16177564078678355,Significant
+Fentanyl + heroin,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Fentanyl-involved,0.10127754773583844,0.03508081587792579,0.1681270982445308,Significant
+Fentanyl + methamphetamine,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Fentanyl-involved,0.14055729721710122,0.10648204254404582,0.1749356195180854,Significant
+Methadone alone,"2017-18
+(Total: -0.94; 95% UI: -1.25, -0.64)",Non-fentanyl,-0.02321757471959775,-0.042882993603600976,-0.003851102875806314,Significant
+Other fentanyl-involved,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Fentanyl-involved,0.04715219236304607,-0.1519063043449157,0.24327180573800608,Nonsignificant
+Methamphetamine alone,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Non-fentanyl,-0.10124145277749776,-0.18568414517210077,-0.016462004490782004,Significant
+Other drug combination (unspecified),"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Unspecified,-0.2051077441671518,-0.3096939464712897,-0.10129979278607085,Significant
+Fentanyl alone,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Fentanyl-involved,-0.7706505331179545,-0.9740003330730157,-0.576047836667802,Significant
+Fentanyl + cocaine,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Fentanyl-involved,0.14149727330450057,0.00802582428515324,0.2684106715137406,Significant
+Methadone alone,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Non-fentanyl,-0.0109974752373697,-0.027798869846367355,0.005790147127059614,Nonsignificant
+Fentanyl + heroin,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Fentanyl-involved,-0.15346765782924035,-0.1816106153479811,-0.12591040144823656,Significant
+Other non-fentanyl combination,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Non-fentanyl,-0.2408450154507878,-0.3144495461425817,-0.16508869282143726,Significant
+Fentanyl + benzodiazepine,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Fentanyl-involved,-0.05124295674354395,-0.08880511803597868,-0.013695908179060459,Significant
+Unspecified drug alone,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Unspecified,-0.09561178353968018,-0.16661071237745873,-0.02571916229536415,Significant
+Benzodiazepine alone,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Non-fentanyl,-0.004048764089674696,-0.017347130331066333,0.009467659997962567,Nonsignificant
+Heroin alone,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Non-fentanyl,-0.037506030564982584,-0.05000892580074294,-0.025085769828260274,Significant
+Prescription opioid alone,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Non-fentanyl,-0.04518657747697695,-0.07099137003603784,-0.019945810945041883,Significant
+Cocaine alone,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Non-fentanyl,0.0596403459360013,0.002376523011988064,0.1170615618243949,Significant
+Other narcotic alone,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Non-fentanyl,-0.01544906502850353,-0.02518994582383385,-0.005531579680954616,Significant
+Fentanyl + methamphetamine,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Fentanyl-involved,0.32376431771256786,0.14901770104024756,0.49453914872513594,Significant
+Fentanyl + prescription opioid,"2022-23
+(Total: -1.28; 95% UI: -1.68, -0.88)",Fentanyl-involved,-0.11911642572651335,-0.15550117248403592,-0.08271031292180779,Significant
+Benzodiazepine alone,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Non-fentanyl,-0.014918034497322742,-0.027097612942314404,-0.002454986379690139,Significant
+Prescription opioid alone,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Non-fentanyl,-0.039751132574027834,-0.06312617996162599,-0.01682720219887736,Significant
+Unspecified drug alone,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Unspecified,-0.32137584395593805,-0.3836709760221651,-0.2603553672138747,Significant
+Methamphetamine alone,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Non-fentanyl,0.06680455653658789,-0.015447397756354939,0.15065993175846154,Nonsignificant
+Other narcotic alone,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Non-fentanyl,-0.010343808266234116,-0.01841316819991188,-0.002485232803781617,Significant
+Methadone alone,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Non-fentanyl,-0.0020555959873362318,-0.01850931427428167,0.014522475060817075,Nonsignificant
+Other fentanyl-involved,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Fentanyl-involved,-1.6617797306971116,-1.837702717826351,-1.4859386279375932,Significant
+Fentanyl + heroin,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Fentanyl-involved,-0.09646097125973781,-0.11702836733626472,-0.07572182833694126,Significant
+Fentanyl + prescription opioid,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Fentanyl-involved,-0.18849890808203595,-0.21850229764400933,-0.1590137496101359,Significant
+Cocaine alone,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Non-fentanyl,0.051962497114664406,-0.007809662020120314,0.11256649135497035,Nonsignificant
+Fentanyl alone,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Fentanyl-involved,-2.4851465836595485,-2.6547885971522662,-2.3209087228545813,Significant
+Heroin alone,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Non-fentanyl,-0.0140421914336227,-0.023287059558026596,-0.00489065157527753,Significant
+Fentanyl + methamphetamine,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Fentanyl-involved,-1.4062383608798386,-1.5682980740268644,-1.2484638987237182,Significant
+Other non-fentanyl combination,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Non-fentanyl,0.011089863589557512,-0.05949146104019991,0.07931400509403076,Nonsignificant
+Other drug combination (unspecified),"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Unspecified,0.013878592897723172,-0.08711622418995041,0.11627221301460476,Nonsignificant
+Fentanyl + benzodiazepine,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Fentanyl-involved,-0.14769608674277734,-0.18158053814613584,-0.1149008290604326,Significant
+Fentanyl + cocaine,"2023-24
+(Total: -7.84; 95% UI: -8.19, -7.48)",Fentanyl-involved,-1.5932846236849694,-1.704085512532297,-1.4825465442073773,Significant

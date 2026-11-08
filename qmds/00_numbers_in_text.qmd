@@ -1,0 +1,375 @@
+---
+title: "Inline numbers for the manuscript and appendix"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+---
+
+```{r setup, include = FALSE}
+library(tidyverse)
+library(here)
+source(here::here("code", "utils.R"))
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+
+analytic       <- readRDS(here::here("data_private", "analytic_data.RDS"))
+rates          <- readRDS(here::here("data_private", "age_standardized_rates.RDS"))
+decomp         <- readRDS(here::here("data", "decomposition_summary.RDS"))
+geo_conc       <- readRDS(here::here("data", "geographic_concentration.RDS"))
+equity_metrics <- readRDS(here::here("data", "equity_metrics.RDS"))
+msr_corr       <- readRDS(here::here("data", "ecological_correlations_msr_adjusted.RDS"))
+
+VALID_RACES <- c("hispanic", "nhaian", "nhapi", "nhb", "nhw")
+STUDY_YEARS <- c(2017, 2018, 2022, 2023, 2024)
+
+fmt_n       <- function(x) format(round(x), big.mark = ",")
+fmt_int     <- function(x) sprintf("%d", as.integer(round(x)))
+fmt_pct_int <- function(x) sprintf("%d%%", as.integer(round(x * 100)))
+fmt_pct_1d  <- function(x) sprintf("%0.1f%%", x * 100)
+fmt_rate    <- function(x) sprintf("%0.1f", x)
+fmt_2d      <- function(x) sprintf("%0.2f", x)
+fmt_signed  <- function(x) sprintf("%+0.2f", x)
+fmt_p_full  <- function(p) {
+    if (is.na(p)) return("—")
+    if (p < 0.001) return("< .001")
+    paste0("= ", sub("^0\\.", ".", sprintf("%0.3f", p)))
+}
+
+race_total <- function(race, yj) {
+    decomp$race_total |> dplyr::filter(race_eth == race, year_j == yj)
+}
+fent_split <- function(yj, fi) {
+    decomp$fent_nonfent |> dplyr::filter(year_j == yj, fentanyl_involved == fi)
+}
+race_subst <- function(race, yj, dt) {
+    decomp$race_substance |>
+        dplyr::filter(race_eth == race, year_j == yj, death_type == dt)
+}
+race_fent <- function(race, yj, fi) {
+    decomp$race_fent |>
+        dplyr::filter(race_eth == race, year_j == yj, fentanyl_involved == fi)
+}
+race_total_2024 <- function(race) {
+    sum(decomp$race_substance$contribution[
+        decomp$race_substance$race_eth == race &
+        decomp$race_substance$year_j == 2024
+    ])
+}
+state_summary <- function(yj, fi) {
+    sc <- decomp$state_contributions |>
+        dplyr::filter(year_j == yj, fentanyl_involved == fi)
+    list(dec = sum(sc$significant == "Significant" & sc$contribution < 0),
+         inc = sum(sc$significant == "Significant" & sc$contribution > 0))
+}
+
+rate_row <- function(re, yr, dt = "all_drugs") {
+    rates |>
+        dplyr::filter(measure == "age_std_rate", state_abb == "US",
+                      sex == "all", race_eth == re, death_type == dt,
+                      year == yr)
+}
+rate_val <- function(re, yr, dt = "all_drugs") rate_row(re, yr, dt)$value * 1e5
+rate_ui  <- function(re, yr, dt = "all_drugs") {
+    r <- rate_row(re, yr, dt)
+    sprintf("%s (95%% UI, %s to %s)", fmt_rate(r$value * 1e5),
+            fmt_rate(r$p025 * 1e5), fmt_rate(r$p975 * 1e5))
+}
+rate_ui_br <- function(re, yr, dt = "all_drugs") {
+    r <- rate_row(re, yr, dt)
+    sprintf("%s [95%% UI, %s to %s]", fmt_rate(r$value * 1e5),
+            fmt_rate(r$p025 * 1e5), fmt_rate(r$p975 * 1e5))
+}
+contrib_block <- function(r, signed = FALSE, units = "", sep = ";") {
+    pt <- if (signed) fmt_signed(r$contribution) else fmt_2d(r$contribution)
+    sprintf("(%s%s%s 95%% UI, %s to %s)", pt, units, sep,
+            fmt_2d(r$contribution_lower), fmt_2d(r$contribution_upper))
+}
+race_total_block <- function(re, yr, signed = FALSE, units = "") {
+    contrib_block(race_total(re, yr), signed, units)
+}
+race_fent_block <- function(re, yr, fi, signed = TRUE, units = "") {
+    contrib_block(race_fent(re, yr, fi), signed, units)
+}
+fent_split_block <- function(yr, fi, signed = FALSE) {
+    contrib_block(fent_split(yr, fi), signed)
+}
+```
+
+```{r values}
+deaths_by_year <- analytic |>
+    dplyr::filter(sex == "all", race_eth == "all", death_type == "all_drugs") |>
+    dplyr::group_by(year) |>
+    dplyr::summarize(n = sum(n_deaths), .groups = "drop")
+total_deaths <- sum(deaths_by_year$n)
+cohort_n <- sum(deaths_by_year$n[deaths_by_year$year %in% STUDY_YEARS])
+
+cohort_indiv <- purrr::map_dfr(STUDY_YEARS, function(y) {
+    arrow::read_parquet(
+        here::here("data_private", "mcod_processed", sprintf("mcod_%d.parquet", y))
+    ) |>
+        dplyr::filter(drug_death == 1, as.numeric(state_fips) <= 56,
+                      race_eth %in% VALID_RACES, sex %in% c("male", "female"))
+})
+n_male <- sum(cohort_indiv$sex == "male")
+med_age <- stats::median(cohort_indiv$age_years, na.rm = TRUE)
+iqr_age <- stats::quantile(cohort_indiv$age_years, c(.25, .75), na.rm = TRUE)
+
+race_n <- analytic |>
+    dplyr::filter(sex == "all", death_type == "all_drugs",
+                  race_eth %in% VALID_RACES, year %in% STUDY_YEARS) |>
+    dplyr::group_by(race_eth) |>
+    dplyr::summarize(n = sum(n_deaths), .groups = "drop")
+rn <- function(re) fmt_n(race_n$n[race_n$race_eth == re])
+
+nat_2024 <- decomp$national_total |> dplyr::filter(year_j == 2024)
+fent_pct_24 <- fmt_pct_int(fent_split(2024, "fentanyl-involved")$contribution /
+                           nat_2024$contribution)
+top3 <- function(yj) sprintf("%d%%", as.integer(round(
+    geo_conc$concentration_metrics$top3_share[
+        geo_conc$concentration_metrics$year_j == yj])))
+
+t18 <- state_summary(2018, "total"); t23 <- state_summary(2023, "total")
+t24 <- state_summary(2024, "total")
+f18 <- state_summary(2018, "fentanyl-involved")
+f24 <- state_summary(2024, "fentanyl-involved")
+
+mkt <- function(yj) {
+    m <- msr_corr |> dplyr::filter(analysis == "Fentanyl market duration",
+                                   year_j == yj, fentanyl_involved == "total")
+    sprintf("&rho;~s~ = %s; MSR *P* %s", fmt_2d(m$rho_weighted),
+            fmt_p_full(m$msr_pval_weighted))
+}
+
+rr <- function(re, yr = 2024) {
+    equity_metrics$rate_ratios |> dplyr::filter(race_eth == re, year == yr)
+}
+rr_block <- function(re) {
+    x <- rr(re)
+    sprintf("%s [95%% UI, %s to %s]", fmt_2d(x$rr), fmt_2d(x$rr_lower),
+            fmt_2d(x$rr_upper))
+}
+rr_pct <- function(re) sprintf("%d%%", as.integer(round((rr(re)$rr - 1) * 100)))
+
+subst_block <- function(race, dt, units = FALSE) {
+    r <- race_subst(race, 2024, dt)
+    pct <- as.integer(round(r$contribution / race_total_2024(race) * 100))
+    u <- if (units) " per 100,000" else ""
+    sprintf("%s%s [95%% UI, %s to %s]; %d%%", fmt_2d(r$contribution), u,
+            fmt_2d(r$contribution_lower), fmt_2d(r$contribution_upper), pct)
+}
+
+nhapi_r <- rates |>
+    categorize_fentanyl_involved() |>
+    dplyr::filter(measure == "age_std_rate", state_abb == "US", sex == "all",
+                  race_eth == "nhapi", year == 2024)
+nhapi_fent_pct <- fmt_pct_int(
+    nhapi_r$value[nhapi_r$death_type == "all_fentanyl"] /
+    nhapi_r$value[nhapi_r$death_type == "all_drugs"])
+nhapi_fa_pct <- as.integer(round(
+    race_subst("nhapi", 2024, "fentanyl_alone")$contribution /
+    race_total_2024("nhapi") * 100))
+
+unspec_rates <- rates |>
+    categorize_fentanyl_involved() |>
+    dplyr::filter(measure == "age_std_rate", race_eth == "all",
+                  state_abb == "US", sex == "all",
+                  death_type %in% c("unspecified_alone", "other_drug_unspecified")) |>
+    dplyr::group_by(year) |>
+    dplyr::summarize(rate = sum(value * population) / sum(population) * 1e5,
+                     .groups = "drop")
+
+nhw_peak <- rates |>
+    dplyr::filter(measure == "age_std_rate", state_abb == "US", sex == "all",
+                  race_eth == "nhw", death_type == "all_drugs") |>
+    dplyr::slice_max(value, n = 1)
+nat_peak <- rates |>
+    dplyr::filter(measure == "age_std_rate", state_abb == "US", sex == "all",
+                  race_eth == "all", death_type == "all_drugs") |>
+    dplyr::slice_max(value, n = 1)
+aian_peak <- rates |>
+    dplyr::filter(measure == "age_std_rate", state_abb == "US", sex == "all",
+                  race_eth == "nhaian", death_type == "all_drugs") |>
+    dplyr::slice_max(value, n = 1)
+
+n_years <- diff(range(deaths_by_year$year)) + 1
+
+race_rank <- rates |>
+    dplyr::filter(measure == "age_std_rate", state_abb == "US", sex == "all",
+                  death_type == "all_drugs", race_eth %in% VALID_RACES) |>
+    dplyr::group_by(year) |>
+    dplyr::summarize(top = race_eth[which.max(value)], .groups = "drop") |>
+    dplyr::arrange(dplyr::desc(year))
+aian_top_since <- min(race_rank$year[dplyr::cumall(race_rank$top == "nhaian")])
+```
+
+```{r gap}
+gap_theta <- readRDS(here::here("data_private", "overdispersion_parameters.RDS"))
+GAP_RACES <- c("nhw", "nhb", "nhaian", "hispanic", "nhapi")
+set.seed(94304)
+gap_base <- analytic |>
+    dplyr::filter(state_abb != "US", sex == "all",
+                  death_type == "all_drugs", year %in% 1999:2024) |>
+    dplyr::left_join(
+        gap_theta |> dplyr::select(-mu, -var, -state_name, -state_fips),
+        by = c("state_abb", "sex", "race_eth", "age_group")
+    ) |>
+    dplyr::select(year, state_abb, age_group, race_eth,
+                  n_deaths, pop_est, unitw, theta)
+gap_sims <- purrr::map(GAP_RACES, \(r) {
+    sub <- gap_base |> dplyr::filter(race_eth == r) |> dplyr::select(-race_eth)
+    raw <- simulate_national_rate_raw(sub, n_sims = 10000)
+    tibble::as_tibble(t(raw), .name_repair = "minimal") |>
+        dplyr::mutate(sim_id = dplyr::row_number()) |>
+        tidyr::pivot_longer(-sim_id, names_to = "year", values_to = "sim_rate") |>
+        dplyr::mutate(year = as.integer(year), race_eth = r)
+}) |>
+    dplyr::bind_rows() |>
+    dplyr::mutate(sim_rate_per100k = sim_rate * 1e5)
+gap_draws <- dplyr::inner_join(
+    gap_sims |> dplyr::filter(race_eth == "nhaian", year == 2024) |>
+        dplyr::select(sim_id, aian = sim_rate_per100k),
+    gap_sims |> dplyr::filter(race_eth == "nhw", year == nhw_peak$year) |>
+        dplyr::select(sim_id, nhw = sim_rate_per100k),
+    by = "sim_id"
+) |>
+    dplyr::mutate(gap = aian - nhw)
+GAP <- sprintf("%s (95%% UI, %s to %s)",
+    fmt_rate(rate_val("nhaian", 2024) - nhw_peak$value * 1e5),
+    fmt_rate(unname(stats::quantile(gap_draws$gap, 0.025))),
+    fmt_rate(unname(stats::quantile(gap_draws$gap, 0.975))))
+```
+
+# Key Points
+
+In this repeated cross-sectional analysis of `r fmt_n(total_deaths)` drug overdose deaths, the first two declines (2017-2018 and 2022-2023) were geographically concentrated and limited to the non-Hispanic White population. The 2023-2024 decline was fentanyl-driven and geographically diffuse, reflecting significant declines in all racial and ethnic groups, and was largest among the non-Hispanic Black population (`r fmt_rate(abs(race_total("nhb", 2024)$contribution))` fewer deaths per 100,000).
+
+# Abstract
+
+Overdose fatalities rose from `r fmt_n(deaths_by_year$n[deaths_by_year$year == 1999])` in 1999 to `r fmt_n(deaths_by_year$n[deaths_by_year$year == 2024])` in 2024, a rise interrupted by only three year-over-year declines.
+
+The three decline periods encompassed `r fmt_n(cohort_n)` of `r fmt_n(total_deaths)` drug overdose deaths during 1999-2024. In 2017-2018, only the non-Hispanic White rate declined (`r fmt_rate(race_total("nhw", 2018)$contribution)` per 100,000; 95% UI, `r fmt_rate(race_total("nhw", 2018)$contribution_lower)` to `r fmt_rate(race_total("nhw", 2018)$contribution_upper)`). In 2022-2023, again only the non-Hispanic White rate declined (`r fmt_rate(race_total("nhw", 2023)$contribution)`; `r fmt_rate(race_total("nhw", 2023)$contribution_lower)` to `r fmt_rate(race_total("nhw", 2023)$contribution_upper)`), while the non-Hispanic Black rate increased (`r fmt_rate(race_total("nhb", 2023)$contribution)`; `r fmt_rate(race_total("nhb", 2023)$contribution_lower)` to `r fmt_rate(race_total("nhb", 2023)$contribution_upper)`). In 2023-2024, all five rates declined, most steeply among the non-Hispanic Black population (`r fmt_rate(race_total("nhb", 2024)$contribution)`; `r fmt_rate(race_total("nhb", 2024)$contribution_lower)` to `r fmt_rate(race_total("nhb", 2024)$contribution_upper)`). Fentanyl-involved deaths accounted for `r fent_pct_24` of the 2023-2024 net national rate decline. The 3 largest-contributing states accounted for `r top3(2018)` of the 2017-2018 net decline but only `r top3(2024)` of the 2023-2024 net decline. States with the longest fentanyl market histories had the largest 2023-2024 declines. In 2024, the non-Hispanic American Indian or Alaska Native mortality rate remained `r rr_pct("nhaian")` higher than the non-Hispanic White rate.
+
+# Introduction
+
+The age-standardized mortality rate rose from `r fmt_rate(rate_val("all", 1999))` deaths per 100,000 population in 1999 to a peak of `r fmt_rate(rate_val("all", nat_peak$year))` in `r nat_peak$year` before declining two consecutive years.
+
+The non-Hispanic Black drug overdose mortality rate more than quadrupled from 2010 to 2020 (`r fmt_rate(rate_val("nhb", 2010))` to `r fmt_rate(rate_val("nhb", 2020))` per 100,000).
+
+The non-Hispanic American Indian or Alaska Native rate has been the highest of any group every year since `r aian_top_since`, peaking at `r fmt_rate(rate_val("nhaian", aian_peak$year))` per 100,000 in `r aian_peak$year`.
+
+Over this `r n_years`-year period, there were only three year-over-year declines in the national drug mortality rate.
+
+# Results
+
+## Descriptive
+
+From 1999 to 2024, there were `r fmt_n(total_deaths)` drug overdose deaths in the United States, rising from an age-standardized mortality rate of `r rate_ui("all", 1999)` deaths per 100,000 (N = `r fmt_n(deaths_by_year$n[deaths_by_year$year == 1999])`) in 1999 to a peak of `r rate_ui("all", 2022)` deaths per 100,000 (N = `r fmt_n(deaths_by_year$n[deaths_by_year$year == 2022])`) in 2022, and declining in 2023 (N = `r fmt_n(deaths_by_year$n[deaths_by_year$year == 2023])`; `r fmt_rate(rate_val("all", 2023))` deaths per 100,000) and 2024 (N = `r fmt_n(deaths_by_year$n[deaths_by_year$year == 2024])`; `r fmt_rate(rate_val("all", 2024))` deaths per 100,000).
+
+Among decedents in the five years across all three declines (N = `r fmt_n(cohort_n)`), the median (IQR) age of death was `r fmt_int(med_age)` (`r fmt_int(iqr_age[1])`-`r fmt_int(iqr_age[2])`) years and `r fmt_n(n_male)` (`r fmt_pct_int(n_male / nrow(cohort_indiv))`) were male.
+
+Deaths were most numerous among the non-Hispanic White population (N = `r rn("nhw")`), followed by non-Hispanic Black (N = `r rn("nhb")`), Hispanic (N = `r rn("hispanic")`), non-Hispanic American Indian or Alaska Native (N = `r rn("nhaian")`), and non-Hispanic Asian or Pacific Islander (N = `r rn("nhapi")`).
+
+## Race-specific declines
+
+In 2017-2018, only the non-Hispanic White population experienced a decline (`r fmt_2d(race_total("nhw", 2018)$contribution)` deaths per 100,000; 95% UI, `r fmt_2d(race_total("nhw", 2018)$contribution_lower)` to `r fmt_2d(race_total("nhw", 2018)$contribution_upper)`) with all other groups experiencing increases ranging from `r race_total_block("nhapi", 2018)` among non-Hispanic Asian or other Pacific Islander to `r race_total_block("nhaian", 2018)` among non-Hispanic American Indian or Alaska Native.
+
+In 2022-2023, only the non-Hispanic White population experienced a decrease `r race_total_block("nhw", 2023)`, while the non-Hispanic Black population experienced an increase `r race_total_block("nhb", 2023)`.
+
+In 2023-2024, declines ranged from `r race_total_block("hispanic", 2024)` deaths per 100,000 in the Hispanic population to `r race_total_block("nhb", 2024)` in the non-Hispanic Black population; and a smaller decrease in the non-Hispanic Asian or Pacific Islander population `r race_total_block("nhapi", 2024)`.
+
+## Substance composition
+
+In 2017-2018, unspecified deaths accounted for most of the decline `r fent_split_block(2018, "unspecified")` followed by non-fentanyl deaths `r fent_split_block(2018, "non-fentanyl")`, while fentanyl-involved deaths increased `r fent_split_block(2018, "fentanyl-involved")`.
+
+The non-Hispanic White population experienced non-fentanyl declines `r race_fent_block("nhw", 2018, "non-fentanyl", signed = FALSE)`, while the non-Hispanic American Indian or Alaska Native population experienced an increase `r contrib_block(race_fent("nhaian", 2018, "non-fentanyl"), sep = ":")`.
+
+In 2022-2023, fentanyl-involved `r fent_split_block(2023, "fentanyl-involved")`, non-fentanyl `r fent_split_block(2023, "non-fentanyl")`, and unspecified `r fent_split_block(2023, "unspecified")` deaths all declined nationally.
+
+In 2023-2024, fentanyl-involved deaths accounted for `r fent_pct_24` of the national rate decline `r fent_split_block(2024, "fentanyl-involved")`.
+
+## Race-substance combinations, 2023-2024
+
+For the non-Hispanic Black population it was fentanyl combined with cocaine (`r subst_block("nhb", "fentanyl_cocaine", units = TRUE)` of their decline); for the non-Hispanic American Indian or Alaska Native population it was fentanyl combined with methamphetamine (`r subst_block("nhaian", "fentanyl_meth")`), and for the non-Hispanic White population fentanyl alone saw the largest decline (`r subst_block("nhw", "fentanyl_alone")`).
+
+The non-Hispanic Asian or Pacific Islander population exhibited the lowest overall mortality rate (`r rate_ui_br("nhapi", 2024)` per 100,000 in 2024), the lowest fentanyl involvement (`r nhapi_fent_pct`), and fentanyl alone as the dominant combination (`r nhapi_fa_pct`%).
+
+## Disparities, 2024
+
+The drug overdose mortality rate among the non-Hispanic American Indian or Alaska Native population remained nearly twice the non-Hispanic White rate (`r rate_ui_br("nhaian", 2024)` vs `r rate_ui_br("nhw", 2024)` per 100,000; rate ratio: `r rr_block("nhaian")`).
+
+The non-Hispanic Black population still had a drug overdose mortality rate of `r rate_ui("nhb", 2024)` per 100,000, over `r rr_pct("nhb")` higher than the non-Hispanic White rate (rate ratio: `r rr_block("nhb")`).
+
+## States
+
+In 2017-2018, `r t18$dec` states had significant declines (`r t18$inc` with significant increases) and three states accounted for `r top3(2018)` of the net decline. In 2022-2023, `r t23$dec` states had significant declines (`r t23$inc` with significant increases) and the top three states accounted for `r top3(2023)` of the net decline. By 2023-2024, `r t24$dec` states had significant declines (`r dplyr::if_else(t24$inc == 0, "no states with significant increases", paste(t24$inc, "with significant increases"))`) and the top three states accounted for only `r top3(2024)` of the net decline.
+
+The fentanyl-involved pattern shifted from `r f18$dec` states with significant declines and `r f18$inc` with significant increases in 2017-2018 to `r f24$dec` states with significant declines and `r dplyr::if_else(f24$inc == 0, "zero", as.character(f24$inc))` with increases in 2023-2024.
+
+## Correlations
+
+States with longer fentanyl market histories had the largest 2023-2024 rate decreases (`r mkt(2024)`), and the association strengthened across periods (2022-2023: `r mkt(2023)`).
+
+# Discussion
+
+Fentanyl-involved increases were `r fmt_rate(race_fent("nhb", 2018, "fentanyl-involved")$contribution / race_fent("nhw", 2018, "fentanyl-involved")$contribution)` times larger for the non-Hispanic Black population `r race_fent_block("nhb", 2018, "fentanyl-involved", units = " per 100,000")` and `r fmt_rate(race_fent("hispanic", 2018, "fentanyl-involved")$contribution / race_fent("nhw", 2018, "fentanyl-involved")$contribution)` times larger for the Hispanic population `r race_fent_block("hispanic", 2018, "fentanyl-involved")` than for the non-Hispanic White population `r race_fent_block("nhw", 2018, "fentanyl-involved")`.
+
+Non-fentanyl mortality declined significantly only for the non-Hispanic White population `r race_fent_block("nhw", 2018, "non-fentanyl", signed = FALSE, units = " per 100,000")`.
+
+The national rate of unspecified drug deaths declined from `r fmt_rate(unspec_rates$rate[unspec_rates$year == 2017])` per 100,000 in 2017 to `r fmt_rate(unspec_rates$rate[unspec_rates$year == 2024])` per 100,000 in 2024.
+
+# Conclusions
+
+The non-Hispanic American Indian or Alaska Native drug overdose mortality rate (`r rate_ui_br("nhaian", 2024)` per 100,000) remains `r GAP` per 100,000 above the highest rate the non-Hispanic White population ever experienced (`r rate_ui_br("nhw", nhw_peak$year)` in `r nhw_peak$year`).
+
+# Figure legends
+
+Figure 3, 2017-2018 total: `r contrib_block(decomp$national_total |> dplyr::filter(year_j == 2018))`
+
+Figure 4, 2022-2023 total: `r contrib_block(decomp$national_total |> dplyr::filter(year_j == 2023))`
+
+Figure 5, 2023-2024 total: `r contrib_block(decomp$national_total |> dplyr::filter(year_j == 2024))`
+
+# eMethods
+
+```{r emethods}
+fent_set <- c("fentanyl_alone", "fentanyl_cocaine", "fentanyl_meth",
+              "fentanyl_heroin", "fentanyl_benzo", "fentanyl_prescription")
+nonfent_set <- c("meth_alone", "cocaine_alone", "prescription_alone",
+                 "heroin_alone", "methadone_alone", "other_narcotic_alone",
+                 "benzo_alone")
+dt_totals <- analytic |>
+    dplyr::filter(sex == "all", race_eth == "all") |>
+    dplyr::group_by(death_type) |>
+    dplyr::summarize(n = sum(n_deaths), .groups = "drop")
+n_fent <- sum(dt_totals$n[dt_totals$death_type %in% fent_set])
+n_nonfent <- sum(dt_totals$n[dt_totals$death_type %in% nonfent_set])
+
+pois_re <- "^(X4[0-4]|X6[0-4]|X85|Y1[0-4])"
+tcode <- purrr::map_dfr(1999:2024, function(y) {
+    arrow::read_parquet(
+        here::here("data_private", "mcod_processed", sprintf("mcod_%d.parquet", y)),
+        col_select = c("year", "state_fips", "race_eth", "ucod", "drug_death")
+    ) |>
+        dplyr::filter(as.numeric(state_fips) <= 56,
+                      race_eth %in% VALID_RACES,
+                      grepl(pois_re, ucod)) |>
+        dplyr::summarize(year = y, pois = dplyr::n(), no_tcode = sum(drug_death == 0))
+})
+
+sim_files <- fs::dir_ls(here::here("temp_output", "decomposition_sims"),
+                        recurse = TRUE, glob = "*.parquet")
+n_sims_used <- unique(vapply(split(sim_files, dirname(sim_files)), function(f) {
+    length(f) * dplyr::n_distinct(
+        arrow::read_parquet(f[[1]], col_select = "sim_id")$sim_id)
+}, numeric(1)))
+```
+
+Uncertainty intervals were estimated from `r fmt_n(n_sims_used)` Monte Carlo simulations.
+
+Fentanyl-involved categories, excluding "other fentanyl-involved", make up `r fmt_n(n_fent)` (`r fmt_pct_1d(n_fent / total_deaths)`) of all drug deaths from 1999 through 2024. Non-fentanyl analytic categories, excluding "other non-fentanyl combination", make up an additional `r fmt_n(n_nonfent)` (`r fmt_pct_1d(n_nonfent / total_deaths)`). Combined, `r fmt_pct_1d((n_fent + n_nonfent) / total_deaths)`.
+
+Of `r fmt_n(sum(tcode$pois))` deaths with a drug-poisoning underlying cause, `r fmt_n(sum(tcode$no_tcode))` (`r sprintf("%0.2f%%", sum(tcode$no_tcode) / sum(tcode$pois) * 100)`) carried no drug T-code and were excluded. Per year the count ranged from `r min(tcode$no_tcode)` to `r max(tcode$no_tcode)`.
+
+```{r tcode-table}
+knitr::kable(tcode, col.names = c("Year", "Drug-poisoning UCOD", "Excluded (no T-code)"))
+```

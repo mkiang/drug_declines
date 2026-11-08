@@ -1,0 +1,175 @@
+panel,facet,source,period,contribution,contribution_lower,contribution_upper
+A,Total population,"Mortality only
+(primary result)","2017-
+2018",-0.9446752947357716,-1.2525881597567172,-0.6411364859480692
+A,Total population,"Mortality only
+(primary result)","2022-
+2023",-1.278417352433761,-1.6821955942724578,-0.876421178839133
+A,Total population,"Mortality only
+(primary result)","2023-
+2024",-7.837856361581968,-8.194162758034826,-7.478171325003832
+A,"Non-Hispanic Asian
+or Pacific Islander","Mortality only
+(primary result)","2017-
+2018",0.1354543109976772,-0.2546123409907713,0.517099830231537
+A,Non-Hispanic Black,"Mortality only
+(primary result)","2017-
+2018",0.5302236361807146,-0.15023425235832863,1.2311992873199704
+A,Hispanic,"Mortality only
+(primary result)","2017-
+2018",0.3711763542590401,-0.14702333743545012,0.8992366093293653
+A,"Non-Hispanic American Indian
+or Alaska Native","Mortality only
+(primary result)","2017-
+2018",1.2506997238941504,-1.7797231196660515,4.323956186141779
+A,Non-Hispanic White,"Mortality only
+(primary result)","2017-
+2018",-1.8431183855420523,-2.3002875491984174,-1.365279067272633
+A,"Non-Hispanic Asian
+or Pacific Islander","Mortality only
+(primary result)","2022-
+2023",-0.05864802637178063,-0.511250691960649,0.3878456921594898
+A,Hispanic,"Mortality only
+(primary result)","2022-
+2023",0.1218987221056286,-0.8809840890272033,1.1052001580425432
+A,Non-Hispanic Black,"Mortality only
+(primary result)","2022-
+2023",1.2571577500381363,0.11376969846515757,2.4106877446506516
+A,"Non-Hispanic American Indian
+or Alaska Native","Mortality only
+(primary result)","2022-
+2023",-0.09327598843420726,-4.808934355569439,4.525179049302161
+A,Non-Hispanic White,"Mortality only
+(primary result)","2022-
+2023",-2.598934003633622,-3.1524161496180207,-2.0457345878057653
+A,"Non-Hispanic Asian
+or Pacific Islander","Mortality only
+(primary result)","2023-
+2024",-0.6161381698809987,-1.0499987361546388,-0.18607907554595166
+A,"Non-Hispanic American Indian
+or Alaska Native","Mortality only
+(primary result)","2023-
+2024",-11.819248159202417,-16.164120961020064,-7.336826677527258
+A,Non-Hispanic White,"Mortality only
+(primary result)","2023-
+2024",-8.221905953423544,-8.692798267199736,-7.7419737475376795
+A,Hispanic,"Mortality only
+(primary result)","2023-
+2024",-5.44569873218459,-6.3709506935858595,-4.527796821683908
+A,Non-Hispanic Black,"Mortality only
+(primary result)","2023-
+2024",-14.279610198332922,-15.367577704294737,-13.23169975009595
+A,Total population,"Composition +
+mortality","2017-
+2018",-1.0223452403440192,-1.3300607258470565,-0.7184936395225171
+A,Total population,"Composition +
+mortality","2022-
+2023",-1.3898654691350483,-1.79292028818217,-0.9868712666311668
+A,Total population,"Composition +
+mortality","2023-
+2024",-7.935818819330771,-8.29200337991408,-7.576601186985617
+A,"Non-Hispanic Asian
+or Pacific Islander","Composition +
+mortality","2017-
+2018",0.13206518467953443,-0.255985681370092,0.5137772810566994
+A,Non-Hispanic Black,"Composition +
+mortality","2017-
+2018",0.5089014275937148,-0.17247212487435495,1.2112862616260827
+A,Hispanic,"Composition +
+mortality","2017-
+2018",0.3842733565550903,-0.13321711362058505,0.9129417830594299
+A,Non-Hispanic White,"Composition +
+mortality","2017-
+2018",-1.8506360732038967,-2.3074471677810373,-1.3717695511328165
+A,"Non-Hispanic American Indian
+or Alaska Native","Composition +
+mortality","2017-
+2018",1.249269015212408,-1.780816530712399,4.323914282056649
+A,"Non-Hispanic Asian
+or Pacific Islander","Composition +
+mortality","2022-
+2023",-0.07188161924779775,-0.5241370943412255,0.3746935721193231
+A,"Non-Hispanic American Indian
+or Alaska Native","Composition +
+mortality","2022-
+2023",-0.17085296989209564,-4.8869587707125985,4.456432562538745
+A,Non-Hispanic White,"Composition +
+mortality","2022-
+2023",-2.593269063518526,-3.1462256357168843,-2.041398083246497
+A,Hispanic,"Composition +
+mortality","2022-
+2023",0.0893457826324015,-0.9140889650813261,1.072636992680089
+A,Non-Hispanic Black,"Composition +
+mortality","2022-
+2023",1.1814240218864946,0.03876996410857586,2.3350613326751395
+A,"Non-Hispanic Asian
+or Pacific Islander","Composition +
+mortality","2023-
+2024",-0.6265959749688925,-1.0608519969195422,-0.19684691159239523
+A,Non-Hispanic White,"Composition +
+mortality","2023-
+2024",-8.221834944125234,-8.693848036470294,-7.741708624682417
+A,"Non-Hispanic American Indian
+or Alaska Native","Composition +
+mortality","2023-
+2024",-11.870163154312287,-16.20308568926393,-7.379162662636152
+A,Non-Hispanic Black,"Composition +
+mortality","2023-
+2024",-14.296766304041872,-15.387989099948763,-13.248667184133513
+A,Hispanic,"Composition +
+mortality","2023-
+2024",-5.472551264992103,-6.397043772006812,-4.554106809239769
+B,Non-fentanyl,"Mortality only
+(primary result)","2017-
+2018",-0.4931366566529317,-0.6350994086796056,-0.35119125400553575
+B,Unspecified,"Mortality only
+(primary result)","2017-
+2018",-1.3458230764688137,-1.5096930887517461,-1.1854727475028868
+B,Fentanyl-involved,"Mortality only
+(primary result)","2017-
+2018",0.8942844383859747,0.6838392777667079,1.1090929378791394
+B,Unspecified,"Mortality only
+(primary result)","2022-
+2023",-0.300719527706832,-0.4263320923739868,-0.17577595096986143
+B,Non-fentanyl,"Mortality only
+(primary result)","2022-
+2023",-0.39563403468979164,-0.5256790346867082,-0.2644806772507963
+B,Fentanyl-involved,"Mortality only
+(primary result)","2022-
+2023",-0.5820637900371369,-0.948428302091503,-0.21820763601673823
+B,Unspecified,"Mortality only
+(primary result)","2023-
+2024",-0.307497251058215,-0.42751247602289305,-0.18731119249772268
+B,Fentanyl-involved,"Mortality only
+(primary result)","2023-
+2024",-7.579105265006023,-7.891207767843816,-7.265113365132007
+B,Non-fentanyl,"Mortality only
+(primary result)","2023-
+2024",0.048746154482266164,-0.0795329210687591,0.17571852464925722
+B,Non-fentanyl,"Composition +
+mortality","2017-
+2018",-0.5092300930544511,-0.6509413430319779,-0.3663957221514722
+B,Fentanyl-involved,"Composition +
+mortality","2017-
+2018",0.8556543136324047,0.6456765472967216,1.0701579296720916
+B,Unspecified,"Composition +
+mortality","2017-
+2018",-1.3687694609219725,-1.5328066292279587,-1.2085938508253815
+B,Unspecified,"Composition +
+mortality","2022-
+2023",-0.3207238929951975,-0.44640079658377524,-0.19546445872478696
+B,Non-fentanyl,"Composition +
+mortality","2022-
+2023",-0.4115197798906048,-0.5409979864774602,-0.28071747689250903
+B,Fentanyl-involved,"Composition +
+mortality","2022-
+2023",-0.6576217962492455,-1.025190637907178,-0.293226268012331
+B,Unspecified,"Composition +
+mortality","2023-
+2024",-0.3262332182463706,-0.446481449742563,-0.20659034802435694
+B,Non-fentanyl,"Composition +
+mortality","2023-
+2024",0.031200802982704005,-0.09733795143338461,0.15799060183489833
+B,Fentanyl-involved,"Composition +
+mortality","2023-
+2024",-7.6407864040671045,-7.952484167523767,-7.3270903000407674

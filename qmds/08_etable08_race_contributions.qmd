@@ -1,0 +1,146 @@
+---
+title: "eTable 8: Race/Ethnicity-Specific Contributions to Year-Over-Year Change"
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+source(here::here("code", "utils.R"))
+```
+
+**eTable 8.** Race/ethnicity-specific contributions to year-over-year changes in the age-standardized drug overdose mortality rate, by substance involvement, United States.
+
+```{r}
+#| label: etable-s7
+
+decomp <- readRDS(here::here("data", "decomposition_summary.RDS"))
+
+RACE_ORDER <- c("all", "hispanic", "nhaian", "nhapi", "nhb", "nhw")
+RACE_LABELS <- c(
+  "all"      = "Total population",
+  "hispanic" = "Hispanic",
+  "nhaian"   = "Non-Hispanic American Indian or Alaska Native",
+  "nhapi"    = "Non-Hispanic Asian or Pacific Islander",
+  "nhb"      = "Non-Hispanic Black",
+  "nhw"      = "Non-Hispanic White"
+)
+
+PERIOD_LABELS <- c("2018" = "2017-2018", "2023" = "2022-2023", "2024" = "2023-2024")
+
+fmt_val <- function(val, lo, hi, sig) {
+  sprintf("%0.2f (%0.2f to %0.2f)", val, lo, hi)
+}
+
+race_fent <- decomp$race_fent |>
+  dplyr::mutate(
+    substance = dplyr::case_when(
+      fentanyl_involved == "fentanyl-involved" ~ "Fentanyl-involved",
+      fentanyl_involved == "non-fentanyl" ~ "Non-fentanyl",
+      fentanyl_involved == "unspecified" ~ "Unspecified"
+    )
+  )
+
+race_total <- decomp$race_total |>
+  dplyr::mutate(substance = "All drug deaths")
+
+national_fent <- decomp$fent_nonfent |>
+  dplyr::mutate(
+    race_eth = "all",
+    substance = dplyr::case_when(
+      fentanyl_involved == "fentanyl-involved" ~ "Fentanyl-involved",
+      fentanyl_involved == "non-fentanyl" ~ "Non-fentanyl",
+      fentanyl_involved == "unspecified" ~ "Unspecified"
+    )
+  )
+
+national_total <- decomp$national_total |>
+  dplyr::mutate(race_eth = "all", substance = "All drug deaths")
+
+all_data <- dplyr::bind_rows(race_fent, race_total, national_fent, national_total) |>
+  dplyr::filter(race_eth %in% RACE_ORDER) |>
+  dplyr::mutate(
+    race_label = factor(RACE_LABELS[race_eth], levels = RACE_LABELS),
+    period = PERIOD_LABELS[as.character(year_j)],
+    formatted = fmt_val(contribution, contribution_lower,
+                        contribution_upper, significant_cat),
+    substance = factor(substance,
+      levels = c("All drug deaths", "Fentanyl-involved", "Non-fentanyl", "Unspecified"))
+  ) |>
+  dplyr::mutate(
+    col_name = paste0(
+      tolower(gsub("[- ]", "_", substance)), "_",
+      gsub("-", "_", period)
+    )
+  ) |>
+  dplyr::select(race_label, col_name, formatted) |>
+  tidyr::pivot_wider(
+    names_from = col_name,
+    values_from = formatted
+  ) |>
+  dplyr::arrange(race_label)
+
+col_order <- c("race_label",
+  "all_drug_deaths_2017_2018", "fentanyl_involved_2017_2018", "non_fentanyl_2017_2018", "unspecified_2017_2018",
+  "all_drug_deaths_2022_2023", "fentanyl_involved_2022_2023", "non_fentanyl_2022_2023", "unspecified_2022_2023",
+  "all_drug_deaths_2023_2024", "fentanyl_involved_2023_2024", "non_fentanyl_2023_2024", "unspecified_2023_2024"
+)
+all_data <- all_data |> dplyr::select(dplyr::all_of(col_order))
+
+SUB_LABELS <- c("All drug\ndeaths", "Fentanyl-\ninvolved", "Non-\nfentanyl", "Unspecified")
+
+all_data |>
+  dplyr::rename(
+    "Race/Ethnicity"                       = race_label,
+    "All drug deaths (2017-2018)"          = all_drug_deaths_2017_2018,
+    "Fentanyl-involved (2017-2018)"        = fentanyl_involved_2017_2018,
+    "Non-fentanyl (2017-2018)"             = non_fentanyl_2017_2018,
+    "Unspecified (2017-2018)"              = unspecified_2017_2018,
+    "All drug deaths (2022-2023)"          = all_drug_deaths_2022_2023,
+    "Fentanyl-involved (2022-2023)"        = fentanyl_involved_2022_2023,
+    "Non-fentanyl (2022-2023)"             = non_fentanyl_2022_2023,
+    "Unspecified (2022-2023)"              = unspecified_2022_2023,
+    "All drug deaths (2023-2024)"          = all_drug_deaths_2023_2024,
+    "Fentanyl-involved (2023-2024)"        = fentanyl_involved_2023_2024,
+    "Non-fentanyl (2023-2024)"             = non_fentanyl_2023_2024,
+    "Unspecified (2023-2024)"              = unspecified_2023_2024
+  ) |>
+  save_table()
+
+all_data |>
+  gt::gt() |>
+  gt::cols_label(
+    race_label = "Race/Ethnicity",
+    all_drug_deaths_2017_2018 = SUB_LABELS[1],
+    fentanyl_involved_2017_2018 = SUB_LABELS[2],
+    non_fentanyl_2017_2018 = SUB_LABELS[3],
+    unspecified_2017_2018 = SUB_LABELS[4],
+    all_drug_deaths_2022_2023 = SUB_LABELS[1],
+    fentanyl_involved_2022_2023 = SUB_LABELS[2],
+    non_fentanyl_2022_2023 = SUB_LABELS[3],
+    unspecified_2022_2023 = SUB_LABELS[4],
+    all_drug_deaths_2023_2024 = SUB_LABELS[1],
+    fentanyl_involved_2023_2024 = SUB_LABELS[2],
+    non_fentanyl_2023_2024 = SUB_LABELS[3],
+    unspecified_2023_2024 = SUB_LABELS[4]
+  ) |>
+  gt::tab_spanner("2017-2018",
+    columns = c(all_drug_deaths_2017_2018, fentanyl_involved_2017_2018, non_fentanyl_2017_2018, unspecified_2017_2018)) |>
+  gt::tab_spanner("2022-2023",
+    columns = c(all_drug_deaths_2022_2023, fentanyl_involved_2022_2023, non_fentanyl_2022_2023, unspecified_2022_2023)) |>
+  gt::tab_spanner("2023-2024",
+    columns = c(all_drug_deaths_2023_2024, fentanyl_involved_2023_2024, non_fentanyl_2023_2024, unspecified_2023_2024)) |>
+  gt::cols_align(align = "right", columns = -race_label) |>
+  gt::tab_style(
+    style = gt::cell_text(size = "small"),
+    locations = gt::cells_body(columns = -race_label)
+  ) |>
+  gt::tab_style(
+    style = gt::cell_text(size = "small"),
+    locations = gt::cells_column_labels()
+  )
+```
+
+Values represent the mortality rate component of the Kitagawa decomposition (per 100,000). 95% UI = 95% uncertainty interval from 10,000 Monte Carlo simulations. Age-standardized to the 2000 US standard population. "All drug deaths" is the sum of fentanyl-involved, non-fentanyl, and unspecified contributions. "Unspecified" includes deaths where the only drug recorded was an unspecified drug; these are excluded from fentanyl-involved and non-fentanyl totals because the underlying substance is ambiguous. For the total population, contributions reflect the national age-standardized mortality rate decomposed by state. For race/ethnicity-specific rows, contributions reflect each group's own age-standardized mortality rate decomposed by state using race-specific population shares.

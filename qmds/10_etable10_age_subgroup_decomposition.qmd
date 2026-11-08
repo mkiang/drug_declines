@@ -1,0 +1,95 @@
+---
+title: "eTable 10: Mortality Rate Contributions by Age Group and Race/Ethnicity"
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+source(here::here("code", "utils.R"))
+```
+
+**eTable 10.** Mortality rate contributions to year-over-year changes in the age-standardized drug overdose mortality rate (per 100,000), by age group and race/ethnicity, across three periods of national decline, United States.
+
+```{r}
+#| label: etable-age-subgroup
+
+decomp <- readRDS(here::here("data", "decomposition_summary.RDS"))
+
+RACE_ORDER <- c("all", "hispanic", "nhaian", "nhapi", "nhb", "nhw")
+RACE_LABELS <- c(
+    "all"      = "Total population",
+    "hispanic" = "Hispanic",
+    "nhaian"   = "Non-Hispanic American Indian\nor Alaska Native",
+    "nhapi"    = "Non-Hispanic Asian\nor Pacific Islander",
+    "nhb"      = "Non-Hispanic Black",
+    "nhw"      = "Non-Hispanic White"
+)
+
+PERIOD_LABELS <- c(
+    "2018" = "2017-2018",
+    "2023" = "2022-2023",
+    "2024" = "2023-2024"
+)
+
+fmt_est <- function(est, lo, hi) {
+    sprintf("%0.2f (%0.2f, %0.2f)", est, lo, hi)
+}
+
+age_combined <- dplyr::bind_rows(
+    decomp$age_total_big4 |> dplyr::mutate(race_eth = "all"),
+    decomp$age_race_big4
+) |>
+    dplyr::filter(race_eth %in% names(RACE_LABELS)) |>
+    dplyr::transmute(
+        race_eth,
+        age_cat_big4,
+        year_j,
+        period = PERIOD_LABELS[as.character(year_j)],
+        race_label = RACE_LABELS[race_eth],
+        formatted = fmt_est(contribution, contribution_lower, contribution_upper)
+    )
+
+tbl_df <- age_combined |>
+    tidyr::pivot_wider(
+        id_cols = c(period, race_eth, race_label, year_j),
+        names_from = age_cat_big4,
+        values_from = formatted
+    ) |>
+    dplyr::arrange(year_j, match(race_eth, RACE_ORDER)) |>
+    dplyr::select(period, race_label, `0-19`, `20-49`, `50-64`, `65+`)
+
+tbl_df |>
+    dplyr::rename(
+        "Period"           = period,
+        "Race/Ethnicity"   = race_label,
+        "0-19 (95% UI)"    = `0-19`,
+        "20-49 (95% UI)"   = `20-49`,
+        "50-64 (95% UI)"   = `50-64`,
+        "65+ (95% UI)"     = `65+`
+    ) |>
+    save_table()
+
+tbl_df |>
+    gt::gt(groupname_col = "period") |>
+    gt::cols_label(
+        race_label = "Race/Ethnicity",
+        `0-19`   = gt::md("0-19<br>(95% UI)"),
+        `20-49`  = gt::md("20-49<br>(95% UI)"),
+        `50-64`  = gt::md("50-64<br>(95% UI)"),
+        `65+`    = gt::md("65+<br>(95% UI)")
+    ) |>
+    gt::cols_align(align = "right", columns = c(`0-19`, `20-49`, `50-64`, `65+`)) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body()
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_column_labels()
+    )
+```
+
+Values represent the mortality rate component of the Kitagawa decomposition (per 100,000). 95% UI = 95% uncertainty interval from 10,000 Monte Carlo simulations. Age-standardized to the 2000 US standard population. Negative values indicate mortality declines. The Total population row reflects the national age-standardized mortality rate decomposed by age. Race/ethnicity-specific rows reflect each group's own age-standardized mortality rate decomposed by age using race-specific population shares. Age groups represent the age at death.

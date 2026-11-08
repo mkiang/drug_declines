@@ -1,0 +1,118 @@
+---
+title: "eTable: State-Level Contributions"
+params:
+  year_j: 2018
+  etable_num: "15"
+format:
+  html:
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+## Rendering
+
+<!--
+Rendered automatically by ../_quarto_param_qmds.sh (pre-render hook in _quarto.yml).
+Manual render commands (run from project root):
+
+  quarto render qmds/13_etable15_to_17_state_contributions.qmd -P year_j:2018 -P etable_num:15 -o 13_etable15_state_contributions_2018.html
+  quarto render qmds/13_etable15_to_17_state_contributions.qmd -P year_j:2023 -P etable_num:16 -o 13_etable16_state_contributions_2023.html
+  quarto render qmds/13_etable15_to_17_state_contributions.qmd -P year_j:2024 -P etable_num:17 -o 13_etable17_state_contributions_2024.html
+-->
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(gt)
+library(here)
+source(here::here("code", "utils.R"))
+
+YR_J <- params$year_j
+ETABLE <- params$etable_num
+PERIOD <- sprintf("%d-%d", YR_J - 1, YR_J)
+```
+
+**eTable `r ETABLE`.** State-level contributions to the national year-over-year change in the age-standardized drug overdose mortality rate (per 100,000), by substance involvement, `r PERIOD`, United States.
+
+```{r}
+#| label: etable-state-contributions
+
+STATE_NAMES <- stats::setNames(state.name, state.abb)
+STATE_NAMES["DC"] <- "District of Columbia"
+
+contrib <- readRDS(here::here("data", "decomposition_summary.RDS"))$state_contributions |>
+    dplyr::filter(year_j == YR_J) |>
+    dplyr::mutate(state_name = STATE_NAMES[state_abb])
+
+fmt_val <- function(val, lo, hi) {
+    sprintf("%0.3f (%0.3f to %0.3f)", val, lo, hi)
+}
+
+## Report the probability to three decimals
+fmt_prob <- function(p) {
+    dplyr::case_when(
+        p > 0.999 ~ "> .999",
+        p < 0.001 ~ "< .001",
+        .default = sub("^0\\.", ".", sprintf("%0.3f", p))
+    )
+}
+
+prob_total <- contrib |>
+    dplyr::filter(fentanyl_involved == "total") |>
+    dplyr::transmute(state_abb, prob_fmt = fmt_prob(prob_decline))
+
+tbl <- contrib |>
+    dplyr::mutate(
+        fent_label = dplyr::case_when(
+            fentanyl_involved == "total" ~ "total",
+            fentanyl_involved == "fentanyl-involved" ~ "fentanyl",
+            fentanyl_involved == "non-fentanyl" ~ "nonfentanyl",
+            fentanyl_involved == "unspecified" ~ "unspecified"
+        ),
+        formatted = fmt_val(contribution, contribution_lower, contribution_upper)
+    ) |>
+    dplyr::select(state_name, state_abb, fent_label, formatted) |>
+    tidyr::pivot_wider(names_from = fent_label, values_from = formatted) |>
+    dplyr::left_join(prob_total, by = "state_abb") |>
+    dplyr::arrange(state_abb) |>
+    dplyr::select(
+        State = state_abb, total, prob_fmt, fentanyl, nonfentanyl, unspecified
+    )
+
+## Save CSV/XLSX with output filename matching the -o flag in _quarto_param_qmds.sh
+out_stem <- sprintf("13_etable%s_state_contributions_%d", ETABLE, YR_J)
+tbl |>
+    dplyr::rename(
+        "All drug deaths (95% UI)"     = total,
+        "P(decline), all drug deaths"  = prob_fmt,
+        "Fentanyl-involved (95% UI)"   = fentanyl,
+        "Non-fentanyl (95% UI)"        = nonfentanyl,
+        "Unspecified (95% UI)"         = unspecified
+    ) |>
+    save_table(out_stem)
+
+tbl |>
+    gt::gt() |>
+    gt::cols_label(
+        total = gt::md("All drug deaths<br>(95% UI)"),
+        prob_fmt = gt::md("P(decline)<br>all drug deaths"),
+        fentanyl = gt::md("Fentanyl-involved<br>(95% UI)"),
+        nonfentanyl = gt::md("Non-fentanyl<br>(95% UI)"),
+        unspecified = gt::md("Unspecified<br>(95% UI)")
+    ) |>
+    gt::cols_align(align = "right", columns = -State) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body()
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_column_labels()
+    )
+```
+
+Values represent the mortality rate component of the Kitagawa decomposition (per 100,000). 95% UI = 95% uncertainty interval from 10,000 Monte Carlo simulations. P(decline) is the proportion of those simulations in which the state's all-drug contribution was below zero, reported instead of a significance flag so that states can be compared on a continuous scale rather than by a threshold; probabilities are reported to three decimal places, so values at the limits are shown as > .999 and < .001. Age-standardized to the 2000 US standard population. Negative values indicate that the state contributed to a national mortality decline. "All drug deaths" is the sum of fentanyl-involved, non-fentanyl, and unspecified contributions. "Unspecified" includes deaths where the only drug recorded was an unspecified drug. States ordered by abbreviation.
