@@ -1,0 +1,1370 @@
+---
+title: "Who benefited from the *recent* declines in US drug overdose deaths?"
+subtitle: "Unpublished supplement to *Racial and Geographic Inequities During Periods of Declining Drug Overdose Mortality Rates*, published in *JAMA Health Forum* (December 4, 2026)"
+format:
+  html:
+    toc: true
+    embed-resources: true
+    fig-dpi: 200
+  docx:
+    reference-doc: provisional_reference.docx
+    fig-dpi: 300
+filters:
+  - quarto
+  - letter_landscape.lua
+execute:
+  echo: false
+  warning: false
+  message: false
+knitr:
+  opts_chunk:
+    dev: ragg_png
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(here)
+library(fs)
+library(gt)
+library(usmap)
+library(sf)
+library(ggsci)
+
+source(here::here("code", "utils.R"))
+source(here::here("code", "utils_provisional.R"))
+source(here::here("code", "mk_nytimes.R"))
+
+decomp <- readRDS(here::here("data", "decomposition_summary_provisional.RDS"))
+paper_decomp <- readRDS(here::here("data", "decomposition_summary.RDS"))
+validation <- readRDS(
+    here::here("data_private", "provisional", "validation_provisional.RDS")
+)
+analytic <- readRDS(
+    here::here("data_private", "provisional", "analytic_data_provisional.RDS")
+)
+monthly_df <- readRDS(
+    here::here("data_private", "provisional", "wonder_monthly.RDS")
+)
+metadata_df <- readRDS(
+    here::here("data_private", "provisional", "wonder_metadata.RDS")
+)
+pop_periods <- readRDS(
+    here::here("data", "pop_est_provisional_long.RDS")
+)$period |>
+    unique()
+PAPER_DOI <- "https://doi.org/10.1001/jamahealthforum.2026.4598"
+REPO_URL <- "https://github.com/mkiang/drug_declines"
+RELEASE_URL <- paste0(REPO_URL, "/releases/tag/at-publication")
+WONDER_URL <- "https://wonder.cdc.gov/mcd-icd10-provisional.html"
+PAPER_LAST_YEAR <- max(paper_decomp$national_total$year_j)
+N_SIMS <- decomp$n_sims
+CENSUS_VINTAGE <- fs::dir_ls(
+    here::here("data_raw"),
+    regexp = "census_v\\d{4}$",
+    type = "directory"
+) |>
+    stringr::str_extract("\\d{4}$") |>
+    max()
+## Word fits figures in a 5.5-inch box. HTML shows them wider, so they are
+## drawn at the width of the paper's matching figure to keep text in scale.
+scale_figure <- function(x, paper_width) {
+    if (identical(knitr::pandoc_to(), "docx")) {
+        return(x)
+    }
+    x * paper_width / 5.5
+}
+N_COLS <- c("n_all_drugs", "n_t40_4", "n_t50_9", "n_t50_9_and_t40_4")
+RACE_ORDER <- c("all", "hispanic", "nhaian", "nhapi", "nhb", "nhw")
+RACE_LABELS <- c(
+    "all" = "Total population",
+    "hispanic" = "Hispanic",
+    "nhaian" = "Non-Hispanic American Indian or Alaska Native",
+    "nhapi" = "Non-Hispanic Asian or Pacific Islander",
+    "nhb" = "Non-Hispanic Black",
+    "nhw" = "Non-Hispanic White"
+)
+RACE_PROSE <- c(
+    "hispanic" = "Hispanic",
+    "nhaian" = "non-Hispanic American Indian or Alaska Native",
+    "nhapi" = "non-Hispanic Asian or Pacific Islander",
+    "nhb" = "non-Hispanic Black",
+    "nhw" = "non-Hispanic White"
+)
+SUBSTANCE_LABELS <- c(
+    "all_drugs" = "All drug deaths",
+    "fentanyl-involved" = "Fentanyl-involved",
+    "non-fentanyl" = "Non-fentanyl",
+    "unspecified" = "Unspecified"
+)
+NUMBER_WORDS <- c(
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine"
+)
+
+## Values that round to zero print without a minus sign
+fmt_num <- function(x, digits = 2) {
+    x <- round(x, digits)
+    x[x == 0] <- 0
+    sprintf(paste0("%0.", digits, "f"), x)
+}
+fmt_val <- function(val, lower, upper, digits = 2) {
+    sprintf(
+        "%s (%s to %s)",
+        fmt_num(val, digits),
+        fmt_num(lower, digits),
+        fmt_num(upper, digits)
+    )
+}
+fmt_ui <- function(val, lower, upper, digits = 2) {
+    sprintf(
+        "%s; 95%% UI, %s to %s",
+        fmt_num(val, digits),
+        fmt_num(lower, digits),
+        fmt_num(upper, digits)
+    )
+}
+fmt_date <- function(x) {
+    stringr::str_squish(format(x, "%B %e, %Y"))
+}
+fmt_count <- function(n) {
+    if (n >= 1 && n <= 9) {
+        return(NUMBER_WORDS[n])
+    }
+    as.character(n)
+}
+return_direction <- function(x, down = "decline", up = "increase") {
+    dplyr::if_else(x < 0, down, up)
+}
+
+## Word ignores gt's table font size and reads cell sizes in half-points.
+## gt's own Word printer keeps every row with the next, so long tables jump
+## pages; this prints the same way but lets them break.
+fit_table <- function(gt_tbl, docx_pt = 9, docx_widths = NULL) {
+    if (!identical(knitr::pandoc_to(), "docx")) {
+        return(gt::tab_options(gt_tbl, table.font.size = gt::px(13)))
+    }
+    word_tbl <- gt::tab_style(
+        gt_tbl,
+        style = gt::cell_text(size = 2 * docx_pt),
+        locations = list(
+            gt::cells_column_labels(),
+            gt::cells_column_spanners(),
+            gt::cells_row_groups(),
+            gt::cells_body()
+        )
+    )
+    word_xml <- gt::as_word(word_tbl, keep_with_next = FALSE)
+
+    ## gt writes no column widths to Word, so set them (in inches) if given
+    if (!is.null(docx_widths)) {
+        twips <- round(docx_widths * 1440)
+        word_xml <- sub(
+            "<w:tblW w:type=\"auto\" w:w=\"0\"></w:tblW>",
+            sprintf("<w:tblW w:type=\"dxa\" w:w=\"%i\"></w:tblW>", sum(twips)),
+            word_xml,
+            fixed = TRUE
+        )
+        word_xml <- sub(
+            "</w:tblPr>",
+            paste0(
+                "</w:tblPr><w:tblGrid>",
+                paste0(sprintf("<w:gridCol w:w=\"%i\"/>", twips), collapse = ""),
+                "</w:tblGrid>"
+            ),
+            word_xml,
+            fixed = TRUE
+        )
+    }
+
+    knitr::asis_output(paste(
+        "```{=openxml}",
+        word_xml,
+        "```\n\n",
+        sep = "\n"
+    ))
+}
+
+## The two comparisons in the main text: the latest pair of calendar years
+## and the latest 12 months against the same 12 months a year earlier
+comparison_df <- decomp$national_total |>
+    dplyr::distinct(comparison, period_i, period_j) |>
+    dplyr::filter(
+        comparison == "latest" |
+            (grepl("^annual_", comparison) & period_j == max(period_j))
+    ) |>
+    dplyr::mutate(
+        label_i = return_period_label(period_i),
+        label_j = return_period_label(period_j),
+        label = dplyr::if_else(
+            comparison == "latest",
+            "Latest 12 months",
+            sprintf("%s-%s", label_i, label_j)
+        ),
+        label_long = dplyr::if_else(
+            comparison == "latest",
+            sprintf("%s (%s to %s)", label, label_i, label_j),
+            label
+        )
+    ) |>
+    dplyr::arrange(comparison == "latest")
+ANNUAL <- comparison_df |>
+    dplyr::filter(comparison != "latest")
+LATEST <- comparison_df |>
+    dplyr::filter(comparison == "latest")
+MAIN_COMPARISONS <- c(ANNUAL$comparison, LATEST$comparison)
+
+return_national_numbers <- function(comp) {
+    comp_x <- comparison_df |>
+        dplyr::filter(comparison == comp)
+    rates <- decomp$std_rates |>
+        dplyr::filter(
+            comparison == comp,
+            race_eth == "all",
+            cause == "all_drugs"
+        )
+    total <- decomp$national_total |>
+        dplyr::filter(comparison == comp)
+    fent <- decomp$fent_nonfent |>
+        dplyr::filter(
+            comparison == comp,
+            fentanyl_involved == "fentanyl-involved"
+        )
+    list(
+        rate_i = rates$std_rate[rates$period == comp_x$period_i],
+        rate_j = rates$std_rate[rates$period == comp_x$period_j],
+        change = decomp$rate_changes |>
+            dplyr::filter(
+                comparison == comp,
+                race_eth == "all",
+                cause == "all_drugs"
+            ),
+        total = total,
+        fent = fent,
+        fent_share = fent$contribution / total$contribution * 100
+    )
+}
+annual_n <- return_national_numbers(ANNUAL$comparison)
+latest_n <- return_national_numbers(LATEST$comparison)
+latest_vsrr <- decomp$national_total |>
+    dplyr::filter(comparison == paste0(LATEST$comparison, "_vsrr"))
+
+partial_months <- monthly_df |>
+    dplyr::filter(
+        partial == 1,
+        month >= return_window_start(LATEST$period_j),
+        month <= return_window_end(LATEST$period_j)
+    ) |>
+    dplyr::distinct(month) |>
+    dplyr::pull(month)
+```
+
+# Introduction
+
+In our original paper, [*Racial and Geographic Inequities During Periods of Declining Drug Overdose Mortality Rates*](`r PAPER_DOI`), we decomposed three year-over-year declines in US drug overdose mortality by race and ethnicity, drug involvement, and state. We used final mortality data from the National Center for Health Statistics, which are released more than a year after each data year ends.
+
+This (not peer-reviewed) unpublished supplemental analysis extends what we did in our original (peer-reviewed) publication with more recent *provisional* data from [CDC WONDER](`r WONDER_URL`) to add two additional comparisons: `r ANNUAL$label_i` to `r ANNUAL$label_j` and the latest 12 months available (`r LATEST$label_j`) compared with the same 12 months a year earlier (`r LATEST$label_i`). 
+
+The CDC WONDER data used in this unpublished supplement are current as of `r fmt_date(metadata_df$as_of)`. We will update them as new data become available. In general, our methods follow what was described in our manuscript and supplement; however, the aggregated data necessitated some important differences. See Appendix A1. 
+
+The state of the code, at publication, is available as the [`at-publication` release](`r RELEASE_URL`) on our GitHub. The code for this supplement is in the same [repository](`r REPO_URL`). Note that this supplement assumes the reader has already seen the published manuscript and therefore only focuses on recent years. 
+
+# Overview 
+
+The national age-standardized drug overdose mortality rate went from `r sprintf("%0.1f", annual_n$rate_i)` per 100,000 in `r ANNUAL$label_i` to `r sprintf("%0.1f", annual_n$rate_j)` in `r ANNUAL$label_j` (`r sprintf("%0.1f", annual_n$change$pct_change)`%), and from `r sprintf("%0.1f", latest_n$rate_i)` to `r sprintf("%0.1f", latest_n$rate_j)` over the latest 12 months (`r sprintf("%0.1f", latest_n$change$pct_change)`%) (@fig-rates; Tables 1 and 2). 
+
+Fentanyl-involved deaths accounted for `r sprintf("%0.0f", annual_n$fent_share)`% of the net national rate `r return_direction(annual_n$total$contribution)` from `r ANNUAL$label_i` to `r ANNUAL$label_j` (`r fmt_ui(annual_n$fent$contribution, annual_n$fent$contribution_lower, annual_n$fent$contribution_upper)`) and `r sprintf("%0.0f", latest_n$fent_share)`% over the latest 12 months (`r fmt_ui(latest_n$fent$contribution, latest_n$fent$contribution_lower, latest_n$fent$contribution_upper)`) (@fig-race-contributions; Table 4).
+
+Note that CDC WONDER warns that `r fmt_count(length(partial_months))` of the latest 12 months only contain partial information (`r format(min(partial_months), "%B")` to `r format(max(partial_months), "%B %Y")`). When we scale the CDC WONDER counts to the delay-adjusted counts from the NCHS Vital Statistics Rapid Release (VSRR), the latest national contribution changes from `r fmt_num(latest_n$total$contribution)` to `r fmt_num(latest_vsrr$contribution)` per 100,000 (Appendix A3). This suggests the reported `r return_direction(latest_n$total$contribution)` is `r dplyr::if_else(abs(latest_vsrr$contribution) < abs(latest_n$total$contribution), "overstated", "understated")`.
+
+```{r}
+#| label: fig-rates
+#| fig-width: !expr scale_figure(5.5, 7.2)
+#| fig-height: !expr scale_figure(3.2, 7.2)
+#| fig-cap: !expr sprintf("Age-standardized drug overdose mortality rate, total population, United States. Black points are the paper's estimates from the restricted-use data (%i-%i), and orange points are from CDC WONDER (%s-%s), which has final data through %i and provisional data after. In the overlapping years, the CDC WONDER rates are %s to %s per 100,000 %s, consistent with their standard five-year age groups (Appendix A1). Light grey bands highlight the %s year-over-year declines analyzed. Shaded ribbons show 95%% uncertainty intervals (UIs), which are at most %s per 100,000 wide.", min(final_df$year), max(final_df$year), min(provisional_df$year), max(provisional_df$year), metadata_df$final_through, fmt_num(min(abs(overlap_df$diff))), fmt_num(max(abs(overlap_df$diff))), dplyr::case_when(all(overlap_df$diff < 0) ~ "lower", all(overlap_df$diff > 0) ~ "higher", .default = "different"), fmt_count(nrow(decline_rects)), fmt_num(max(rate_df$std_rate_upper - rate_df$std_rate_lower)))
+
+SOURCE_LABELS <- c(
+    "paper" = "Restricted-use data (paper)",
+    "wonder" = "CDC WONDER"
+)
+
+final_df <- readRDS(
+    here::here("data_private", "age_standardized_rates.RDS")
+) |>
+    dplyr::filter(
+        measure == "age_std_rate",
+        state_abb == "US",
+        sex == "all",
+        race_eth == "all",
+        death_type == "all_drugs"
+    ) |>
+    dplyr::transmute(
+        year,
+        std_rate = value * 100000,
+        std_rate_lower = p025 * 100000,
+        std_rate_upper = p975 * 100000,
+        source = SOURCE_LABELS[["paper"]]
+    )
+provisional_df <- decomp$std_rates |>
+    dplyr::filter(
+        grepl("^annual_", comparison),
+        race_eth == "all",
+        cause == "all_drugs"
+    ) |>
+    dplyr::distinct(period, .keep_all = TRUE) |>
+    dplyr::transmute(
+        year = as.numeric(period),
+        std_rate,
+        std_rate_lower,
+        std_rate_upper,
+        source = SOURCE_LABELS[["wonder"]]
+    )
+rate_df <- dplyr::bind_rows(final_df, provisional_df) |>
+    dplyr::mutate(source = factor(source, levels = unname(SOURCE_LABELS)))
+overlap_df <- dplyr::inner_join(
+    final_df |>
+        dplyr::select(year, paper = std_rate),
+    provisional_df |>
+        dplyr::select(year, wonder = std_rate),
+    by = "year"
+) |>
+    dplyr::mutate(diff = wonder - paper)
+
+## Bands on the end year of each decline, as in the paper's figure
+decline_rects <- tibble::tibble(
+    year_j = c(
+        paper_decomp$national_total$year_j,
+        as.numeric(ANNUAL$period_j)
+    )
+) |>
+    dplyr::distinct() |>
+    dplyr::mutate(
+        xmin = year_j - 0.4,
+        xmax = year_j + 0.4,
+        ymin = -Inf,
+        ymax = Inf
+    )
+SOURCE_COLORS <- rlang::set_names(
+    c("black", ggsci::pal_jama()(2)[2]),
+    unname(SOURCE_LABELS)
+)
+
+ggplot2::ggplot(
+    rate_df,
+    ggplot2::aes(
+        x = year,
+        y = std_rate,
+        ymin = std_rate_lower,
+        ymax = std_rate_upper,
+        color = source,
+        fill = source
+    )
+) +
+    ggplot2::geom_rect(
+        data = decline_rects,
+        ggplot2::aes(
+            xmin = xmin, xmax = xmax,
+            ymin = ymin, ymax = ymax
+        ),
+        inherit.aes = FALSE,
+        fill = "grey85", alpha = 0.5
+    ) +
+    ggplot2::geom_ribbon(alpha = 0.12, color = NA) +
+    ggplot2::geom_line(linewidth = 1.3) +
+    ggplot2::geom_point(size = 1.8) +
+    ggplot2::scale_x_continuous(
+        NULL,
+        breaks = seq(2000, max(rate_df$year), 5),
+        expand = ggplot2::expansion(mult = c(0.01, 0.01))
+    ) +
+    ggplot2::scale_y_continuous(
+        "Age-standardized drug overdose\nmortality rate (per 100,000)",
+        limits = c(0, NA),
+        expand = ggplot2::expansion(mult = c(0, 0.05))
+    ) +
+    ggplot2::scale_color_manual(NULL, values = SOURCE_COLORS) +
+    ggplot2::scale_fill_manual(NULL, values = SOURCE_COLORS) +
+    mk_nytimes(legend.position = "bottom")
+```
+
+```{r}
+#| label: rate-table-function
+
+make_rate_table <- function(comp) {
+    comp_x <- comparison_df |>
+        dplyr::filter(comparison == comp)
+
+    decomp$std_rates |>
+        dplyr::filter(comparison == comp) |>
+        dplyr::mutate(
+            rate_ci = fmt_val(std_rate, std_rate_lower, std_rate_upper),
+            period = dplyr::if_else(
+                period == comp_x$period_i,
+                "rate_i",
+                "rate_j"
+            )
+        ) |>
+        dplyr::select(race_eth, cause, period, rate_ci) |>
+        tidyr::pivot_wider(names_from = period, values_from = rate_ci) |>
+        dplyr::left_join(
+            decomp$rate_changes |>
+                dplyr::filter(comparison == comp) |>
+                dplyr::transmute(
+                    race_eth,
+                    cause,
+                    change = fmt_val(
+                        rate_change,
+                        rate_change_lower,
+                        rate_change_upper
+                    ),
+                    pct = fmt_val(
+                        pct_change,
+                        pct_change_lower,
+                        pct_change_upper,
+                        1
+                    )
+                ),
+            by = c("race_eth", "cause")
+        ) |>
+        dplyr::mutate(
+            race_label = factor(RACE_LABELS[race_eth], levels = RACE_LABELS),
+            substance = factor(
+                SUBSTANCE_LABELS[cause],
+                levels = SUBSTANCE_LABELS
+            )
+        ) |>
+        dplyr::arrange(race_label, substance) |>
+        dplyr::select(race_label, substance, rate_i, rate_j, change, pct) |>
+        gt::gt(groupname_col = "race_label") |>
+        gt::cols_label(
+            substance = "",
+            rate_i = comp_x$label_i,
+            rate_j = comp_x$label_j,
+            change = "Change",
+            pct = "Percent change"
+        ) |>
+        gt::cols_align(align = "left", columns = substance) |>
+        gt::cols_align(align = "right", columns = -substance) |>
+        gt::tab_style(
+            style = gt::cell_text(size = "small"),
+            locations = gt::cells_body()
+        ) |>
+        fit_table(8)
+}
+```
+
+::: {.landscape}
+
+# Rates
+
+::: {custom-style="Table Caption"}
+**Table 1.** Age-standardized drug overdose mortality rates (95% UI; per 100,000) by race and ethnicity and substance involvement, `r ANNUAL$label_i` and `r ANNUAL$label_j`, United States.
+:::
+
+```{r}
+#| label: rates-annual-table
+
+make_rate_table(ANNUAL$comparison)
+```
+
+::: {custom-style="Table Caption"}
+**Table 2.** Age-standardized drug overdose mortality rates (95% UI; per 100,000) by race and ethnicity and substance involvement, `r LATEST$label_i` and `r LATEST$label_j`, United States.
+:::
+
+```{r}
+#| label: rates-latest-table
+
+make_rate_table(LATEST$comparison)
+```
+
+Age-standardized to the 2000 US standard population. 95% uncertainty intervals (UI) represent the 2.5th and 97.5th percentile values from `r prettyNum(N_SIMS, big.mark = ",")` Monte Carlo simulations with negative binomial overdispersion.
+
+:::
+
+::: {custom-style="Table Caption"}
+**Table 3.** Age-standardized drug overdose mortality rate ratios (95% UI) relative to the non-Hispanic White population, all drug and fentanyl-involved deaths, `r ANNUAL$label_i`, `r ANNUAL$label_j`, `r LATEST$label_i`, and `r LATEST$label_j`, United States.
+:::
+
+```{r}
+#| label: rate-ratio-table
+
+ratio_periods <- c(
+    ANNUAL$period_i,
+    ANNUAL$period_j,
+    LATEST$period_i,
+    LATEST$period_j
+)
+
+decomp$rate_ratios |>
+    dplyr::filter(
+        comparison %in% MAIN_COMPARISONS,
+        race_eth != "nhw",
+        cause %in% c("all_drugs", "fentanyl-involved")
+    ) |>
+    dplyr::mutate(
+        formatted = fmt_val(rate_ratio, rate_ratio_lower, rate_ratio_upper),
+        period = factor(period, levels = ratio_periods),
+        substance = factor(SUBSTANCE_LABELS[cause], levels = SUBSTANCE_LABELS),
+        race_label = factor(RACE_LABELS[race_eth], levels = RACE_LABELS)
+    ) |>
+    dplyr::arrange(period) |>
+    dplyr::select(substance, race_label, period, formatted) |>
+    tidyr::pivot_wider(names_from = period, values_from = formatted) |>
+    dplyr::arrange(substance, race_label) |>
+    gt::gt(groupname_col = "substance") |>
+    gt::cols_label(
+        race_label = "Race/Ethnicity",
+        !!!rlang::set_names(
+            as.list(return_period_label(ratio_periods)),
+            ratio_periods
+        )
+    ) |>
+    gt::tab_spanner(
+        label = "Calendar year",
+        columns = dplyr::all_of(c(ANNUAL$period_i, ANNUAL$period_j))
+    ) |>
+    gt::tab_spanner(
+        label = "12 months",
+        columns = dplyr::all_of(c(LATEST$period_i, LATEST$period_j))
+    ) |>
+    gt::cols_width(
+        race_label ~ gt::px(150),
+        dplyr::everything() ~ gt::px(108)
+    ) |>
+    gt::cols_align(align = "left", columns = race_label) |>
+    gt::cols_align(align = "right", columns = -race_label) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body()
+    ) |>
+    fit_table()
+```
+
+# Who benefited from the declines
+
+```{r}
+#| label: group-numbers
+
+write_group_sentence <- function(comp, lead) {
+    group_df <- decomp$rate_changes |>
+        dplyr::filter(
+            comparison == comp,
+            race_eth != "all",
+            cause == "all_drugs"
+        )
+    top_df <- group_df |>
+        dplyr::slice_min(rate_change, n = 1)
+
+    sprintf(
+        "%s, %s of the %s group-specific rates declined significantly, most steeply among the %s population (%s)",
+        lead,
+        fmt_count(sum(group_df$rate_change_upper < 0)),
+        fmt_count(nrow(group_df)),
+        RACE_PROSE[top_df$race_eth],
+        fmt_ui(
+            top_df$rate_change,
+            top_df$rate_change_lower,
+            top_df$rate_change_upper,
+            1
+        )
+    )
+}
+```
+
+`r write_group_sentence(ANNUAL$comparison, sprintf("From %s to %s", ANNUAL$label_i, ANNUAL$label_j))`. `r write_group_sentence(LATEST$comparison, "Over the latest 12 months")` (Tables 1 and 2; @fig-race-contributions).
+
+```{r}
+#| label: fig-race-contributions
+#| fig-width: !expr scale_figure(5.5, 8.4)
+#| fig-height: !expr scale_figure(6.2, 8.4)
+#| fig-cap: !expr sprintf("Contributions to national declines in drug-related mortality rates, by decline period, drug category, and racial/ethnic group. Contributions are expressed as deaths per 100,000. Error bars represent the 95%% uncertainty interval from %s Monte Carlo simulations. Darker points are the CDC WONDER comparisons (%s, and the latest 12 months, %s to %s); lighter points are the paper's three declines, estimated from the restricted-use data.", prettyNum(N_SIMS, big.mark = ","), ANNUAL$label, LATEST$label_i, LATEST$label_j)
+
+SUBSTANCE_LEVELS <- c(
+    "All drug deaths",
+    "Fentanyl-involved drug deaths",
+    "Non-fentanyl-involved drug deaths",
+    "Unspecified drug deaths"
+)
+## Shorter lines than the paper's labels so the strips fit a portrait page
+RACE_ABBREV <- c(
+    "hispanic" = "Hispanic",
+    "nhaian" = "Non-Hispanic\nAmerican Indian\nor Alaska Native",
+    "nhapi" = "Non-Hispanic Asian\nor Pacific Islander",
+    "nhb" = "Non-Hispanic Black",
+    "nhw" = "Non-Hispanic White"
+)
+FACET_LEVELS <- c(
+    "Total population",
+    "Hispanic",
+    "Non-Hispanic\nAmerican Indian\nor Alaska Native",
+    "Non-Hispanic Asian\nor Pacific Islander",
+    "Non-Hispanic Black",
+    "Non-Hispanic White"
+)
+PAPER_PERIODS <- c(
+    "2018" = "2017-\n2018",
+    "2023" = "2022-\n2023",
+    "2024" = "2023-\n2024"
+)
+PROVISIONAL_PERIODS <- c(
+    sprintf("%s-\n%s", ANNUAL$label_i, ANNUAL$label_j),
+    "Latest\n12 months"
+)
+
+fig_decomp <- purrr::map(
+    rlang::set_names(c(
+        "race_fent",
+        "race_total",
+        "fent_nonfent",
+        "national_total"
+    )),
+    \(x) {
+        dplyr::bind_rows(
+            paper_decomp[[x]] |>
+                dplyr::mutate(
+                    period = PAPER_PERIODS[as.character(year_j)],
+                    source = "paper"
+                ),
+            decomp[[x]] |>
+                dplyr::filter(comparison %in% MAIN_COMPARISONS) |>
+                dplyr::mutate(
+                    period = PROVISIONAL_PERIODS[
+                        match(comparison, MAIN_COMPARISONS)
+                    ],
+                    source = "provisional"
+                )
+        )
+    }
+)
+
+race_contrib <- dplyr::bind_rows(
+    fig_decomp$race_fent |>
+        dplyr::mutate(
+            substance = dplyr::case_when(
+                fentanyl_involved == "fentanyl-involved" ~
+                    "Fentanyl-involved drug deaths",
+                fentanyl_involved == "non-fentanyl" ~
+                    "Non-fentanyl-involved drug deaths",
+                fentanyl_involved == "unspecified" ~ "Unspecified drug deaths"
+            )
+        ),
+    fig_decomp$race_total |>
+        dplyr::mutate(substance = "All drug deaths")
+) |>
+    dplyr::mutate(race_abbr = RACE_ABBREV[race_eth])
+
+national_fent <- fig_decomp$fent_nonfent |>
+    dplyr::mutate(
+        race_eth = "total",
+        race_abbr = "Total population",
+        substance = dplyr::case_when(
+            fentanyl_involved_cat == "Fentanyl-involved" ~
+                "Fentanyl-involved drug deaths",
+            fentanyl_involved_cat == "Non-fentanyl" ~
+                "Non-fentanyl-involved drug deaths",
+            fentanyl_involved_cat == "Unspecified" ~ "Unspecified drug deaths"
+        )
+    )
+national_total <- fig_decomp$national_total |>
+    dplyr::mutate(
+        race_eth = "total",
+        race_abbr = "Total population",
+        substance = "All drug deaths"
+    )
+
+fig01_contrib <- dplyr::bind_rows(
+    race_contrib,
+    national_fent,
+    national_total
+) |>
+    dplyr::mutate(
+        race_abbr = factor(race_abbr, levels = FACET_LEVELS),
+        substance = factor(substance, levels = SUBSTANCE_LEVELS),
+        period = factor(
+            period,
+            levels = c(unname(PAPER_PERIODS), PROVISIONAL_PERIODS)
+        )
+    )
+
+## Shade every other period, as in the paper's figure
+n_periods <- nlevels(fig01_contrib$period)
+shade_df <- tibble::tibble(
+    y = seq(n_periods - 1, 1, by = -2),
+    ymin = y - 0.5,
+    ymax = y + 0.5
+)
+
+ggplot2::ggplot(
+    fig01_contrib,
+    ggplot2::aes(
+        x = contribution,
+        y = forcats::fct_rev(period),
+        xmin = contribution_lower,
+        xmax = contribution_upper,
+        color = substance,
+        alpha = source
+    )
+) +
+    ggplot2::geom_rect(
+        data = shade_df,
+        ggplot2::aes(ymin = ymin, ymax = ymax),
+        xmin = -Inf,
+        xmax = Inf,
+        inherit.aes = FALSE,
+        fill = "grey90",
+        alpha = 0.8,
+        color = NA
+    ) +
+    ggplot2::geom_vline(
+        xintercept = 0,
+        linetype = "solid",
+        color = "grey40",
+        linewidth = 0.5
+    ) +
+    ggplot2::geom_linerange(
+        linewidth = 0.5,
+        position = ggplot2::position_dodge(width = 0.6)
+    ) +
+    ggplot2::geom_point(
+        size = 3,
+        position = ggplot2::position_dodge(width = 0.6)
+    ) +
+    ggplot2::facet_wrap(
+        ~race_abbr,
+        nrow = 2,
+        ncol = 3,
+        scales = "fixed"
+    ) +
+    ggplot2::scale_color_manual(
+        NULL,
+        values = c(
+            "Fentanyl-involved drug deaths" = "#1b9e77",
+            "Non-fentanyl-involved drug deaths" = "#d95f02",
+            "All drug deaths" = "black",
+            "Unspecified drug deaths" = "#7570b3"
+        )
+    ) +
+    ggplot2::scale_alpha_manual(
+        values = c("paper" = 0.35, "provisional" = 1),
+        guide = "none"
+    ) +
+    ggplot2::scale_x_continuous(
+        "Contribution to year-over-year change in population-specific mortality rate\n(per 100,000)",
+        expand = ggplot2::expansion(mult = 0.02)
+    ) +
+    ggplot2::scale_y_discrete(NULL, expand = ggplot2::expansion(mult = 0.1)) +
+    ggplot2::guides(color = ggplot2::guide_legend(nrow = 2)) +
+    mk_nytimes(
+        legend.position = "bottom",
+        panel.grid.major.y = ggplot2::element_blank()
+    ) +
+    ggplot2::theme(
+        axis.text.y = ggplot2::element_text(hjust = 0)
+    )
+```
+
+::: {.landscape}
+
+::: {custom-style="Table Caption"}
+**Table 4.** National and race/ethnicity-specific contributions to the change in the age-standardized drug overdose mortality rate (95% UI; per 100,000), by substance involvement, `r ANNUAL$label` and `r sub("^L", "l", LATEST$label_long)`, United States.
+:::
+
+```{r}
+#| label: race-contributions-table
+
+race_table <- dplyr::bind_rows(
+    decomp$race_fent |>
+        dplyr::mutate(substance = SUBSTANCE_LABELS[fentanyl_involved]),
+    decomp$race_total |>
+        dplyr::mutate(substance = "All drug deaths"),
+    decomp$fent_nonfent |>
+        dplyr::mutate(
+            race_eth = "all",
+            substance = SUBSTANCE_LABELS[fentanyl_involved]
+        ),
+    decomp$national_total |>
+        dplyr::mutate(race_eth = "all", substance = "All drug deaths")
+) |>
+    dplyr::filter(race_eth %in% RACE_ORDER) |>
+    dplyr::mutate(
+        race_label = factor(RACE_LABELS[race_eth], levels = RACE_LABELS),
+        formatted = fmt_val(
+            contribution,
+            contribution_lower,
+            contribution_upper
+        ),
+        substance = factor(substance, levels = SUBSTANCE_LABELS)
+    )
+
+race_table |>
+    dplyr::filter(comparison %in% MAIN_COMPARISONS) |>
+    dplyr::left_join(
+        comparison_df |>
+            dplyr::select(comparison, label_long),
+        by = "comparison"
+    ) |>
+    dplyr::mutate(
+        label_long = factor(label_long, levels = comparison_df$label_long)
+    ) |>
+    dplyr::select(label_long, race_label, substance, formatted) |>
+    tidyr::pivot_wider(names_from = substance, values_from = formatted) |>
+    dplyr::arrange(label_long, race_label) |>
+    dplyr::select(
+        label_long,
+        race_label,
+        dplyr::all_of(unname(SUBSTANCE_LABELS))
+    ) |>
+    gt::gt(groupname_col = "label_long") |>
+    gt::cols_label(race_label = "Race/Ethnicity") |>
+    gt::cols_width(
+        race_label ~ gt::px(140),
+        dplyr::everything() ~ gt::px(120)
+    ) |>
+    gt::cols_align(align = "left", columns = race_label) |>
+    gt::cols_align(align = "right", columns = -race_label) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body(columns = -race_label)
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_column_labels()
+    ) |>
+    fit_table()
+```
+
+Values represent the mortality rate component of the Kitagawa decomposition (per 100,000). 95% UI = 95% uncertainty interval from `r prettyNum(N_SIMS, big.mark = ",")` Monte Carlo simulations. Age-standardized to the 2000 US standard population. "All drug deaths" is the sum of fentanyl-involved, non-fentanyl, and unspecified contributions. For the total population, contributions reflect the national age-standardized mortality rate. For race/ethnicity-specific rows, contributions reflect each group's own age-standardized mortality rate. The rate changes in Tables 1 and 2 also include a population composition component, so they differ slightly (for the total population, `r ANNUAL$label`, `r fmt_num(annual_n$total$contribution)` here and `r fmt_num(annual_n$change$rate_change)` in Table 1).
+
+:::
+
+```{r}
+#| label: state-map-function
+
+us_map_df <- usmap::us_map("states") |>
+    dplyr::select(state_abb = abbr, geom) |>
+    dplyr::distinct()
+
+plot_state_maps <- function(comp) {
+    decomp$state_contributions |>
+        dplyr::filter(comparison == comp) |>
+        dplyr::mutate(
+            fentanyl_involved_cat = factor(
+                fentanyl_involved,
+                levels = c(
+                    "total",
+                    "fentanyl-involved",
+                    "non-fentanyl",
+                    "unspecified"
+                ),
+                labels = c(
+                    "Total",
+                    "Fentanyl-involved",
+                    "Non-fentanyl",
+                    "Unspecified"
+                ),
+                ordered = TRUE
+            )
+        ) |>
+        dplyr::left_join(us_map_df, by = "state_abb") |>
+        cut_contribution() |>
+        ggplot2::ggplot(
+            ggplot2::aes(fill = contribution_cut, alpha = significant_cat)
+        ) +
+        ggplot2::geom_sf(ggplot2::aes(geometry = geom)) +
+        ggplot2::facet_wrap(~fentanyl_involved_cat, nrow = 2, ncol = 2) +
+        mk_nytimes(
+            axis.text = ggplot2::element_blank(),
+            panel.grid.major = ggplot2::element_blank(),
+            legend.position = "bottom",
+            panel.spacing = ggplot2::unit(0, "lines")
+        ) +
+        ggplot2::scale_fill_brewer(
+            "Contribution to change in national drug-related mortality rate (per 100,000)",
+            palette = "RdYlBu",
+            drop = FALSE,
+            direction = -1,
+            guide = ggplot2::guide_colorsteps(
+                title.position = "top",
+                barwidth = ggplot2::unit(12, "cm"),
+                barheight = ggplot2::unit(.5, "cm")
+            )
+        ) +
+        ggplot2::scale_alpha_manual(
+            "",
+            values = c("Significant" = 1, "Nonsignificant" = 0),
+            guide = "none"
+        )
+}
+
+## Map captions follow the paper's, with the national total in parentheses
+write_map_caption <- function(comp, period_txt, table_n) {
+    total <- decomp$national_total |>
+        dplyr::filter(comparison == comp)
+
+    sprintf(
+        "Geographic distribution of contributions by drug category for the %s (total: %s per 100,000; 95%% UI, %s to %s). Contributions are expressed as deaths per 100,000 population. For clarity, states with statistically non-significant declines are not filled in (see Appendix Table %i for all state values).",
+        sprintf(period_txt, return_direction(total$contribution)),
+        fmt_num(total$contribution),
+        fmt_num(total$contribution_lower),
+        fmt_num(total$contribution_upper),
+        table_n
+    )
+}
+```
+
+```{r}
+#| label: fig-state-maps-annual
+#| fig-width: !expr scale_figure(5.5, 6.8)
+#| fig-height: !expr scale_figure(5, 6.8)
+#| fig-cap: !expr write_map_caption(ANNUAL$comparison, paste(ANNUAL$label, "national %s"), 5)
+
+plot_state_maps(ANNUAL$comparison)
+```
+
+```{r}
+#| label: fig-state-maps-latest
+#| fig-width: !expr scale_figure(5.5, 6.8)
+#| fig-height: !expr scale_figure(5, 6.8)
+#| fig-cap: !expr write_map_caption(LATEST$comparison, sprintf("national %%s over the latest 12 months (%s to %s)", LATEST$label_i, LATEST$label_j), 6)
+
+plot_state_maps(LATEST$comparison)
+```
+
+```{r}
+#| label: concentration-numbers
+
+paper_conc <- readRDS(
+    here::here("data", "geographic_concentration.RDS")
+)$concentration_metrics
+provisional_conc <- readRDS(
+    here::here("data", "geographic_concentration_provisional.RDS")
+)$concentration_metrics |>
+    dplyr::filter(comparison %in% MAIN_COMPARISONS)
+paper_last_conc <- paper_conc |>
+    dplyr::filter(year_j == PAPER_LAST_YEAR)
+annual_conc <- provisional_conc |>
+    dplyr::filter(comparison == ANNUAL$comparison)
+latest_conc <- provisional_conc |>
+    dplyr::filter(comparison == LATEST$comparison)
+```
+
+The 3 largest-contributing states accounted for `r sprintf("%0.0f", annual_conc$top3_share)`% of the net national `r return_direction(annual_conc$national_total)` from `r ANNUAL$label_i` to `r ANNUAL$label_j` and `r sprintf("%0.0f", latest_conc$top3_share)`% over the latest 12 months, compared with `r sprintf("%0.0f", paper_last_conc$top3_share)`% in `r PAPER_LAST_YEAR - 1`-`r PAPER_LAST_YEAR` in the paper. Half of the net national change came from `r fmt_count(annual_conc$n_for_50)` and `r fmt_count(latest_conc$n_for_50)` states, compared with `r fmt_count(paper_last_conc$n_for_50)` in `r PAPER_LAST_YEAR - 1`-`r PAPER_LAST_YEAR` (Table 5).
+
+::: {.landscape}
+
+::: {custom-style="Table Caption"}
+**Table 5.** Geographic concentration of state-level contributions to the national change in the age-standardized drug overdose mortality rate, United States.
+:::
+
+```{r}
+#| label: concentration-table
+
+PERIOD_LABELS <- c(
+    "2018" = "2017-2018",
+    "2023" = "2022-2023",
+    "2024" = "2023-2024"
+)
+
+conc_table_df <- dplyr::bind_rows(
+    paper_conc |>
+        dplyr::mutate(
+            Period = PERIOD_LABELS[as.character(year_j)],
+            Source = "Paper"
+        ),
+    provisional_conc |>
+        dplyr::left_join(
+            comparison_df |>
+                dplyr::select(comparison, label),
+            by = "comparison"
+        ) |>
+        dplyr::mutate(Period = label, Source = "CDC WONDER")
+)
+over_100 <- conc_table_df |>
+    dplyr::filter(top10_share > 100) |>
+    dplyr::mutate(
+        txt = sprintf("%0.1f%% of the %s change", top10_share, Period)
+    )
+
+conc_table_df |>
+    dplyr::transmute(
+        Period,
+        Source,
+        `States with significant decline` = n_sig_dec,
+        `States with significant increase` = n_sig_inc,
+        `States for 50% of change` = n_for_50,
+        `States for 80% of change` = n_for_80,
+        `Top 3 states share (%)` = sprintf("%0.1f", top3_share),
+        `Top 10 states share (%)` = sprintf("%0.1f", top10_share),
+        HHI = sprintf("%0.3f", hhi),
+        `Effective N` = sprintf("%0.1f", effective_n)
+    ) |>
+    gt::gt() |>
+    gt::cols_align(align = "left", columns = c(Period, Source)) |>
+    gt::cols_align(align = "right", columns = -c(Period, Source)) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body()
+    ) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_column_labels()
+    ) |>
+    fit_table(8)
+```
+
+States for 50%/80% of change = minimum number of states, ordered from the largest decline to the largest increase, needed to account for 50% or 80% of the total national rate change. Top 3/10 states share = cumulative percentage of the total national rate change contributed by the 3 or 10 states with the largest declines. Shares can exceed 100% because states with rising rates offset states with falling rates, so the declining states must account for more than the net national change`r dplyr::if_else(nrow(over_100) > 0, paste0("; the top 10 states account for ", paste(over_100$txt, collapse = " and ")), "")`. HHI = Herfindahl-Hirschman Index of geographic concentration (1/N = all N declining states contribute equally, 1 = a single state accounts for the entire decline). Effective N = 1/HHI, the numbers-equivalent. For CDC WONDER rows, the total is the sum of the state contributions (`r fmt_num(annual_conc$national_total)` per 100,000 for `r ANNUAL$label` and `r fmt_num(latest_conc$national_total)` for the latest 12 months), which differs from the national contribution in Table 4 because states use ten-year age groups without race or sex. The latest 12 months are `r LATEST$label_i` to `r LATEST$label_j`.
+
+:::
+
+{{< pagebreak >}}
+
+# Appendix
+
+## A1. Where the methods differ from the paper
+
+```{r}
+#| label: methods-numbers
+
+main_periods <- c(
+    ANNUAL$period_i,
+    ANNUAL$period_j,
+    LATEST$period_i,
+    LATEST$period_j
+)
+main_cells <- analytic$national_deaths |>
+    dplyr::filter(period %in% main_periods)
+main_states <- analytic$state_deaths |>
+    dplyr::filter(period %in% main_periods)
+us_ratio <- analytic$vsrr_ratios |>
+    dplyr::filter(state_abb == "US", period == LATEST$period_j)
+seer_years <- sort(as.numeric(stringr::str_subset(pop_periods, "^\\d{4}$")))
+grown_years <- seer_years[seer_years > PAPER_LAST_YEAR]
+seer_years <- seer_years[seer_years <= PAPER_LAST_YEAR]
+```
+
+Everything not listed here follows the paper's appendix.
+
+- **Deaths.** Death counts come from the CDC WONDER *Provisional Mortality Statistics* database (as of `r fmt_date(metadata_df$as_of)`), not the restricted-use microdata. Years through `r metadata_df$final_through` are final, and later months are provisional. WONDER does not show drug poisoning deaths from the most recent 24 weeks, so the last month used is `r format(metadata_df$latest_month, "%B %Y")`. The case definition is the paper's, an underlying cause of X40-X44, X60-X64, X85, or Y10-Y14 with a contributing cause of T36-T50.
+- **Drug groups.** The paper's 17 mutually exclusive categories cannot be built from WONDER, so the decomposition uses the paper's three summary groups directly. Fentanyl-involved is any T40.4, unspecified is T50.9 without T40.4, and non-fentanyl is everything else. These follow the paper's definitions, and the decomposition is additive across causes.
+- **Race and ethnicity.** Hispanic includes people of any race. Non-Hispanic groups use single race, with Asian and Native Hawaiian or Other Pacific Islander combined. Non-Hispanic multiracial decedents and those with unknown Hispanic origin are excluded, as in the paper's 2021-2024 data.
+- **Denominators.** `r paste(seer_years, collapse = " and ")` use the paper's SEER estimates. For `r paste(grown_years, collapse = " and ")`, each SEER `r max(seer_years)` state, sex, race and ethnicity, and age cell is grown by its Census Bureau Vintage `r CENSUS_VINTAGE` change from `r max(seer_years)` to `r max(grown_years)`. Each 12-month period uses the population at its midpoint, interpolated or extrapolated from the July 1 estimates.
+- **Age groups.** National cells use WONDER's standard five-year groups, while the paper's deaths were binned one year off at each boundary (for example, deaths at ages 16-20 were counted in the 15-19 group). States use ten-year groups (0-14, 15-24, ..., 75-84, 85+). Appendix Table 1 shows the effect of both.
+- **Geography.** The national rate and race/ethnicity-specific results use national cells instead of state cells. State results use state-by-age cells without race or sex, so shifts in a state's race and sex mix count toward its mortality contribution.
+- **Suppression.** CDC WONDER suppresses counts of 1-9 deaths. A national cell is one period, sex, race and ethnicity group, and WONDER age group, and a state cell is one period, state, and age group. Each cell has four counts, one per code filter (all drugs, T40.4, T50.9, and T50.9 with T40.4). In the periods shown here, `r prettyNum(sum(is.na(main_cells[N_COLS])), big.mark = ",")` of `r prettyNum(length(N_COLS) * nrow(main_cells), big.mark = ",")` national counts and `r prettyNum(sum(is.na(main_states[N_COLS])), big.mark = ",")` of `r prettyNum(length(N_COLS) * nrow(main_states), big.mark = ",")` state counts are suppressed. Each simulation draws every suppressed count from 1 to 9, keeping the four filters consistent within a cell. No suppressed value is recovered from totals.
+- **Uncertainty.** Negative binomial draws (`r prettyNum(N_SIMS, big.mark = ",")`) as in the paper. Each cell's overdispersion is matched to the variance of the paper's state, race, sex, age, and drug-category draws, using the paper's `r PAPER_LAST_YEAR - 1` draws for `r PAPER_LAST_YEAR - 1` and its `r PAPER_LAST_YEAR` draws for all later periods.
+- **Reporting delays.** CDC WONDER's provisional counts are not adjusted for reporting delays, and `r fmt_count(length(partial_months))` of the latest 12 months are marked partial (`r format(min(partial_months), "%B")` to `r format(max(partial_months), "%B %Y")`). Appendix A3 scales both 12-month periods by the VSRR ratio of predicted (delay-adjusted) to reported counts (`r sprintf("%0.3f", us_ratio$ratio_all)` nationally for `r LATEST$label_j`).
+
+## A2. Validation against the paper, `r PAPER_LAST_YEAR - 1` to `r PAPER_LAST_YEAR`
+
+```{r}
+#| label: validation-numbers
+
+state_total <- validation$states |>
+    dplyr::filter(fentanyl_involved == "total")
+counts_inside <- with(
+    validation$counts,
+    restricted >= wonder_lower & restricted <= wonder_upper
+)
+aian_cells <- analytic$national_deaths |>
+    dplyr::filter(
+        race_eth == "nhaian",
+        period %in% as.character(c(PAPER_LAST_YEAR - 1, PAPER_LAST_YEAR))
+    )
+```
+
+CDC WONDER reproduced the paper's `r PAPER_LAST_YEAR - 1`-`r PAPER_LAST_YEAR` state contributions (correlation, `r sprintf("%0.3f", state_total$correlation)` for all drug deaths), and `r dplyr::if_else(state_total$n_within_ui == state_total$n_states, paste("all", state_total$n_states), paste(state_total$n_within_ui, "of", state_total$n_states))` of the paper's state estimates fell inside the CDC WONDER 95% UIs (Appendix Table 2). `r dplyr::if_else(all(counts_inside), "Every", paste(sum(counts_inside), "of", length(counts_inside)))` restricted-use death count fell inside its CDC WONDER range (Appendix Table 3). The largest differences in Appendix Table 1 are for the non-Hispanic American Indian or Alaska Native population, for whom CDC WONDER suppresses `r sum(is.na(aian_cells[N_COLS]))` of `r length(N_COLS) * nrow(aian_cells)` national counts in `r PAPER_LAST_YEAR - 1` and `r PAPER_LAST_YEAR`.
+
+::: {custom-style="Table Caption"}
+**Appendix Table 1.** Contributions to the `r PAPER_LAST_YEAR - 1`-`r PAPER_LAST_YEAR` change (per 100,000), adding one difference at a time. Columns run from the paper's estimate to national cells, standard age bins, and CDC WONDER data.
+:::
+
+```{r}
+#| label: validation-table
+
+validation$stages |>
+    dplyr::mutate(
+        target = dplyr::if_else(
+            decomp_target == "national_rate",
+            "National rate",
+            "Race/ethnicity-specific rate"
+        ),
+        race_label = factor(RACE_LABELS[race_eth], levels = RACE_LABELS),
+        substance = factor(
+            SUBSTANCE_LABELS[fentanyl_involved],
+            levels = SUBSTANCE_LABELS
+        ),
+        contribution = fmt_num(contribution)
+    ) |>
+    dplyr::select(target, race_label, substance, stage, contribution) |>
+    tidyr::pivot_wider(names_from = stage, values_from = contribution) |>
+    dplyr::arrange(target, race_label, substance) |>
+    dplyr::mutate(group = sprintf("%s: %s", target, race_label)) |>
+    dplyr::select(-target, -race_label) |>
+    gt::gt(groupname_col = "group") |>
+    gt::cols_label(
+        substance = "",
+        main_analysis = "Paper",
+        us_cells = "National cells",
+        standard_age_bins = "Standard age bins",
+        wonder_provisional = "CDC WONDER"
+    ) |>
+    gt::cols_align(align = "left", columns = substance) |>
+    gt::cols_align(align = "right", columns = -substance) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body()
+    ) |>
+    fit_table()
+```
+
+The paper and CDC WONDER columns are means of `r prettyNum(N_SIMS, big.mark = ",")` simulations; the middle columns are point estimates from the restricted-use data.
+
+::: {custom-style="Table Caption"}
+**Appendix Table 2.** State-level contributions to the `r PAPER_LAST_YEAR - 1`-`r PAPER_LAST_YEAR` change in the national rate (per 100,000), the paper compared with the CDC WONDER state-by-age decomposition.
+:::
+
+```{r}
+#| label: state-validation-table
+
+validation$states |>
+    dplyr::mutate(
+        substance = factor(
+            c(SUBSTANCE_LABELS, total = "All drug deaths")[fentanyl_involved],
+            levels = SUBSTANCE_LABELS
+        ),
+        correlation = sprintf("%0.3f", correlation),
+        mean_abs_diff = sprintf("%0.3f", mean_abs_diff),
+        max_abs_diff = sprintf("%0.3f", max_abs_diff),
+        sum_paper = fmt_num(sum_paper),
+        sum_provisional = fmt_num(sum_provisional),
+        within_ui = sprintf("%i of %i", n_within_ui, n_states),
+        same_sig = sprintf("%i of %i", n_same_significance, n_states)
+    ) |>
+    dplyr::arrange(substance) |>
+    dplyr::select(
+        substance,
+        correlation,
+        mean_abs_diff,
+        max_abs_diff,
+        sum_paper,
+        sum_provisional,
+        within_ui,
+        same_sig
+    ) |>
+    gt::gt() |>
+    gt::cols_label(
+        substance = "",
+        correlation = "Correlation",
+        mean_abs_diff = "Mean absolute difference",
+        max_abs_diff = "Largest absolute difference",
+        sum_paper = "Sum of states, paper",
+        sum_provisional = "Sum of states, CDC WONDER",
+        within_ui = "Paper inside CDC WONDER 95% UI",
+        same_sig = "Same significance"
+    ) |>
+    gt::cols_align(align = "left", columns = substance) |>
+    gt::cols_align(align = "right", columns = -substance) |>
+    fit_table()
+```
+
+Differences are per 100,000. Summed across states, CDC WONDER gives `r fmt_num(state_total$sum_provisional)` per 100,000 for all drug deaths and the paper `r fmt_num(state_total$sum_paper)`. CDC WONDER state cells use ten-year age groups without race or sex (Appendix A1).
+
+::: {custom-style="Table Caption"}
+**Appendix Table 3.** Drug overdose deaths in CDC WONDER, and whether the restricted-use count falls inside the WONDER range, by race and ethnicity, `r PAPER_LAST_YEAR - 1` and `r PAPER_LAST_YEAR`.
+:::
+
+```{r}
+#| label: counts-table
+
+validation$counts |>
+    dplyr::mutate(
+        race_label = factor(RACE_LABELS[race_eth], levels = RACE_LABELS),
+        filter_label = dplyr::if_else(
+            mcd_filter == "all_drugs",
+            "All drug deaths",
+            "Fentanyl-involved"
+        ),
+        wonder = sprintf(
+            "%s to %s",
+            prettyNum(wonder_lower, big.mark = ","),
+            prettyNum(wonder_upper, big.mark = ",")
+        ),
+        inside = dplyr::if_else(
+            restricted >= wonder_lower & restricted <= wonder_upper,
+            "Yes",
+            "No"
+        )
+    ) |>
+    dplyr::arrange(year, filter_label, race_label) |>
+    dplyr::mutate(group = sprintf("%i, %s", year, filter_label)) |>
+    dplyr::select(group, race_label, wonder, inside) |>
+    gt::gt(groupname_col = "group") |>
+    gt::cols_label(
+        race_label = "Race/Ethnicity",
+        wonder = "CDC WONDER range",
+        inside = "Restricted-use count inside range"
+    ) |>
+    gt::cols_align(align = "left", columns = race_label) |>
+    gt::cols_align(align = "right", columns = -race_label) |>
+    gt::tab_style(
+        style = gt::cell_text(size = "small"),
+        locations = gt::cells_body()
+    ) |>
+    fit_table()
+```
+
+WONDER ranges count each suppressed cell as 1 to 9 deaths. Restricted-use counts are not shown, so that suppressed WONDER cells cannot be recovered from the two.
+
+## A3. Adjusting for reporting delays
+
+::: {custom-style="Table Caption"}
+**Appendix Table 4.** National contributions to the change in the age-standardized drug overdose mortality rate (95% UI; per 100,000) from `r LATEST$label_i` to `r LATEST$label_j`, as reported and scaled to the VSRR delay-adjusted counts.
+:::
+
+```{r}
+#| label: vsrr-table
+
+dplyr::bind_rows(
+    decomp$national_total |>
+        dplyr::mutate(substance = "All drug deaths"),
+    decomp$fent_nonfent |>
+        dplyr::mutate(substance = SUBSTANCE_LABELS[fentanyl_involved])
+) |>
+    dplyr::filter(comparison %in% c("latest", "latest_vsrr")) |>
+    dplyr::mutate(
+        formatted = fmt_val(
+            contribution,
+            contribution_lower,
+            contribution_upper
+        ),
+        substance = factor(substance, levels = SUBSTANCE_LABELS)
+    ) |>
+    dplyr::select(substance, comparison, formatted) |>
+    tidyr::pivot_wider(names_from = comparison, values_from = formatted) |>
+    dplyr::arrange(substance) |>
+    dplyr::select(substance, latest, latest_vsrr) |>
+    gt::gt() |>
+    gt::cols_label(
+        substance = "",
+        latest = "As reported",
+        latest_vsrr = "Scaled to VSRR"
+    ) |>
+    gt::cols_align(align = "left", columns = substance) |>
+    gt::cols_align(align = "right", columns = -substance) |>
+    fit_table()
+```
+
+Fentanyl-involved counts are scaled by the VSRR ratio for synthetic opioids (T40.4), and non-fentanyl and unspecified counts by the ratio for all other overdose deaths, separately for each 12-month period. Where VSRR gives no ratio for a drug group, the ratio for all overdose deaths is used. VSRR counts deaths by the state where they occurred and reports New York City separately, which is added to New York here. CDC WONDER counts deaths by state of residence.
+
+{{< pagebreak >}}
+
+## A4. State-level contributions
+
+```{r}
+#| label: state-table-function
+
+fmt_prob <- function(p) {
+    dplyr::case_when(
+        p > 0.999 ~ "> .999",
+        p < 0.001 ~ "< .001",
+        .default = sub("^0\\.", ".", sprintf("%0.3f", p))
+    )
+}
+
+make_state_table <- function(comp) {
+    contrib <- decomp$state_contributions |>
+        dplyr::filter(comparison == comp)
+
+    prob_total <- contrib |>
+        dplyr::filter(fentanyl_involved == "total") |>
+        dplyr::transmute(state_abb, prob_fmt = fmt_prob(prob_decline))
+
+    contrib |>
+        dplyr::mutate(
+            fent_label = dplyr::case_when(
+                fentanyl_involved == "total" ~ "total",
+                fentanyl_involved == "fentanyl-involved" ~ "fentanyl",
+                fentanyl_involved == "non-fentanyl" ~ "nonfentanyl",
+                fentanyl_involved == "unspecified" ~ "unspecified"
+            ),
+            formatted = fmt_val(
+                contribution,
+                contribution_lower,
+                contribution_upper,
+                3
+            )
+        ) |>
+        dplyr::select(state_abb, fent_label, formatted) |>
+        tidyr::pivot_wider(names_from = fent_label, values_from = formatted) |>
+        dplyr::left_join(prob_total, by = "state_abb") |>
+        dplyr::arrange(state_abb) |>
+        dplyr::select(
+            State = state_abb,
+            total,
+            prob_fmt,
+            fentanyl,
+            nonfentanyl,
+            unspecified
+        ) |>
+        gt::gt() |>
+        gt::cols_label(
+            total = "All drug deaths (95% UI)",
+            prob_fmt = "P(decline), all drug deaths",
+            fentanyl = "Fentanyl-involved (95% UI)",
+            nonfentanyl = "Non-fentanyl (95% UI)",
+            unspecified = "Unspecified (95% UI)"
+        ) |>
+        gt::cols_width(
+            State ~ gt::px(40),
+            prob_fmt ~ gt::px(78),
+            dplyr::everything() ~ gt::px(120)
+        ) |>
+        gt::cols_align(align = "left", columns = State) |>
+        gt::cols_align(align = "right", columns = -State) |>
+        gt::tab_style(
+            style = gt::cell_text(size = "small"),
+            locations = gt::cells_body()
+        ) |>
+        gt::tab_style(
+            style = gt::cell_text(size = "small"),
+            locations = gt::cells_column_labels()
+        ) |>
+        fit_table(8, docx_widths = c(0.4, 1.37, 0.62, 1.37, 1.37, 1.37))
+}
+```
+
+::: {custom-style="Table Caption"}
+**Appendix Table 5.** State-level contributions to the national change in the age-standardized drug overdose mortality rate (per 100,000), by substance involvement, `r ANNUAL$label`.
+:::
+
+```{r}
+#| label: state-annual-table
+
+make_state_table(ANNUAL$comparison)
+```
+
+{{< pagebreak >}}
+
+::: {custom-style="Table Caption"}
+**Appendix Table 6.** State-level contributions to the national change in the age-standardized drug overdose mortality rate (per 100,000), by substance involvement, from `r LATEST$label_i` to `r LATEST$label_j`.
+:::
+
+```{r}
+#| label: state-latest-table
+
+make_state_table(LATEST$comparison)
+```
+
+Values represent the mortality rate component of the Kitagawa decomposition (per 100,000). 95% UI = 95% uncertainty interval from `r prettyNum(N_SIMS, big.mark = ",")` Monte Carlo simulations. P(decline) is the proportion of those simulations in which the state's all-drug contribution was below zero, reported instead of a significance flag so that states can be compared on a continuous scale rather than by a threshold; probabilities are reported to three decimal places, so values at the limits are shown as > .999 and < .001. Age-standardized to the 2000 US standard population. Negative values indicate that the state contributed to a national mortality decline. "All drug deaths" is the sum of fentanyl-involved, non-fentanyl, and unspecified contributions. States ordered by abbreviation.
+
+## A5. Data sources
+
+Deaths come from CDC WONDER, and every query is saved and linked in the repository's [data_raw/README.md](https://github.com/mkiang/drug_declines/blob/main/data_raw/README.md). Populations come from the paper's [SEER estimates](https://seer.cancer.gov/popdata/) and the [Census Bureau Vintage `r CENSUS_VINTAGE` estimates](https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/asrh/), and delay-adjusted counts come from the [NCHS VSRR provisional drug overdose death counts](https://data.cdc.gov/National-Center-for-Health-Statistics/VSRR-Provisional-Drug-Overdose-Death-Counts/xkb8-kh2a).

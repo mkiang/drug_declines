@@ -1,0 +1,672 @@
+"Notes"	"Residence State (without Puerto Rico)"	"Residence State (without Puerto Rico) Code"	"Ten-Year Age Groups"	"Ten-Year Age Groups Code"	Deaths	Population	Crude Rate	Crude Rate Lower 95% Confidence Interval	Crude Rate Upper 95% Confidence Interval
+	"Alabama"	"01"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"15-24 years"	"15-24"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"25-34 years"	"25-34"	74	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"35-44 years"	"35-44"	121	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"45-54 years"	"45-54"	88	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"55-64 years"	"55-64"	41	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"65-74 years"	"65-74"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"25-34 years"	"25-34"	48	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"35-44 years"	"35-44"	71	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"45-54 years"	"45-54"	31	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"55-64 years"	"55-64"	38	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"15-24 years"	"15-24"	101	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"25-34 years"	"25-34"	424	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"35-44 years"	"35-44"	512	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"45-54 years"	"45-54"	342	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"55-64 years"	"55-64"	285	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"65-74 years"	"65-74"	118	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"25-34 years"	"25-34"	31	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"35-44 years"	"35-44"	46	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"45-54 years"	"45-54"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"55-64 years"	"55-64"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"15-24 years"	"15-24"	205	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"25-34 years"	"25-34"	866	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"35-44 years"	"35-44"	1001	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"45-54 years"	"45-54"	768	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"55-64 years"	"55-64"	614	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"65-74 years"	"65-74"	301	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"75-84 years"	"75-84"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"15-24 years"	"15-24"	60	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"25-34 years"	"25-34"	236	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"35-44 years"	"35-44"	326	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"45-54 years"	"45-54"	193	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"55-64 years"	"55-64"	158	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"65-74 years"	"65-74"	45	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"15-24 years"	"15-24"	17	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"25-34 years"	"25-34"	68	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"35-44 years"	"35-44"	121	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"45-54 years"	"45-54"	131	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"55-64 years"	"55-64"	123	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"65-74 years"	"65-74"	55	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"25-34 years"	"25-34"	26	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"35-44 years"	"35-44"	59	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"45-54 years"	"45-54"	31	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"55-64 years"	"55-64"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"65-74 years"	"65-74"	13	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"25-34 years"	"25-34"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"35-44 years"	"35-44"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"45-54 years"	"45-54"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"55-64 years"	"55-64"	50	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"65-74 years"	"65-74"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"15-24 years"	"15-24"	69	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"25-34 years"	"25-34"	299	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"35-44 years"	"35-44"	527	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"45-54 years"	"45-54"	395	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"55-64 years"	"55-64"	288	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"65-74 years"	"65-74"	115	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"15-24 years"	"15-24"	43	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"25-34 years"	"25-34"	150	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"35-44 years"	"35-44"	230	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"45-54 years"	"45-54"	139	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"55-64 years"	"55-64"	75	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"65-74 years"	"65-74"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"25-34 years"	"25-34"	11	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"35-44 years"	"35-44"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"45-54 years"	"45-54"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"55-64 years"	"55-64"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"65-74 years"	"65-74"	10	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"25-34 years"	"25-34"	28	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"35-44 years"	"35-44"	35	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"45-54 years"	"45-54"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"55-64 years"	"55-64"	13	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"15-24 years"	"15-24"	42	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"25-34 years"	"25-34"	161	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"35-44 years"	"35-44"	235	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"45-54 years"	"45-54"	194	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"55-64 years"	"55-64"	244	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"65-74 years"	"65-74"	114	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"75-84 years"	"75-84"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"15-24 years"	"15-24"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"25-34 years"	"25-34"	133	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"35-44 years"	"35-44"	180	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"45-54 years"	"45-54"	133	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"55-64 years"	"55-64"	96	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"65-74 years"	"65-74"	32	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"25-34 years"	"25-34"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"35-44 years"	"35-44"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"45-54 years"	"45-54"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"55-64 years"	"55-64"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"15-24 years"	"15-24"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"25-34 years"	"25-34"	48	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"35-44 years"	"35-44"	59	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"45-54 years"	"45-54"	41	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"55-64 years"	"55-64"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"15-24 years"	"15-24"	22	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"25-34 years"	"25-34"	74	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"35-44 years"	"35-44"	140	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"45-54 years"	"45-54"	120	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"55-64 years"	"55-64"	73	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"65-74 years"	"65-74"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"15-24 years"	"15-24"	11	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"25-34 years"	"25-34"	63	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"35-44 years"	"35-44"	151	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"45-54 years"	"45-54"	80	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"55-64 years"	"55-64"	47	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"65-74 years"	"65-74"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"25-34 years"	"25-34"	26	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"35-44 years"	"35-44"	65	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"45-54 years"	"45-54"	55	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"55-64 years"	"55-64"	39	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"65-74 years"	"65-74"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"15-24 years"	"15-24"	43	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"25-34 years"	"25-34"	123	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"35-44 years"	"35-44"	232	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"45-54 years"	"45-54"	162	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"55-64 years"	"55-64"	190	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"65-74 years"	"65-74"	116	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"15-24 years"	"15-24"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"25-34 years"	"25-34"	106	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"35-44 years"	"35-44"	229	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"45-54 years"	"45-54"	201	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"55-64 years"	"55-64"	194	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"65-74 years"	"65-74"	70	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"15-24 years"	"15-24"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"25-34 years"	"25-34"	159	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"35-44 years"	"35-44"	274	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"45-54 years"	"45-54"	207	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"55-64 years"	"55-64"	186	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"65-74 years"	"65-74"	88	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"15-24 years"	"15-24"	34	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"25-34 years"	"25-34"	123	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"35-44 years"	"35-44"	142	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"45-54 years"	"45-54"	94	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"55-64 years"	"55-64"	83	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"65-74 years"	"65-74"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"15-24 years"	"15-24"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"25-34 years"	"25-34"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"35-44 years"	"35-44"	56	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"45-54 years"	"45-54"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"55-64 years"	"55-64"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"15-24 years"	"15-24"	38	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"25-34 years"	"25-34"	123	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"35-44 years"	"35-44"	172	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"45-54 years"	"45-54"	135	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"55-64 years"	"55-64"	77	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"65-74 years"	"65-74"	35	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"25-34 years"	"25-34"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"35-44 years"	"35-44"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"45-54 years"	"45-54"	10	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"55-64 years"	"55-64"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"25-34 years"	"25-34"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"35-44 years"	"35-44"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"45-54 years"	"45-54"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"55-64 years"	"55-64"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"15-24 years"	"15-24"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"25-34 years"	"25-34"	128	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"35-44 years"	"35-44"	160	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"45-54 years"	"45-54"	112	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"55-64 years"	"55-64"	86	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"65-74 years"	"65-74"	39	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"25-34 years"	"25-34"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"35-44 years"	"35-44"	50	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"45-54 years"	"45-54"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"55-64 years"	"55-64"	31	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"65-74 years"	"65-74"	10	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"15-24 years"	"15-24"	24	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"25-34 years"	"25-34"	160	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"35-44 years"	"35-44"	262	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"45-54 years"	"45-54"	208	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"55-64 years"	"55-64"	243	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"65-74 years"	"65-74"	105	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"15-24 years"	"15-24"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"25-34 years"	"25-34"	147	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"35-44 years"	"35-44"	225	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"45-54 years"	"45-54"	147	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"55-64 years"	"55-64"	114	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"65-74 years"	"65-74"	46	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"15-24 years"	"15-24"	50	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"25-34 years"	"25-34"	287	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"35-44 years"	"35-44"	501	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"45-54 years"	"45-54"	428	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"55-64 years"	"55-64"	482	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"65-74 years"	"65-74"	275	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"75-84 years"	"75-84"	24	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"15-24 years"	"15-24"	58	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"25-34 years"	"25-34"	273	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"35-44 years"	"35-44"	363	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"45-54 years"	"45-54"	271	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"55-64 years"	"55-64"	183	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"65-74 years"	"65-74"	50	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"25-34 years"	"25-34"	13	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"35-44 years"	"35-44"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"45-54 years"	"45-54"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"55-64 years"	"55-64"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"15-24 years"	"15-24"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"25-34 years"	"25-34"	242	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"35-44 years"	"35-44"	367	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"45-54 years"	"45-54"	328	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"55-64 years"	"55-64"	181	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"65-74 years"	"65-74"	89	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"15-24 years"	"15-24"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"25-34 years"	"25-34"	101	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"35-44 years"	"35-44"	107	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"45-54 years"	"45-54"	59	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"55-64 years"	"55-64"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"65-74 years"	"65-74"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"15-24 years"	"15-24"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"25-34 years"	"25-34"	102	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"35-44 years"	"35-44"	128	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"45-54 years"	"45-54"	96	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"55-64 years"	"55-64"	85	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"65-74 years"	"65-74"	32	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"15-24 years"	"15-24"	26	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"25-34 years"	"25-34"	203	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"35-44 years"	"35-44"	415	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"45-54 years"	"45-54"	341	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"55-64 years"	"55-64"	261	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"65-74 years"	"65-74"	86	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"25-34 years"	"25-34"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"35-44 years"	"35-44"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"45-54 years"	"45-54"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"55-64 years"	"55-64"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"15-24 years"	"15-24"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"25-34 years"	"25-34"	102	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"35-44 years"	"35-44"	170	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"45-54 years"	"45-54"	145	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"55-64 years"	"55-64"	78	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"65-74 years"	"65-74"	55	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"25-34 years"	"25-34"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"35-44 years"	"35-44"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"45-54 years"	"45-54"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"55-64 years"	"55-64"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"15-24 years"	"15-24"	51	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"25-34 years"	"25-34"	199	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"35-44 years"	"35-44"	341	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"45-54 years"	"45-54"	243	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"55-64 years"	"55-64"	163	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"65-74 years"	"65-74"	47	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"15-24 years"	"15-24"	130	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"25-34 years"	"25-34"	322	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"35-44 years"	"35-44"	416	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"45-54 years"	"45-54"	245	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"55-64 years"	"55-64"	148	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"65-74 years"	"65-74"	47	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"15-24 years"	"15-24"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"25-34 years"	"25-34"	50	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"35-44 years"	"35-44"	98	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"45-54 years"	"45-54"	48	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"55-64 years"	"55-64"	28	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"65-74 years"	"65-74"	10	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"25-34 years"	"25-34"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"35-44 years"	"35-44"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"45-54 years"	"45-54"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"55-64 years"	"55-64"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"15-24 years"	"15-24"	42	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"25-34 years"	"25-34"	141	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"35-44 years"	"35-44"	188	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"45-54 years"	"45-54"	161	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"55-64 years"	"55-64"	109	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"65-74 years"	"65-74"	45	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"5-14 years"	"5-14"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"15-24 years"	"15-24"	66	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"25-34 years"	"25-34"	291	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"35-44 years"	"35-44"	476	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"45-54 years"	"45-54"	355	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"55-64 years"	"55-64"	325	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"65-74 years"	"65-74"	129	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"75-84 years"	"75-84"	11	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"85+ years"	"85+"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"15-24 years"	"15-24"	11	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"25-34 years"	"25-34"	62	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"35-44 years"	"35-44"	126	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"45-54 years"	"45-54"	122	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"55-64 years"	"55-64"	75	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"65-74 years"	"65-74"	31	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"< 1 year"	"1"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"1-4 years"	"1-4"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"15-24 years"	"15-24"	20	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"25-34 years"	"25-34"	104	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"35-44 years"	"35-44"	152	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"45-54 years"	"45-54"	106	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"55-64 years"	"55-64"	101	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"65-74 years"	"65-74"	39	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"75-84 years"	"75-84"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"< 1 year"	"1"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"1-4 years"	"1-4"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"5-14 years"	"5-14"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"15-24 years"	"15-24"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"25-34 years"	"25-34"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"35-44 years"	"35-44"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"45-54 years"	"45-54"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"55-64 years"	"55-64"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"65-74 years"	"65-74"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"75-84 years"	"75-84"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"85+ years"	"85+"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"Not Stated"	"NS"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+"---"
+"Dataset: Provisional Mortality Statistics, 2018 through Last Week"
+"Query Parameters:"
+"Title: provisional_state_jun2025_may2026_t40_4"
+"MCD - ICD-10 Codes: T40.4 (Other synthetic narcotics)"
+"UCD - Drug/Alcohol Induced Causes: Drug poisonings (overdose) Unintentional (X40-X44); Drug poisonings (overdose) Suicide"
+"(X60-X64); Drug poisonings (overdose) Homicide (X85); Drug poisonings (overdose) Undetermined (Y10-Y14)"
+"Year/Month: Jun., 2025 (provisional); Jul., 2025 (provisional); Aug., 2025 (provisional); Sep., 2025 (provisional); Oct., 2025"
+"(provisional); Nov., 2025 (provisional); Dec., 2025 (provisional); Jan., 2026 (provisional); Feb., 2026 (provisional and"
+"partial); Mar., 2026 (provisional and partial); Apr., 2026 (provisional and partial); May., 2026 (provisional and partial)"
+"Group By: Residence State (without Puerto Rico); Ten-Year Age Groups"
+"Show Totals: Disabled"
+"Show Zero Values: True"
+"Show Suppressed: True"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/mcd-provisional.html for more information."
+"---"
+"Query Date: Dec 2, 2026 5:16:25 AM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Provisional Mortality on CDC WONDER Online Database. Data are from the final Multiple Cause of Death Files, 2018-2024,"
+"and from provisional data for years 2025 and later, as compiled from data provided by the 57 vital statistics jurisdictions"
+"through the Vital Statistics Cooperative Program. Accessed at http://wonder.cdc.gov/mcd-icd10-provisional.html on Dec 2, 2026"
+"5:16:25 AM"
+"---"
+Messages:
+"1. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"---"
+Caveats:
+"1. Population and rates are labeled 'Not Applicable' when location of Death's Occurrence, Autopsy, Place of Death, Weekday or"
+"Month are grouped by or limited, due to lack of a valid population. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#NotApplicableRates."
+"2. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Assurance of Confidentiality."
+"3. Deaths of persons with Age ""Not Stated"" are included in ""All"" counts and rates, but are not distributed among age groups,"
+"so are not included in age-specific counts, age-specific rates or in any age-adjusted rates. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Not Stated."
+"4. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Confidence-Intervals."
+"5. Connecticut population estimates for 2022 and later years are reported for 9 planning regions as county equivalent areas,"
+"instead of the former 8 legacy counties in the Vintage 2022 postcensal series released by the Census Bureau on June 22, 2023,"
+"and in the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. Populations estimates for the former"
+"counties are not available for 2022 and later years. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Connecticut-2022."
+"6. After the creation of the final 2023 dataset, North Carolina updated the cause of death information for over 900 death"
+"certificates to include a cause of death code indicating drug overdose (ICD-10 underlying cause-of-death codes: X40-X44,"
+"X60-X64, X85, and Y10-Y14). Jurisdictions can continue to update death certificates after the closing of the mortality file. As"
+"a result, users should consider that the actual death count for drug overdose deaths for North Carolina in 2023 is over 4,400"
+"deaths, with a crude rate of approximately 41.0 per 100,000 population, and an age-adjusted rate of approximately 42.1 per"
+"100,000 population. These deaths will not be updated on the final mortality datasets."
+"7. Deaths of US and Puerto Rico residents are reported here. US totals include deaths for US residents that died in the US."
+"Puerto Rico death totals include only deaths for Puerto Rican residents that died in Puerto Rico. The number of deaths reported"
+"on CDC WONDER may differ from other reports due to the exclusion of deaths of persons residing outside the US and Puerto Rico."
+"8. Changes to cause of death classification affect reporting trends. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#ICD-10 Changes."
+"9. Deaths occurring through November 21, 2026 as of November 29, 2026."

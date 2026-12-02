@@ -94,3 +94,47 @@ Each figure script reads from `./data` (or `./data_private`) and writes a PDF an
 26. `26_efig14_state_maps_all_states.R`: eFigure 14 — the Figure 3-5 maps with every state filled regardless of significance, all three periods in one grid.
     - **Inputs**: `code/utils.R`, `code/mk_nytimes.R`, `data/decomposition_summary.RDS`
     - **Outputs**: `plots/efig14_state_maps_all_states.{pdf,jpg}`, `output/efig14_state_maps_all_states.csv`
+
+## Provisional extension files
+
+These files produce an unpublished supplement that extends the national, race-specific, and state decompositions past 2024 using CDC WONDER provisional data. The manuscript does not use them. Results are in `qmds/provisional/90_provisional_declines_MMMYYYYtoMMMYYYY.qmd`, named for the last months of the two 12-month windows it compares.
+
+- `utils_provisional.R`: Helpers for the 12-month window labels (`12mo_ending_YYYY_MM`) and ten-year age groups used by the files below.
+
+
+90. `90_ingest_wonder_provisional.R`: Reads the CDC WONDER provisional mortality exports and recodes them to the race-ethnicity, sex, and age groups used in the main analysis.
+    - **Inputs**: `code/utils.R`, `code/utils_provisional.R`, `data_raw/wonder_provisional/provisional_*.tsv`
+    - **Outputs**: `data_private/provisional/wonder_national.RDS`, `data_private/provisional/wonder_state.RDS`, `data_private/provisional/wonder_monthly.RDS`, `data_private/provisional/wonder_metadata.RDS`
+91. `91_pull_census_population.R`: Downloads the Census Bureau Vintage 2025 state population estimates by age, sex, race, and Hispanic origin.
+    - **Inputs**: none
+    - **Outputs**: `data_raw/census_v2025/sc-est2025-alldata6.csv`
+92. `92_ingest_census_population.R`: Extends the SEER population estimates to 2025 using Census Vintage 2025 growth and builds the denominators for each provisional period.
+    - **Inputs**: `code/utils_provisional.R`, `data/pop_est_collapsed_long.RDS`, `data_private/provisional/wonder_national.RDS`, `data_raw/census_v2025/sc-est2025-alldata6.csv`
+    - **Outputs**: `data/pop_est_provisional_long.RDS`
+93. `93_pull_vsrr_counts.R`: Downloads the NCHS VSRR provisional drug overdose death counts, which include counts adjusted for reporting delays.
+    - **Inputs**: none
+    - **Outputs**: `data_raw/vsrr/vsrr_provisional_drug_overdose_counts.csv`
+94. `94_create_provisional_analytic_data.R`: Creates the provisional death counts, denominators with population shares and standard weights, and VSRR delay ratios.
+    - **Inputs**: `code/utils_provisional.R`, `data_private/provisional/wonder_national.RDS`, `data_private/provisional/wonder_state.RDS`, `data/pop_est_provisional_long.RDS`, `data_raw/vsrr/vsrr_provisional_drug_overdose_counts.csv`
+    - **Outputs**: `data_private/provisional/analytic_data_provisional.RDS`
+95. `95_calculate_provisional_overdispersion.R`: Calculates overdispersion parameters (theta) for the national and state provisional cells, matched to the variance of the main analysis draws.
+    - **Inputs**: `code/utils.R`, `data_private/analytic_data.RDS`, `data_private/overdispersion_parameters.RDS`
+    - **Outputs**: `data_private/provisional/overdispersion_provisional.RDS`
+96. `96_simulate_provisional_decompositions.R`: Runs Monte Carlo simulations of the provisional decompositions for the national rate, race-specific rates, and states, and of age-standardized rates.
+    - **Inputs**: `code/utils.R`, `code/utils_provisional.R`, `data_private/provisional/analytic_data_provisional.RDS`, `data_private/provisional/overdispersion_provisional.RDS`
+    - **Outputs**: `temp_output/provisional_sims/{national_rate,race_specific,state,std_rates}/{comparison}/*.parquet`
+97. `97_summarize_provisional_decompositions.R`: Summarizes the provisional simulations into contribution, concentration, and rate data frames.
+    - **Inputs**: `code/utils.R`, `temp_output/provisional_sims/**/*.parquet`
+    - **Outputs**: `data/decomposition_summary_provisional.RDS`, `data/geographic_concentration_provisional.RDS`
+98. `98_validate_provisional_decompositions.R`: Compares the provisional 2023-2024 decomposition with the main analysis one change at a time and by state, and compares WONDER and restricted death counts.
+    - **Inputs**: `code/utils.R`, `data/decomposition_summary.RDS`, `data/decomposition_summary_provisional.RDS`, `data/pop_est_collapsed_long.RDS`, `data_private/analytic_data.RDS`, `data_private/mcod_processed/*.parquet`, `data_private/provisional/wonder_national.RDS`
+    - **Outputs**: `data_private/provisional/validation_provisional.RDS`
+
+### Updating the supplement
+
+Nothing is deleted when new provisional data come out. Superseded files move to an `_old` folder.
+
+1. Move the superseded WONDER exports (`data_raw/wonder_provisional/`), the VSRR file (`data_raw/vsrr/`), and the previous supplement qmd with its HTML and Word files (`qmds/provisional/`) into an `_old/<pull date>/` folder next to them. Move their links in `data_raw/README.md` to an "Archived pulls" list.
+2. Pull the WONDER queries for the latest 12 months shown and for the same 12 months a year earlier, named `..._12mo_ending_YYYY_MM_...`, plus the monthly files. State queries are run by a person on the WONDER website. Save each query and add its link to `data_raw/README.md`. Once a calendar year is complete, replace the `annual_*` files with ones that include it.
+3. Run `93_pull_vsrr_counts.R`, then `90`, `92`, `94`, `96`, `97`, and `98`. `95` needs rerunning only if the main analysis changes, and `91` and `92` need updating when the Census Bureau releases a new vintage.
+4. Rename the supplement qmd for the new window end months and render it (`quarto render` in `qmds/provisional/`, which writes HTML and Word). Then knit the root `README.Rmd` so its link to the supplement points at the new file.

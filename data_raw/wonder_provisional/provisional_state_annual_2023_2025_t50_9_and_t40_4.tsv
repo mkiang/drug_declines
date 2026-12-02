@@ -1,0 +1,1925 @@
+"Notes"	"Residence State (without Puerto Rico)"	"Residence State (without Puerto Rico) Code"	"Ten-Year Age Groups"	"Ten-Year Age Groups Code"	"Year"	"Year Code"	Deaths	Population	Crude Rate	Crude Rate Lower 95% Confidence Interval	Crude Rate Upper 95% Confidence Interval
+	"Alabama"	"01"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	57885	Suppressed	Suppressed	Suppressed
+	"Alabama"	"01"	"< 1 year"	"1"	"2024"	"2024"	0	57258	0.0	0.0	0.0
+	"Alabama"	"01"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	57258	0.0	0.0	0.0
+	"Alabama"	"01"	"1-4 years"	"1-4"	"2023"	"2023"	0	235220	0.0	0.0	0.0
+	"Alabama"	"01"	"1-4 years"	"1-4"	"2024"	"2024"	0	238188	0.0	0.0	0.0
+	"Alabama"	"01"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	238188	0.0	0.0	0.0
+	"Alabama"	"01"	"5-14 years"	"5-14"	"2023"	"2023"	0	632428	0.0	0.0	0.0
+	"Alabama"	"01"	"5-14 years"	"5-14"	"2024"	"2024"	0	632234	0.0	0.0	0.0
+	"Alabama"	"01"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	632234	0.0	0.0	0.0
+	"Alabama"	"01"	"15-24 years"	"15-24"	"2023"	"2023"	28	685602	4.1	2.7	5.9
+	"Alabama"	"01"	"15-24 years"	"15-24"	"2024"	"2024"	18	695352	2.6	1.5	4.1
+	"Alabama"	"01"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	10	695352	1.4	0.7	2.6
+	"Alabama"	"01"	"25-34 years"	"25-34"	"2023"	"2023"	118	660795	17.9	14.6	21.1
+	"Alabama"	"01"	"25-34 years"	"25-34"	"2024"	"2024"	81	667496	12.1	9.6	15.1
+	"Alabama"	"01"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	53	667496	7.9	5.9	10.4
+	"Alabama"	"01"	"35-44 years"	"35-44"	"2023"	"2023"	171	631197	27.1	23.0	31.2
+	"Alabama"	"01"	"35-44 years"	"35-44"	"2024"	"2024"	120	641915	18.7	15.3	22.0
+	"Alabama"	"01"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	80	641915	12.5	9.9	15.5
+	"Alabama"	"01"	"45-54 years"	"45-54"	"2023"	"2023"	115	618963	18.6	15.2	22.0
+	"Alabama"	"01"	"45-54 years"	"45-54"	"2024"	"2024"	91	619567	14.7	11.8	18.0
+	"Alabama"	"01"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	56	619567	9.0	6.8	11.7
+	"Alabama"	"01"	"55-64 years"	"55-64"	"2023"	"2023"	43	654066	6.6	4.8	8.9
+	"Alabama"	"01"	"55-64 years"	"55-64"	"2024"	"2024"	39	649788	6.0	4.3	8.2
+	"Alabama"	"01"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	27	649788	4.2	2.7	6.0
+	"Alabama"	"01"	"65-74 years"	"65-74"	"2023"	"2023"	22	550923	4.0	2.5	6.0
+	"Alabama"	"01"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	560133	Suppressed	Suppressed	Suppressed
+	"Alabama"	"01"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	560133	Suppressed	Suppressed	Suppressed
+	"Alabama"	"01"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	290970	Suppressed	Suppressed	Suppressed
+	"Alabama"	"01"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	303054	Suppressed	Suppressed	Suppressed
+	"Alabama"	"01"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	303054	0.0	0.0	0.0
+	"Alabama"	"01"	"85+ years"	"85+"	"2023"	"2023"	0	90419	0.0	0.0	0.0
+	"Alabama"	"01"	"85+ years"	"85+"	"2024"	"2024"	0	92714	0.0	0.0	0.0
+	"Alabama"	"01"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	92714	0.0	0.0	0.0
+	"Alabama"	"01"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alabama"	"01"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	9224	Suppressed	Suppressed	Suppressed
+	"Alaska"	"02"	"< 1 year"	"1"	"2024"	"2024"	0	9004	0.0	0.0	0.0
+	"Alaska"	"02"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	9004	0.0	0.0	0.0
+	"Alaska"	"02"	"1-4 years"	"1-4"	"2023"	"2023"	0	36633	0.0	0.0	0.0
+	"Alaska"	"02"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	36532	Suppressed	Suppressed	Suppressed
+	"Alaska"	"02"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	36532	0.0	0.0	0.0
+	"Alaska"	"02"	"5-14 years"	"5-14"	"2023"	"2023"	0	100171	0.0	0.0	0.0
+	"Alaska"	"02"	"5-14 years"	"5-14"	"2024"	"2024"	0	99377	0.0	0.0	0.0
+	"Alaska"	"02"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	99377	0.0	0.0	0.0
+	"Alaska"	"02"	"15-24 years"	"15-24"	"2023"	"2023"	20	95710	20.9	12.8	32.3
+	"Alaska"	"02"	"15-24 years"	"15-24"	"2024"	"2024"	10	97668	10.2	4.9	18.8
+	"Alaska"	"02"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	97668	Suppressed	Suppressed	Suppressed
+	"Alaska"	"02"	"25-34 years"	"25-34"	"2023"	"2023"	52	112357	46.3	34.6	60.7
+	"Alaska"	"02"	"25-34 years"	"25-34"	"2024"	"2024"	52	112431	46.3	34.5	60.7
+	"Alaska"	"02"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	43	112431	38.2	27.7	51.5
+	"Alaska"	"02"	"35-44 years"	"35-44"	"2023"	"2023"	82	105964	77.4	61.5	96.1
+	"Alaska"	"02"	"35-44 years"	"35-44"	"2024"	"2024"	57	109068	52.3	39.6	67.7
+	"Alaska"	"02"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	57	109068	52.3	39.6	67.7
+	"Alaska"	"02"	"45-54 years"	"45-54"	"2023"	"2023"	43	82872	51.9	37.6	69.9
+	"Alaska"	"02"	"45-54 years"	"45-54"	"2024"	"2024"	33	83311	39.6	27.3	55.6
+	"Alaska"	"02"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	30	83311	36.0	24.3	51.4
+	"Alaska"	"02"	"55-64 years"	"55-64"	"2023"	"2023"	30	85164	35.2	23.8	50.3
+	"Alaska"	"02"	"55-64 years"	"55-64"	"2024"	"2024"	31	83536	37.1	25.2	52.7
+	"Alaska"	"02"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	22	83536	26.3	16.5	39.9
+	"Alaska"	"02"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	69294	Suppressed	Suppressed	Suppressed
+	"Alaska"	"02"	"65-74 years"	"65-74"	"2024"	"2024"	14	70578	19.8	10.8	33.3
+	"Alaska"	"02"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	70578	Suppressed	Suppressed	Suppressed
+	"Alaska"	"02"	"75-84 years"	"75-84"	"2023"	"2023"	0	28978	0.0	0.0	0.0
+	"Alaska"	"02"	"75-84 years"	"75-84"	"2024"	"2024"	0	31083	0.0	0.0	0.0
+	"Alaska"	"02"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	31083	Suppressed	Suppressed	Suppressed
+	"Alaska"	"02"	"85+ years"	"85+"	"2023"	"2023"	0	7039	0.0	0.0	0.0
+	"Alaska"	"02"	"85+ years"	"85+"	"2024"	"2024"	0	7545	0.0	0.0	0.0
+	"Alaska"	"02"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	7545	0.0	0.0	0.0
+	"Alaska"	"02"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Alaska"	"02"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"< 1 year"	"1"	"2023"	"2023"	0	78075	0.0	0.0	0.0
+	"Arizona"	"04"	"< 1 year"	"1"	"2024"	"2024"	Suppressed	77871	Suppressed	Suppressed	Suppressed
+	"Arizona"	"04"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	77871	0.0	0.0	0.0
+	"Arizona"	"04"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	315456	Suppressed	Suppressed	Suppressed
+	"Arizona"	"04"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	319089	Suppressed	Suppressed	Suppressed
+	"Arizona"	"04"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	319089	Suppressed	Suppressed	Suppressed
+	"Arizona"	"04"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	892088	Suppressed	Suppressed	Suppressed
+	"Arizona"	"04"	"5-14 years"	"5-14"	"2024"	"2024"	0	891941	0.0	0.0	0.0
+	"Arizona"	"04"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	Suppressed	891941	Suppressed	Suppressed	Suppressed
+	"Arizona"	"04"	"15-24 years"	"15-24"	"2023"	"2023"	26	1001814	2.6	1.7	3.8
+	"Arizona"	"04"	"15-24 years"	"15-24"	"2024"	"2024"	21	1026937	2.0	1.3	3.1
+	"Arizona"	"04"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	29	1026937	2.8	1.9	4.1
+	"Arizona"	"04"	"25-34 years"	"25-34"	"2023"	"2023"	105	1027029	10.2	8.3	12.2
+	"Arizona"	"04"	"25-34 years"	"25-34"	"2024"	"2024"	103	1054834	9.8	7.9	11.7
+	"Arizona"	"04"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	128	1054834	12.1	10.0	14.2
+	"Arizona"	"04"	"35-44 years"	"35-44"	"2023"	"2023"	119	943877	12.6	10.3	14.9
+	"Arizona"	"04"	"35-44 years"	"35-44"	"2024"	"2024"	118	974538	12.1	9.9	14.3
+	"Arizona"	"04"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	143	974538	14.7	12.3	17.1
+	"Arizona"	"04"	"45-54 years"	"45-54"	"2023"	"2023"	86	858908	10.0	8.0	12.4
+	"Arizona"	"04"	"45-54 years"	"45-54"	"2024"	"2024"	71	867692	8.2	6.4	10.3
+	"Arizona"	"04"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	110	867692	12.7	10.3	15.0
+	"Arizona"	"04"	"55-64 years"	"55-64"	"2023"	"2023"	67	879578	7.6	5.9	9.7
+	"Arizona"	"04"	"55-64 years"	"55-64"	"2024"	"2024"	80	881030	9.1	7.2	11.3
+	"Arizona"	"04"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	97	881030	11.0	8.9	13.4
+	"Arizona"	"04"	"65-74 years"	"65-74"	"2023"	"2023"	23	804936	2.9	1.8	4.3
+	"Arizona"	"04"	"65-74 years"	"65-74"	"2024"	"2024"	16	822752	1.9	1.1	3.2
+	"Arizona"	"04"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	28	822752	3.4	2.3	4.9
+	"Arizona"	"04"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	480458	Suppressed	Suppressed	Suppressed
+	"Arizona"	"04"	"75-84 years"	"75-84"	"2024"	"2024"	0	507360	0.0	0.0	0.0
+	"Arizona"	"04"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	507360	Suppressed	Suppressed	Suppressed
+	"Arizona"	"04"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	149125	Suppressed	Suppressed	Suppressed
+	"Arizona"	"04"	"85+ years"	"85+"	"2024"	"2024"	0	158340	0.0	0.0	0.0
+	"Arizona"	"04"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	158340	0.0	0.0	0.0
+	"Arizona"	"04"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arizona"	"04"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"< 1 year"	"1"	"2023"	"2023"	0	35297	0.0	0.0	0.0
+	"Arkansas"	"05"	"< 1 year"	"1"	"2024"	"2024"	0	34746	0.0	0.0	0.0
+	"Arkansas"	"05"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	34746	0.0	0.0	0.0
+	"Arkansas"	"05"	"1-4 years"	"1-4"	"2023"	"2023"	0	145537	0.0	0.0	0.0
+	"Arkansas"	"05"	"1-4 years"	"1-4"	"2024"	"2024"	0	144421	0.0	0.0	0.0
+	"Arkansas"	"05"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	144421	0.0	0.0	0.0
+	"Arkansas"	"05"	"5-14 years"	"5-14"	"2023"	"2023"	0	395525	0.0	0.0	0.0
+	"Arkansas"	"05"	"5-14 years"	"5-14"	"2024"	"2024"	0	393679	0.0	0.0	0.0
+	"Arkansas"	"05"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	393679	0.0	0.0	0.0
+	"Arkansas"	"05"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	414720	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	418137	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	418137	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"25-34 years"	"25-34"	"2023"	"2023"	19	400366	4.7	2.9	7.4
+	"Arkansas"	"05"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	404804	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	404804	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"35-44 years"	"35-44"	"2023"	"2023"	17	387566	4.4	2.6	7.0
+	"Arkansas"	"05"	"35-44 years"	"35-44"	"2024"	"2024"	12	392801	3.1	1.6	5.3
+	"Arkansas"	"05"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	14	392801	3.6	1.9	6.0
+	"Arkansas"	"05"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	361836	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	364398	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	364398	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	375591	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	372526	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	372526	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	320139	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	324479	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	324479	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	174875	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"75-84 years"	"75-84"	"2024"	"2024"	0	180366	0.0	0.0	0.0
+	"Arkansas"	"05"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	180366	0.0	0.0	0.0
+	"Arkansas"	"05"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	56280	Suppressed	Suppressed	Suppressed
+	"Arkansas"	"05"	"85+ years"	"85+"	"2024"	"2024"	0	57997	0.0	0.0	0.0
+	"Arkansas"	"05"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	57997	0.0	0.0	0.0
+	"Arkansas"	"05"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Arkansas"	"05"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	415125	Suppressed	Suppressed	Suppressed
+	"California"	"06"	"< 1 year"	"1"	"2024"	"2024"	0	403878	0.0	0.0	0.0
+	"California"	"06"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	403878	0.0	0.0	0.0
+	"California"	"06"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	1682665	Suppressed	Suppressed	Suppressed
+	"California"	"06"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	1683799	Suppressed	Suppressed	Suppressed
+	"California"	"06"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	1683799	Suppressed	Suppressed	Suppressed
+	"California"	"06"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	4778940	Suppressed	Suppressed	Suppressed
+	"California"	"06"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	4760312	Suppressed	Suppressed	Suppressed
+	"California"	"06"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	4760312	0.0	0.0	0.0
+	"California"	"06"	"15-24 years"	"15-24"	"2023"	"2023"	249	5131337	4.9	4.2	5.5
+	"California"	"06"	"15-24 years"	"15-24"	"2024"	"2024"	121	5221764	2.3	1.9	2.7
+	"California"	"06"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	117	5221764	2.2	1.8	2.6
+	"California"	"06"	"25-34 years"	"25-34"	"2023"	"2023"	866	5671757	15.3	14.3	16.3
+	"California"	"06"	"25-34 years"	"25-34"	"2024"	"2024"	550	5716113	9.6	8.8	10.4
+	"California"	"06"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	513	5716113	9.0	8.2	9.8
+	"California"	"06"	"35-44 years"	"35-44"	"2023"	"2023"	851	5449760	15.6	14.6	16.7
+	"California"	"06"	"35-44 years"	"35-44"	"2024"	"2024"	559	5588789	10.0	9.2	10.8
+	"California"	"06"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	543	5588789	9.7	8.9	10.5
+	"California"	"06"	"45-54 years"	"45-54"	"2023"	"2023"	595	4847348	12.3	11.3	13.3
+	"California"	"06"	"45-54 years"	"45-54"	"2024"	"2024"	420	4857450	8.6	7.8	9.5
+	"California"	"06"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	415	4857450	8.5	7.7	9.4
+	"California"	"06"	"55-64 years"	"55-64"	"2023"	"2023"	622	4676328	13.3	12.3	14.3
+	"California"	"06"	"55-64 years"	"55-64"	"2024"	"2024"	397	4677285	8.5	7.7	9.3
+	"California"	"06"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	381	4677285	8.1	7.3	9.0
+	"California"	"06"	"65-74 years"	"65-74"	"2023"	"2023"	187	3660975	5.1	4.4	5.8
+	"California"	"06"	"65-74 years"	"65-74"	"2024"	"2024"	164	3745476	4.4	3.7	5.0
+	"California"	"06"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	182	3745476	4.9	4.2	5.6
+	"California"	"06"	"75-84 years"	"75-84"	"2023"	"2023"	25	1946723	1.3	0.8	1.9
+	"California"	"06"	"75-84 years"	"75-84"	"2024"	"2024"	17	2047655	0.8	0.5	1.3
+	"California"	"06"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	18	2047655	0.9	0.5	1.4
+	"California"	"06"	"85+ years"	"85+"	"2023"	"2023"	0	704235	0.0	0.0	0.0
+	"California"	"06"	"85+ years"	"85+"	"2024"	"2024"	Suppressed	728742	Suppressed	Suppressed	Suppressed
+	"California"	"06"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	728742	Suppressed	Suppressed	Suppressed
+	"California"	"06"	"Not Stated"	"NS"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"Not Stated"	"NS"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"California"	"06"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"< 1 year"	"1"	"2023"	"2023"	0	62168	0.0	0.0	0.0
+	"Colorado"	"08"	"< 1 year"	"1"	"2024"	"2024"	0	62268	0.0	0.0	0.0
+	"Colorado"	"08"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	Suppressed	62268	Suppressed	Suppressed	Suppressed
+	"Colorado"	"08"	"1-4 years"	"1-4"	"2023"	"2023"	0	246791	0.0	0.0	0.0
+	"Colorado"	"08"	"1-4 years"	"1-4"	"2024"	"2024"	0	249390	0.0	0.0	0.0
+	"Colorado"	"08"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	249390	0.0	0.0	0.0
+	"Colorado"	"08"	"5-14 years"	"5-14"	"2023"	"2023"	0	680999	0.0	0.0	0.0
+	"Colorado"	"08"	"5-14 years"	"5-14"	"2024"	"2024"	0	677067	0.0	0.0	0.0
+	"Colorado"	"08"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	677067	0.0	0.0	0.0
+	"Colorado"	"08"	"15-24 years"	"15-24"	"2023"	"2023"	44	765256	5.7	4.2	7.7
+	"Colorado"	"08"	"15-24 years"	"15-24"	"2024"	"2024"	32	775443	4.1	2.8	5.8
+	"Colorado"	"08"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	34	775443	4.4	3.0	6.1
+	"Colorado"	"08"	"25-34 years"	"25-34"	"2023"	"2023"	141	924103	15.3	12.7	17.8
+	"Colorado"	"08"	"25-34 years"	"25-34"	"2024"	"2024"	113	939025	12.0	9.8	14.3
+	"Colorado"	"08"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	161	939025	17.1	14.5	19.8
+	"Colorado"	"08"	"35-44 years"	"35-44"	"2023"	"2023"	180	864386	20.8	17.8	23.9
+	"Colorado"	"08"	"35-44 years"	"35-44"	"2024"	"2024"	151	886315	17.0	14.3	19.8
+	"Colorado"	"08"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	207	886315	23.4	20.2	26.5
+	"Colorado"	"08"	"45-54 years"	"45-54"	"2023"	"2023"	108	714267	15.1	12.3	18.0
+	"Colorado"	"08"	"45-54 years"	"45-54"	"2024"	"2024"	82	720539	11.4	9.1	14.1
+	"Colorado"	"08"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	100	720539	13.9	11.2	16.6
+	"Colorado"	"08"	"55-64 years"	"55-64"	"2023"	"2023"	93	676625	13.7	11.1	16.8
+	"Colorado"	"08"	"55-64 years"	"55-64"	"2024"	"2024"	67	671545	10.0	7.7	12.7
+	"Colorado"	"08"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	88	671545	13.1	10.5	16.1
+	"Colorado"	"08"	"65-74 years"	"65-74"	"2023"	"2023"	14	575044	2.4	1.3	4.1
+	"Colorado"	"08"	"65-74 years"	"65-74"	"2024"	"2024"	21	585678	3.6	2.2	5.5
+	"Colorado"	"08"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	16	585678	2.7	1.6	4.4
+	"Colorado"	"08"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	281688	Suppressed	Suppressed	Suppressed
+	"Colorado"	"08"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	300201	Suppressed	Suppressed	Suppressed
+	"Colorado"	"08"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	300201	Suppressed	Suppressed	Suppressed
+	"Colorado"	"08"	"85+ years"	"85+"	"2023"	"2023"	0	86283	0.0	0.0	0.0
+	"Colorado"	"08"	"85+ years"	"85+"	"2024"	"2024"	0	90022	0.0	0.0	0.0
+	"Colorado"	"08"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	90022	0.0	0.0	0.0
+	"Colorado"	"08"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Colorado"	"08"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	34935	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"< 1 year"	"1"	"2024"	"2024"	0	34968	0.0	0.0	0.0
+	"Connecticut"	"09"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	34968	0.0	0.0	0.0
+	"Connecticut"	"09"	"1-4 years"	"1-4"	"2023"	"2023"	0	145738	0.0	0.0	0.0
+	"Connecticut"	"09"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	148566	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	148566	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"5-14 years"	"5-14"	"2023"	"2023"	0	403425	0.0	0.0	0.0
+	"Connecticut"	"09"	"5-14 years"	"5-14"	"2024"	"2024"	0	405412	0.0	0.0	0.0
+	"Connecticut"	"09"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	405412	0.0	0.0	0.0
+	"Connecticut"	"09"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	474213	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"15-24 years"	"15-24"	"2024"	"2024"	0	486401	0.0	0.0	0.0
+	"Connecticut"	"09"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	0	486401	0.0	0.0	0.0
+	"Connecticut"	"09"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	452572	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	463780	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	463780	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	464604	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	478268	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	478268	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	444074	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	441393	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	441393	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	506841	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	502078	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	502078	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	394715	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	405911	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	0	405911	0.0	0.0	0.0
+	"Connecticut"	"09"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	215857	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"75-84 years"	"75-84"	"2024"	"2024"	0	226167	0.0	0.0	0.0
+	"Connecticut"	"09"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	226167	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"85+ years"	"85+"	"2023"	"2023"	0	80202	0.0	0.0	0.0
+	"Connecticut"	"09"	"85+ years"	"85+"	"2024"	"2024"	Suppressed	82125	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	82125	Suppressed	Suppressed	Suppressed
+	"Connecticut"	"09"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Connecticut"	"09"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"< 1 year"	"1"	"2023"	"2023"	0	10745	0.0	0.0	0.0
+	"Delaware"	"10"	"< 1 year"	"1"	"2024"	"2024"	0	10512	0.0	0.0	0.0
+	"Delaware"	"10"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	10512	0.0	0.0	0.0
+	"Delaware"	"10"	"1-4 years"	"1-4"	"2023"	"2023"	0	43726	0.0	0.0	0.0
+	"Delaware"	"10"	"1-4 years"	"1-4"	"2024"	"2024"	0	44564	0.0	0.0	0.0
+	"Delaware"	"10"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	44564	0.0	0.0	0.0
+	"Delaware"	"10"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	118892	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"5-14 years"	"5-14"	"2024"	"2024"	0	119620	0.0	0.0	0.0
+	"Delaware"	"10"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	119620	0.0	0.0	0.0
+	"Delaware"	"10"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	125690	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"15-24 years"	"15-24"	"2024"	"2024"	0	128996	0.0	0.0	0.0
+	"Delaware"	"10"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	0	128996	0.0	0.0	0.0
+	"Delaware"	"10"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	127620	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	129574	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	129574	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	126717	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	130914	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	130914	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	115803	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"45-54 years"	"45-54"	"2024"	"2024"	0	116290	0.0	0.0	0.0
+	"Delaware"	"10"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	116290	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	143379	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	142419	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	0	142419	0.0	0.0	0.0
+	"Delaware"	"10"	"65-74 years"	"65-74"	"2023"	"2023"	0	132163	0.0	0.0	0.0
+	"Delaware"	"10"	"65-74 years"	"65-74"	"2024"	"2024"	0	136512	0.0	0.0	0.0
+	"Delaware"	"10"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	136512	Suppressed	Suppressed	Suppressed
+	"Delaware"	"10"	"75-84 years"	"75-84"	"2023"	"2023"	0	67647	0.0	0.0	0.0
+	"Delaware"	"10"	"75-84 years"	"75-84"	"2024"	"2024"	0	71814	0.0	0.0	0.0
+	"Delaware"	"10"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	71814	0.0	0.0	0.0
+	"Delaware"	"10"	"85+ years"	"85+"	"2023"	"2023"	0	19508	0.0	0.0	0.0
+	"Delaware"	"10"	"85+ years"	"85+"	"2024"	"2024"	0	20702	0.0	0.0	0.0
+	"Delaware"	"10"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	20702	0.0	0.0	0.0
+	"Delaware"	"10"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Delaware"	"10"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"< 1 year"	"1"	"2023"	"2023"	0	7791	0.0	0.0	0.0
+	"District of Columbia"	"11"	"< 1 year"	"1"	"2024"	"2024"	Suppressed	8013	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	8013	0.0	0.0	0.0
+	"District of Columbia"	"11"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	30795	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	31425	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	31425	0.0	0.0	0.0
+	"District of Columbia"	"11"	"5-14 years"	"5-14"	"2023"	"2023"	0	70468	0.0	0.0	0.0
+	"District of Columbia"	"11"	"5-14 years"	"5-14"	"2024"	"2024"	0	71836	0.0	0.0	0.0
+	"District of Columbia"	"11"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	71836	0.0	0.0	0.0
+	"District of Columbia"	"11"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	85393	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"15-24 years"	"15-24"	"2024"	"2024"	0	88646	0.0	0.0	0.0
+	"District of Columbia"	"11"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	88646	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	146717	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"25-34 years"	"25-34"	"2024"	"2024"	0	152290	0.0	0.0	0.0
+	"District of Columbia"	"11"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	0	152290	0.0	0.0	0.0
+	"District of Columbia"	"11"	"35-44 years"	"35-44"	"2023"	"2023"	12	113711	10.6	5.5	18.4
+	"District of Columbia"	"11"	"35-44 years"	"35-44"	"2024"	"2024"	0	120161	0.0	0.0	0.0
+	"District of Columbia"	"11"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	0	120161	0.0	0.0	0.0
+	"District of Columbia"	"11"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	71990	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	74767	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	0	74767	0.0	0.0	0.0
+	"District of Columbia"	"11"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	63375	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	64153	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	0	64153	0.0	0.0	0.0
+	"District of Columbia"	"11"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	50695	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	51215	Suppressed	Suppressed	Suppressed
+	"District of Columbia"	"11"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	0	51215	0.0	0.0	0.0
+	"District of Columbia"	"11"	"75-84 years"	"75-84"	"2023"	"2023"	0	27251	0.0	0.0	0.0
+	"District of Columbia"	"11"	"75-84 years"	"75-84"	"2024"	"2024"	0	28641	0.0	0.0	0.0
+	"District of Columbia"	"11"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	28641	0.0	0.0	0.0
+	"District of Columbia"	"11"	"85+ years"	"85+"	"2023"	"2023"	0	10786	0.0	0.0	0.0
+	"District of Columbia"	"11"	"85+ years"	"85+"	"2024"	"2024"	0	11103	0.0	0.0	0.0
+	"District of Columbia"	"11"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	11103	0.0	0.0	0.0
+	"District of Columbia"	"11"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"District of Columbia"	"11"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	224670	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"< 1 year"	"1"	"2024"	"2024"	0	224172	0.0	0.0	0.0
+	"Florida"	"12"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	224172	0.0	0.0	0.0
+	"Florida"	"12"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	900086	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	930214	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	930214	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"5-14 years"	"5-14"	"2023"	"2023"	0	2457262	0.0	0.0	0.0
+	"Florida"	"12"	"5-14 years"	"5-14"	"2024"	"2024"	0	2524635	0.0	0.0	0.0
+	"Florida"	"12"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	Suppressed	2524635	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"15-24 years"	"15-24"	"2023"	"2023"	61	2613850	2.3	1.8	3.0
+	"Florida"	"12"	"15-24 years"	"15-24"	"2024"	"2024"	33	2722049	1.2	0.8	1.7
+	"Florida"	"12"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	16	2722049	0.6	0.3	1.0
+	"Florida"	"12"	"25-34 years"	"25-34"	"2023"	"2023"	305	2834538	10.8	9.6	12.0
+	"Florida"	"12"	"25-34 years"	"25-34"	"2024"	"2024"	126	2953920	4.3	3.5	5.0
+	"Florida"	"12"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	96	2953920	3.2	2.6	4.0
+	"Florida"	"12"	"35-44 years"	"35-44"	"2023"	"2023"	405	2874549	14.1	12.7	15.5
+	"Florida"	"12"	"35-44 years"	"35-44"	"2024"	"2024"	190	3039219	6.3	5.4	7.1
+	"Florida"	"12"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	146	3039219	4.8	4.0	5.6
+	"Florida"	"12"	"45-54 years"	"45-54"	"2023"	"2023"	289	2761781	10.5	9.3	11.7
+	"Florida"	"12"	"45-54 years"	"45-54"	"2024"	"2024"	138	2830182	4.9	4.1	5.7
+	"Florida"	"12"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	98	2830182	3.5	2.8	4.2
+	"Florida"	"12"	"55-64 years"	"55-64"	"2023"	"2023"	201	3027298	6.6	5.7	7.6
+	"Florida"	"12"	"55-64 years"	"55-64"	"2024"	"2024"	110	3056562	3.6	2.9	4.3
+	"Florida"	"12"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	67	3056562	2.2	1.7	2.8
+	"Florida"	"12"	"65-74 years"	"65-74"	"2023"	"2023"	61	2673263	2.3	1.7	2.9
+	"Florida"	"12"	"65-74 years"	"65-74"	"2024"	"2024"	37	2743555	1.3	0.9	1.9
+	"Florida"	"12"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	34	2743555	1.2	0.9	1.7
+	"Florida"	"12"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	1660480	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	1735640	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	1735640	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	582949	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"85+ years"	"85+"	"2024"	"2024"	Suppressed	612067	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	612067	Suppressed	Suppressed	Suppressed
+	"Florida"	"12"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Florida"	"12"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"< 1 year"	"1"	"2023"	"2023"	0	125156	0.0	0.0	0.0
+	"Georgia"	"13"	"< 1 year"	"1"	"2024"	"2024"	0	124703	0.0	0.0	0.0
+	"Georgia"	"13"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	Suppressed	124703	Suppressed	Suppressed	Suppressed
+	"Georgia"	"13"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	510676	Suppressed	Suppressed	Suppressed
+	"Georgia"	"13"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	513267	Suppressed	Suppressed	Suppressed
+	"Georgia"	"13"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	513267	Suppressed	Suppressed	Suppressed
+	"Georgia"	"13"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	1426897	Suppressed	Suppressed	Suppressed
+	"Georgia"	"13"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	1425035	Suppressed	Suppressed	Suppressed
+	"Georgia"	"13"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	Suppressed	1425035	Suppressed	Suppressed	Suppressed
+	"Georgia"	"13"	"15-24 years"	"15-24"	"2023"	"2023"	52	1521236	3.4	2.6	4.5
+	"Georgia"	"13"	"15-24 years"	"15-24"	"2024"	"2024"	22	1541448	1.4	0.9	2.2
+	"Georgia"	"13"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	21	1541448	1.4	0.8	2.1
+	"Georgia"	"13"	"25-34 years"	"25-34"	"2023"	"2023"	159	1524619	10.4	8.8	12.0
+	"Georgia"	"13"	"25-34 years"	"25-34"	"2024"	"2024"	132	1542809	8.6	7.1	10.0
+	"Georgia"	"13"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	100	1542809	6.5	5.2	7.8
+	"Georgia"	"13"	"35-44 years"	"35-44"	"2023"	"2023"	212	1475028	14.4	12.4	16.3
+	"Georgia"	"13"	"35-44 years"	"35-44"	"2024"	"2024"	188	1507297	12.5	10.7	14.3
+	"Georgia"	"13"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	134	1507297	8.9	7.4	10.4
+	"Georgia"	"13"	"45-54 years"	"45-54"	"2023"	"2023"	130	1403912	9.3	7.7	10.9
+	"Georgia"	"13"	"45-54 years"	"45-54"	"2024"	"2024"	102	1411788	7.2	5.8	8.6
+	"Georgia"	"13"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	87	1411788	6.2	4.9	7.6
+	"Georgia"	"13"	"55-64 years"	"55-64"	"2023"	"2023"	68	1345486	5.1	3.9	6.4
+	"Georgia"	"13"	"55-64 years"	"55-64"	"2024"	"2024"	52	1354190	3.8	2.9	5.0
+	"Georgia"	"13"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	61	1354190	4.5	3.4	5.8
+	"Georgia"	"13"	"65-74 years"	"65-74"	"2023"	"2023"	20	1020844	2.0	1.2	3.0
+	"Georgia"	"13"	"65-74 years"	"65-74"	"2024"	"2024"	14	1046673	1.3	0.7	2.2
+	"Georgia"	"13"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	13	1046673	1.2	0.7	2.1
+	"Georgia"	"13"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	523970	Suppressed	Suppressed	Suppressed
+	"Georgia"	"13"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	553809	Suppressed	Suppressed	Suppressed
+	"Georgia"	"13"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	553809	0.0	0.0	0.0
+	"Georgia"	"13"	"85+ years"	"85+"	"2023"	"2023"	0	151403	0.0	0.0	0.0
+	"Georgia"	"13"	"85+ years"	"85+"	"2024"	"2024"	0	159859	0.0	0.0	0.0
+	"Georgia"	"13"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	159859	0.0	0.0	0.0
+	"Georgia"	"13"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Georgia"	"13"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"< 1 year"	"1"	"2023"	"2023"	0	15147	0.0	0.0	0.0
+	"Hawaii"	"15"	"< 1 year"	"1"	"2024"	"2024"	0	14644	0.0	0.0	0.0
+	"Hawaii"	"15"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	14644	0.0	0.0	0.0
+	"Hawaii"	"15"	"1-4 years"	"1-4"	"2023"	"2023"	0	62503	0.0	0.0	0.0
+	"Hawaii"	"15"	"1-4 years"	"1-4"	"2024"	"2024"	0	61980	0.0	0.0	0.0
+	"Hawaii"	"15"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	61980	0.0	0.0	0.0
+	"Hawaii"	"15"	"5-14 years"	"5-14"	"2023"	"2023"	0	167895	0.0	0.0	0.0
+	"Hawaii"	"15"	"5-14 years"	"5-14"	"2024"	"2024"	0	168311	0.0	0.0	0.0
+	"Hawaii"	"15"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	168311	0.0	0.0	0.0
+	"Hawaii"	"15"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	163480	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"15-24 years"	"15-24"	"2024"	"2024"	0	165274	0.0	0.0	0.0
+	"Hawaii"	"15"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	0	165274	0.0	0.0	0.0
+	"Hawaii"	"15"	"25-34 years"	"25-34"	"2023"	"2023"	10	185875	5.4	2.6	9.9
+	"Hawaii"	"15"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	186489	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	186489	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"35-44 years"	"35-44"	"2023"	"2023"	10	192629	5.2	2.5	9.5
+	"Hawaii"	"15"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	195117	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	195117	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	168986	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	169695	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	169695	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	176117	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	174312	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	174312	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	165877	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	166481	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	166481	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	95427	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"75-84 years"	"75-84"	"2024"	"2024"	0	101173	0.0	0.0	0.0
+	"Hawaii"	"15"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	101173	Suppressed	Suppressed	Suppressed
+	"Hawaii"	"15"	"85+ years"	"85+"	"2023"	"2023"	0	41202	0.0	0.0	0.0
+	"Hawaii"	"15"	"85+ years"	"85+"	"2024"	"2024"	0	42670	0.0	0.0	0.0
+	"Hawaii"	"15"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	42670	0.0	0.0	0.0
+	"Hawaii"	"15"	"Not Stated"	"NS"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hawaii"	"15"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"< 1 year"	"1"	"2023"	"2023"	0	22331	0.0	0.0	0.0
+	"Idaho"	"16"	"< 1 year"	"1"	"2024"	"2024"	0	22669	0.0	0.0	0.0
+	"Idaho"	"16"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	22669	0.0	0.0	0.0
+	"Idaho"	"16"	"1-4 years"	"1-4"	"2023"	"2023"	0	91052	0.0	0.0	0.0
+	"Idaho"	"16"	"1-4 years"	"1-4"	"2024"	"2024"	0	91845	0.0	0.0	0.0
+	"Idaho"	"16"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	91845	0.0	0.0	0.0
+	"Idaho"	"16"	"5-14 years"	"5-14"	"2023"	"2023"	0	265565	0.0	0.0	0.0
+	"Idaho"	"16"	"5-14 years"	"5-14"	"2024"	"2024"	0	264663	0.0	0.0	0.0
+	"Idaho"	"16"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	264663	0.0	0.0	0.0
+	"Idaho"	"16"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	282067	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	288337	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	288337	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	254531	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"25-34 years"	"25-34"	"2024"	"2024"	14	261030	5.4	2.9	9.0
+	"Idaho"	"16"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	10	261030	3.8	1.8	7.0
+	"Idaho"	"16"	"35-44 years"	"35-44"	"2023"	"2023"	21	257368	8.2	5.1	12.5
+	"Idaho"	"16"	"35-44 years"	"35-44"	"2024"	"2024"	16	262350	6.1	3.5	9.9
+	"Idaho"	"16"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	13	262350	5.0	2.6	8.5
+	"Idaho"	"16"	"45-54 years"	"45-54"	"2023"	"2023"	12	224778	5.3	2.8	9.3
+	"Idaho"	"16"	"45-54 years"	"45-54"	"2024"	"2024"	10	229990	4.3	2.1	8.0
+	"Idaho"	"16"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	18	229990	7.8	4.6	12.4
+	"Idaho"	"16"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	225904	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	226328	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	226328	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	205013	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	210493	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	210493	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"75-84 years"	"75-84"	"2023"	"2023"	0	105707	0.0	0.0	0.0
+	"Idaho"	"16"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	111987	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	111987	0.0	0.0	0.0
+	"Idaho"	"16"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	30410	Suppressed	Suppressed	Suppressed
+	"Idaho"	"16"	"85+ years"	"85+"	"2024"	"2024"	0	31927	0.0	0.0	0.0
+	"Idaho"	"16"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	31927	0.0	0.0	0.0
+	"Idaho"	"16"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Idaho"	"16"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	126792	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"< 1 year"	"1"	"2024"	"2024"	Suppressed	126023	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	Suppressed	126023	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	538082	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"1-4 years"	"1-4"	"2024"	"2024"	0	534357	0.0	0.0	0.0
+	"Illinois"	"17"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	534357	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"5-14 years"	"5-14"	"2023"	"2023"	0	1531203	0.0	0.0	0.0
+	"Illinois"	"17"	"5-14 years"	"5-14"	"2024"	"2024"	0	1527332	0.0	0.0	0.0
+	"Illinois"	"17"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	Suppressed	1527332	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"15-24 years"	"15-24"	"2023"	"2023"	58	1647876	3.5	2.7	4.5
+	"Illinois"	"17"	"15-24 years"	"15-24"	"2024"	"2024"	45	1685246	2.7	1.9	3.6
+	"Illinois"	"17"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	19	1685246	1.1	0.7	1.8
+	"Illinois"	"17"	"25-34 years"	"25-34"	"2023"	"2023"	191	1690403	11.3	9.7	12.9
+	"Illinois"	"17"	"25-34 years"	"25-34"	"2024"	"2024"	103	1737246	5.9	4.8	7.1
+	"Illinois"	"17"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	80	1737246	4.6	3.7	5.7
+	"Illinois"	"17"	"35-44 years"	"35-44"	"2023"	"2023"	235	1674557	14.0	12.2	15.8
+	"Illinois"	"17"	"35-44 years"	"35-44"	"2024"	"2024"	145	1702062	8.5	7.1	9.9
+	"Illinois"	"17"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	121	1702062	7.1	5.8	8.4
+	"Illinois"	"17"	"45-54 years"	"45-54"	"2023"	"2023"	214	1552831	13.8	11.9	15.6
+	"Illinois"	"17"	"45-54 years"	"45-54"	"2024"	"2024"	162	1560375	10.4	8.8	12.0
+	"Illinois"	"17"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	102	1560375	6.5	5.3	7.8
+	"Illinois"	"17"	"55-64 years"	"55-64"	"2023"	"2023"	237	1584023	15.0	13.1	16.9
+	"Illinois"	"17"	"55-64 years"	"55-64"	"2024"	"2024"	149	1566219	9.5	8.0	11.0
+	"Illinois"	"17"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	114	1566219	7.3	5.9	8.6
+	"Illinois"	"17"	"65-74 years"	"65-74"	"2023"	"2023"	86	1291887	6.7	5.3	8.2
+	"Illinois"	"17"	"65-74 years"	"65-74"	"2024"	"2024"	70	1318035	5.3	4.1	6.7
+	"Illinois"	"17"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	46	1318035	3.5	2.6	4.7
+	"Illinois"	"17"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	669424	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"75-84 years"	"75-84"	"2024"	"2024"	10	701326	1.4	0.7	2.6
+	"Illinois"	"17"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	701326	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	242611	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"85+ years"	"85+"	"2024"	"2024"	0	251937	0.0	0.0	0.0
+	"Illinois"	"17"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	251937	Suppressed	Suppressed	Suppressed
+	"Illinois"	"17"	"Not Stated"	"NS"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Illinois"	"17"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"< 1 year"	"1"	"2023"	"2023"	0	79101	0.0	0.0	0.0
+	"Indiana"	"18"	"< 1 year"	"1"	"2024"	"2024"	0	78935	0.0	0.0	0.0
+	"Indiana"	"18"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	78935	0.0	0.0	0.0
+	"Indiana"	"18"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	326622	Suppressed	Suppressed	Suppressed
+	"Indiana"	"18"	"1-4 years"	"1-4"	"2024"	"2024"	0	326961	0.0	0.0	0.0
+	"Indiana"	"18"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	326961	0.0	0.0	0.0
+	"Indiana"	"18"	"5-14 years"	"5-14"	"2023"	"2023"	0	892262	0.0	0.0	0.0
+	"Indiana"	"18"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	890446	Suppressed	Suppressed	Suppressed
+	"Indiana"	"18"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	890446	0.0	0.0	0.0
+	"Indiana"	"18"	"15-24 years"	"15-24"	"2023"	"2023"	92	950392	9.7	7.8	11.9
+	"Indiana"	"18"	"15-24 years"	"15-24"	"2024"	"2024"	62	962341	6.4	4.9	8.3
+	"Indiana"	"18"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	31	962341	3.2	2.2	4.6
+	"Indiana"	"18"	"25-34 years"	"25-34"	"2023"	"2023"	293	901469	32.5	28.8	36.2
+	"Indiana"	"18"	"25-34 years"	"25-34"	"2024"	"2024"	208	913801	22.8	19.7	25.9
+	"Indiana"	"18"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	134	913801	14.7	12.2	17.1
+	"Indiana"	"18"	"35-44 years"	"35-44"	"2023"	"2023"	324	870155	37.2	33.2	41.3
+	"Indiana"	"18"	"35-44 years"	"35-44"	"2024"	"2024"	220	881598	25.0	21.7	28.3
+	"Indiana"	"18"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	142	881598	16.1	13.5	18.8
+	"Indiana"	"18"	"45-54 years"	"45-54"	"2023"	"2023"	249	818696	30.4	26.6	34.2
+	"Indiana"	"18"	"45-54 years"	"45-54"	"2024"	"2024"	128	822243	15.6	12.9	18.3
+	"Indiana"	"18"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	126	822243	15.3	12.6	18.0
+	"Indiana"	"18"	"55-64 years"	"55-64"	"2023"	"2023"	130	844354	15.4	12.7	18.0
+	"Indiana"	"18"	"55-64 years"	"55-64"	"2024"	"2024"	96	834040	11.5	9.3	14.1
+	"Indiana"	"18"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	90	834040	10.8	8.7	13.3
+	"Indiana"	"18"	"65-74 years"	"65-74"	"2023"	"2023"	37	703004	5.3	3.7	7.3
+	"Indiana"	"18"	"65-74 years"	"65-74"	"2024"	"2024"	31	716763	4.3	2.9	6.1
+	"Indiana"	"18"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	20	716763	2.8	1.7	4.3
+	"Indiana"	"18"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	355301	Suppressed	Suppressed	Suppressed
+	"Indiana"	"18"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	371874	Suppressed	Suppressed	Suppressed
+	"Indiana"	"18"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	371874	Suppressed	Suppressed	Suppressed
+	"Indiana"	"18"	"85+ years"	"85+"	"2023"	"2023"	0	120843	0.0	0.0	0.0
+	"Indiana"	"18"	"85+ years"	"85+"	"2024"	"2024"	0	125273	0.0	0.0	0.0
+	"Indiana"	"18"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	125273	0.0	0.0	0.0
+	"Indiana"	"18"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Indiana"	"18"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	36766	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"< 1 year"	"1"	"2024"	"2024"	0	36272	0.0	0.0	0.0
+	"Iowa"	"19"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	36272	0.0	0.0	0.0
+	"Iowa"	"19"	"1-4 years"	"1-4"	"2023"	"2023"	0	149273	0.0	0.0	0.0
+	"Iowa"	"19"	"1-4 years"	"1-4"	"2024"	"2024"	0	150118	0.0	0.0	0.0
+	"Iowa"	"19"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	150118	0.0	0.0	0.0
+	"Iowa"	"19"	"5-14 years"	"5-14"	"2023"	"2023"	0	409598	0.0	0.0	0.0
+	"Iowa"	"19"	"5-14 years"	"5-14"	"2024"	"2024"	0	409274	0.0	0.0	0.0
+	"Iowa"	"19"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	409274	0.0	0.0	0.0
+	"Iowa"	"19"	"15-24 years"	"15-24"	"2023"	"2023"	11	453609	2.4	1.2	4.3
+	"Iowa"	"19"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	462190	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	462190	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"25-34 years"	"25-34"	"2023"	"2023"	31	400063	7.7	5.3	11.0
+	"Iowa"	"19"	"25-34 years"	"25-34"	"2024"	"2024"	15	409039	3.7	2.1	6.0
+	"Iowa"	"19"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	409039	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"35-44 years"	"35-44"	"2023"	"2023"	29	404474	7.2	4.8	10.3
+	"Iowa"	"19"	"35-44 years"	"35-44"	"2024"	"2024"	23	408222	5.6	3.6	8.5
+	"Iowa"	"19"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	16	408222	3.9	2.2	6.4
+	"Iowa"	"19"	"45-54 years"	"45-54"	"2023"	"2023"	18	361790	5.0	2.9	7.9
+	"Iowa"	"19"	"45-54 years"	"45-54"	"2024"	"2024"	10	364934	2.7	1.3	5.0
+	"Iowa"	"19"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	13	364934	3.6	1.9	6.1
+	"Iowa"	"19"	"55-64 years"	"55-64"	"2023"	"2023"	14	395594	3.5	1.9	5.9
+	"Iowa"	"19"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	389060	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	389060	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	345975	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	352879	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	352879	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	178377	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	185969	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	185969	Suppressed	Suppressed	Suppressed
+	"Iowa"	"19"	"85+ years"	"85+"	"2023"	"2023"	0	71485	0.0	0.0	0.0
+	"Iowa"	"19"	"85+ years"	"85+"	"2024"	"2024"	0	73531	0.0	0.0	0.0
+	"Iowa"	"19"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	73531	0.0	0.0	0.0
+	"Iowa"	"19"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Iowa"	"19"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"< 1 year"	"1"	"2023"	"2023"	0	34590	0.0	0.0	0.0
+	"Kansas"	"20"	"< 1 year"	"1"	"2024"	"2024"	0	33889	0.0	0.0	0.0
+	"Kansas"	"20"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	33889	0.0	0.0	0.0
+	"Kansas"	"20"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	140398	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	140183	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	140183	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"5-14 years"	"5-14"	"2023"	"2023"	0	392566	0.0	0.0	0.0
+	"Kansas"	"20"	"5-14 years"	"5-14"	"2024"	"2024"	0	390188	0.0	0.0	0.0
+	"Kansas"	"20"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	390188	0.0	0.0	0.0
+	"Kansas"	"20"	"15-24 years"	"15-24"	"2023"	"2023"	12	426443	2.8	1.5	4.9
+	"Kansas"	"20"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	434890	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	434890	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"25-34 years"	"25-34"	"2023"	"2023"	14	376652	3.7	2.0	6.2
+	"Kansas"	"20"	"25-34 years"	"25-34"	"2024"	"2024"	19	384991	4.9	3.0	7.7
+	"Kansas"	"20"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	22	384991	5.7	3.6	8.7
+	"Kansas"	"20"	"35-44 years"	"35-44"	"2023"	"2023"	19	379479	5.0	3.0	7.8
+	"Kansas"	"20"	"35-44 years"	"35-44"	"2024"	"2024"	11	383823	2.9	1.4	5.1
+	"Kansas"	"20"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	27	383823	7.0	4.6	10.2
+	"Kansas"	"20"	"45-54 years"	"45-54"	"2023"	"2023"	12	329515	3.6	1.9	6.4
+	"Kansas"	"20"	"45-54 years"	"45-54"	"2024"	"2024"	14	332665	4.2	2.3	7.1
+	"Kansas"	"20"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	13	332665	3.9	2.1	6.7
+	"Kansas"	"20"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	347509	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	341800	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	341800	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	302607	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	308702	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	308702	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"75-84 years"	"75-84"	"2023"	"2023"	0	153245	0.0	0.0	0.0
+	"Kansas"	"20"	"75-84 years"	"75-84"	"2024"	"2024"	0	160393	0.0	0.0	0.0
+	"Kansas"	"20"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	160393	0.0	0.0	0.0
+	"Kansas"	"20"	"85+ years"	"85+"	"2023"	"2023"	0	57542	0.0	0.0	0.0
+	"Kansas"	"20"	"85+ years"	"85+"	"2024"	"2024"	Suppressed	59082	Suppressed	Suppressed	Suppressed
+	"Kansas"	"20"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	59082	0.0	0.0	0.0
+	"Kansas"	"20"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kansas"	"20"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"< 1 year"	"1"	"2023"	"2023"	0	52111	0.0	0.0	0.0
+	"Kentucky"	"21"	"< 1 year"	"1"	"2024"	"2024"	0	52554	0.0	0.0	0.0
+	"Kentucky"	"21"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	Suppressed	52554	Suppressed	Suppressed	Suppressed
+	"Kentucky"	"21"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	211751	Suppressed	Suppressed	Suppressed
+	"Kentucky"	"21"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	214157	Suppressed	Suppressed	Suppressed
+	"Kentucky"	"21"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	214157	0.0	0.0	0.0
+	"Kentucky"	"21"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	569464	Suppressed	Suppressed	Suppressed
+	"Kentucky"	"21"	"5-14 years"	"5-14"	"2024"	"2024"	0	573449	0.0	0.0	0.0
+	"Kentucky"	"21"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	573449	0.0	0.0	0.0
+	"Kentucky"	"21"	"15-24 years"	"15-24"	"2023"	"2023"	71	590995	12.0	9.4	15.2
+	"Kentucky"	"21"	"15-24 years"	"15-24"	"2024"	"2024"	39	603752	6.5	4.6	8.8
+	"Kentucky"	"21"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	26	603752	4.3	2.8	6.3
+	"Kentucky"	"21"	"25-34 years"	"25-34"	"2023"	"2023"	229	595255	38.5	33.5	43.5
+	"Kentucky"	"21"	"25-34 years"	"25-34"	"2024"	"2024"	142	608729	23.3	19.5	27.2
+	"Kentucky"	"21"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	78	608729	12.8	10.1	16.0
+	"Kentucky"	"21"	"35-44 years"	"35-44"	"2023"	"2023"	350	566000	61.8	55.4	68.3
+	"Kentucky"	"21"	"35-44 years"	"35-44"	"2024"	"2024"	228	576243	39.6	34.4	44.7
+	"Kentucky"	"21"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	133	576243	23.1	19.2	27.0
+	"Kentucky"	"21"	"45-54 years"	"45-54"	"2023"	"2023"	277	554182	50.0	44.1	55.9
+	"Kentucky"	"21"	"45-54 years"	"45-54"	"2024"	"2024"	145	558151	26.0	21.8	30.2
+	"Kentucky"	"21"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	96	558151	17.2	13.9	21.0
+	"Kentucky"	"21"	"55-64 years"	"55-64"	"2023"	"2023"	163	579639	28.1	23.8	32.4
+	"Kentucky"	"21"	"55-64 years"	"55-64"	"2024"	"2024"	100	574642	17.4	14.0	20.8
+	"Kentucky"	"21"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	64	574642	11.1	8.6	14.2
+	"Kentucky"	"21"	"65-74 years"	"65-74"	"2023"	"2023"	29	484327	6.0	4.0	8.6
+	"Kentucky"	"21"	"65-74 years"	"65-74"	"2024"	"2024"	27	491266	5.5	3.6	8.0
+	"Kentucky"	"21"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	19	491266	3.9	2.3	6.0
+	"Kentucky"	"21"	"75-84 years"	"75-84"	"2023"	"2023"	0	246555	0.0	0.0	0.0
+	"Kentucky"	"21"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	256838	Suppressed	Suppressed	Suppressed
+	"Kentucky"	"21"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	256838	Suppressed	Suppressed	Suppressed
+	"Kentucky"	"21"	"85+ years"	"85+"	"2023"	"2023"	0	75875	0.0	0.0	0.0
+	"Kentucky"	"21"	"85+ years"	"85+"	"2024"	"2024"	0	78591	0.0	0.0	0.0
+	"Kentucky"	"21"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	78591	0.0	0.0	0.0
+	"Kentucky"	"21"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Kentucky"	"21"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"< 1 year"	"1"	"2023"	"2023"	0	55838	0.0	0.0	0.0
+	"Louisiana"	"22"	"< 1 year"	"1"	"2024"	"2024"	0	53388	0.0	0.0	0.0
+	"Louisiana"	"22"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	53388	0.0	0.0	0.0
+	"Louisiana"	"22"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	223589	Suppressed	Suppressed	Suppressed
+	"Louisiana"	"22"	"1-4 years"	"1-4"	"2024"	"2024"	0	225177	0.0	0.0	0.0
+	"Louisiana"	"22"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	225177	0.0	0.0	0.0
+	"Louisiana"	"22"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	596996	Suppressed	Suppressed	Suppressed
+	"Louisiana"	"22"	"5-14 years"	"5-14"	"2024"	"2024"	0	595671	0.0	0.0	0.0
+	"Louisiana"	"22"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	595671	0.0	0.0	0.0
+	"Louisiana"	"22"	"15-24 years"	"15-24"	"2023"	"2023"	28	607251	4.6	3.1	6.7
+	"Louisiana"	"22"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	615194	Suppressed	Suppressed	Suppressed
+	"Louisiana"	"22"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	615194	Suppressed	Suppressed	Suppressed
+	"Louisiana"	"22"	"25-34 years"	"25-34"	"2023"	"2023"	91	598536	15.2	12.2	18.7
+	"Louisiana"	"22"	"25-34 years"	"25-34"	"2024"	"2024"	49	599799	8.2	6.0	10.8
+	"Louisiana"	"22"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	34	599799	5.7	3.9	7.9
+	"Louisiana"	"22"	"35-44 years"	"35-44"	"2023"	"2023"	154	607542	25.3	21.3	29.4
+	"Louisiana"	"22"	"35-44 years"	"35-44"	"2024"	"2024"	99	612955	16.2	13.1	19.7
+	"Louisiana"	"22"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	76	612955	12.4	9.8	15.5
+	"Louisiana"	"22"	"45-54 years"	"45-54"	"2023"	"2023"	89	524341	17.0	13.6	20.9
+	"Louisiana"	"22"	"45-54 years"	"45-54"	"2024"	"2024"	63	525959	12.0	9.2	15.3
+	"Louisiana"	"22"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	38	525959	7.2	5.1	9.9
+	"Louisiana"	"22"	"55-64 years"	"55-64"	"2023"	"2023"	53	566001	9.4	7.0	12.2
+	"Louisiana"	"22"	"55-64 years"	"55-64"	"2024"	"2024"	32	555070	5.8	3.9	8.1
+	"Louisiana"	"22"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	20	555070	3.6	2.2	5.6
+	"Louisiana"	"22"	"65-74 years"	"65-74"	"2023"	"2023"	11	478781	2.3	1.1	4.1
+	"Louisiana"	"22"	"65-74 years"	"65-74"	"2024"	"2024"	10	486302	2.1	1.0	3.8
+	"Louisiana"	"22"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	486302	Suppressed	Suppressed	Suppressed
+	"Louisiana"	"22"	"75-84 years"	"75-84"	"2023"	"2023"	0	239554	0.0	0.0	0.0
+	"Louisiana"	"22"	"75-84 years"	"75-84"	"2024"	"2024"	0	250281	0.0	0.0	0.0
+	"Louisiana"	"22"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	250281	0.0	0.0	0.0
+	"Louisiana"	"22"	"85+ years"	"85+"	"2023"	"2023"	0	75320	0.0	0.0	0.0
+	"Louisiana"	"22"	"85+ years"	"85+"	"2024"	"2024"	0	77944	0.0	0.0	0.0
+	"Louisiana"	"22"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	77944	0.0	0.0	0.0
+	"Louisiana"	"22"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Louisiana"	"22"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"< 1 year"	"1"	"2023"	"2023"	0	11892	0.0	0.0	0.0
+	"Maine"	"23"	"< 1 year"	"1"	"2024"	"2024"	0	11539	0.0	0.0	0.0
+	"Maine"	"23"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	11539	0.0	0.0	0.0
+	"Maine"	"23"	"1-4 years"	"1-4"	"2023"	"2023"	0	49753	0.0	0.0	0.0
+	"Maine"	"23"	"1-4 years"	"1-4"	"2024"	"2024"	0	49011	0.0	0.0	0.0
+	"Maine"	"23"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	49011	0.0	0.0	0.0
+	"Maine"	"23"	"5-14 years"	"5-14"	"2023"	"2023"	0	139930	0.0	0.0	0.0
+	"Maine"	"23"	"5-14 years"	"5-14"	"2024"	"2024"	0	139155	0.0	0.0	0.0
+	"Maine"	"23"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	139155	0.0	0.0	0.0
+	"Maine"	"23"	"15-24 years"	"15-24"	"2023"	"2023"	0	158203	0.0	0.0	0.0
+	"Maine"	"23"	"15-24 years"	"15-24"	"2024"	"2024"	0	160210	0.0	0.0	0.0
+	"Maine"	"23"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	0	160210	0.0	0.0	0.0
+	"Maine"	"23"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	168721	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	169308	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	169308	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	173105	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	177316	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	177316	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	166785	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"45-54 years"	"45-54"	"2024"	"2024"	0	165719	0.0	0.0	0.0
+	"Maine"	"23"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	165719	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	206492	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	202489	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	202489	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"65-74 years"	"65-74"	"2023"	"2023"	0	190427	0.0	0.0	0.0
+	"Maine"	"23"	"65-74 years"	"65-74"	"2024"	"2024"	0	193229	0.0	0.0	0.0
+	"Maine"	"23"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	193229	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	98715	Suppressed	Suppressed	Suppressed
+	"Maine"	"23"	"75-84 years"	"75-84"	"2024"	"2024"	0	104429	0.0	0.0	0.0
+	"Maine"	"23"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	104429	0.0	0.0	0.0
+	"Maine"	"23"	"85+ years"	"85+"	"2023"	"2023"	0	31699	0.0	0.0	0.0
+	"Maine"	"23"	"85+ years"	"85+"	"2024"	"2024"	0	32607	0.0	0.0	0.0
+	"Maine"	"23"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	32607	0.0	0.0	0.0
+	"Maine"	"23"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maine"	"23"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"< 1 year"	"1"	"2023"	"2023"	0	68060	0.0	0.0	0.0
+	"Maryland"	"24"	"< 1 year"	"1"	"2024"	"2024"	0	65992	0.0	0.0	0.0
+	"Maryland"	"24"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	65992	0.0	0.0	0.0
+	"Maryland"	"24"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	281653	Suppressed	Suppressed	Suppressed
+	"Maryland"	"24"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	283539	Suppressed	Suppressed	Suppressed
+	"Maryland"	"24"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	283539	Suppressed	Suppressed	Suppressed
+	"Maryland"	"24"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	766499	Suppressed	Suppressed	Suppressed
+	"Maryland"	"24"	"5-14 years"	"5-14"	"2024"	"2024"	0	772708	0.0	0.0	0.0
+	"Maryland"	"24"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	772708	0.0	0.0	0.0
+	"Maryland"	"24"	"15-24 years"	"15-24"	"2023"	"2023"	13	765314	1.7	0.9	2.9
+	"Maryland"	"24"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	784702	Suppressed	Suppressed	Suppressed
+	"Maryland"	"24"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	784702	Suppressed	Suppressed	Suppressed
+	"Maryland"	"24"	"25-34 years"	"25-34"	"2023"	"2023"	63	800446	7.9	6.0	10.1
+	"Maryland"	"24"	"25-34 years"	"25-34"	"2024"	"2024"	17	808313	2.1	1.2	3.4
+	"Maryland"	"24"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	18	808313	2.2	1.3	3.5
+	"Maryland"	"24"	"35-44 years"	"35-44"	"2023"	"2023"	45	847592	5.3	3.9	7.1
+	"Maryland"	"24"	"35-44 years"	"35-44"	"2024"	"2024"	40	865677	4.6	3.3	6.3
+	"Maryland"	"24"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	33	865677	3.8	2.6	5.4
+	"Maryland"	"24"	"45-54 years"	"45-54"	"2023"	"2023"	57	767120	7.4	5.6	9.6
+	"Maryland"	"24"	"45-54 years"	"45-54"	"2024"	"2024"	29	769025	3.8	2.5	5.4
+	"Maryland"	"24"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	16	769025	2.1	1.2	3.4
+	"Maryland"	"24"	"55-64 years"	"55-64"	"2023"	"2023"	72	817185	8.8	6.9	11.1
+	"Maryland"	"24"	"55-64 years"	"55-64"	"2024"	"2024"	37	811264	4.6	3.2	6.3
+	"Maryland"	"24"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	27	811264	3.3	2.2	4.8
+	"Maryland"	"24"	"65-74 years"	"65-74"	"2023"	"2023"	20	622771	3.2	2.0	5.0
+	"Maryland"	"24"	"65-74 years"	"65-74"	"2024"	"2024"	14	637105	2.2	1.2	3.7
+	"Maryland"	"24"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	14	637105	2.2	1.2	3.7
+	"Maryland"	"24"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	329931	Suppressed	Suppressed	Suppressed
+	"Maryland"	"24"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	347016	Suppressed	Suppressed	Suppressed
+	"Maryland"	"24"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	347016	0.0	0.0	0.0
+	"Maryland"	"24"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	113682	Suppressed	Suppressed	Suppressed
+	"Maryland"	"24"	"85+ years"	"85+"	"2024"	"2024"	0	117879	0.0	0.0	0.0
+	"Maryland"	"24"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	117879	0.0	0.0	0.0
+	"Maryland"	"24"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Maryland"	"24"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"< 1 year"	"1"	"2023"	"2023"	0	69103	0.0	0.0	0.0
+	"Massachusetts"	"25"	"< 1 year"	"1"	"2024"	"2024"	0	69047	0.0	0.0	0.0
+	"Massachusetts"	"25"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	69047	0.0	0.0	0.0
+	"Massachusetts"	"25"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	274840	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"1-4 years"	"1-4"	"2024"	"2024"	0	280711	0.0	0.0	0.0
+	"Massachusetts"	"25"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	280711	0.0	0.0	0.0
+	"Massachusetts"	"25"	"5-14 years"	"5-14"	"2023"	"2023"	0	747961	0.0	0.0	0.0
+	"Massachusetts"	"25"	"5-14 years"	"5-14"	"2024"	"2024"	0	754090	0.0	0.0	0.0
+	"Massachusetts"	"25"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	754090	0.0	0.0	0.0
+	"Massachusetts"	"25"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	931104	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"15-24 years"	"15-24"	"2024"	"2024"	0	962286	0.0	0.0	0.0
+	"Massachusetts"	"25"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	962286	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"25-34 years"	"25-34"	"2023"	"2023"	21	970917	2.2	1.3	3.3
+	"Massachusetts"	"25"	"25-34 years"	"25-34"	"2024"	"2024"	12	997076	1.2	0.6	2.1
+	"Massachusetts"	"25"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	997076	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"35-44 years"	"35-44"	"2023"	"2023"	30	923661	3.2	2.2	4.6
+	"Massachusetts"	"25"	"35-44 years"	"35-44"	"2024"	"2024"	31	954284	3.2	2.2	4.6
+	"Massachusetts"	"25"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	15	954284	1.6	0.9	2.6
+	"Massachusetts"	"25"	"45-54 years"	"45-54"	"2023"	"2023"	32	846938	3.8	2.6	5.3
+	"Massachusetts"	"25"	"45-54 years"	"45-54"	"2024"	"2024"	13	845976	1.5	0.8	2.6
+	"Massachusetts"	"25"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	13	845976	1.5	0.8	2.6
+	"Massachusetts"	"25"	"55-64 years"	"55-64"	"2023"	"2023"	18	943201	1.9	1.1	3.0
+	"Massachusetts"	"25"	"55-64 years"	"55-64"	"2024"	"2024"	14	935767	1.5	0.8	2.5
+	"Massachusetts"	"25"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	935767	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	752773	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	769946	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	769946	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	398492	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	421172	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	421172	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	142409	Suppressed	Suppressed	Suppressed
+	"Massachusetts"	"25"	"85+ years"	"85+"	"2024"	"2024"	0	145816	0.0	0.0	0.0
+	"Massachusetts"	"25"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	145816	0.0	0.0	0.0
+	"Massachusetts"	"25"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Massachusetts"	"25"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"< 1 year"	"1"	"2023"	"2023"	0	101385	0.0	0.0	0.0
+	"Michigan"	"26"	"< 1 year"	"1"	"2024"	"2024"	0	99339	0.0	0.0	0.0
+	"Michigan"	"26"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	99339	0.0	0.0	0.0
+	"Michigan"	"26"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	428577	Suppressed	Suppressed	Suppressed
+	"Michigan"	"26"	"1-4 years"	"1-4"	"2024"	"2024"	0	426835	0.0	0.0	0.0
+	"Michigan"	"26"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	426835	0.0	0.0	0.0
+	"Michigan"	"26"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	1191175	Suppressed	Suppressed	Suppressed
+	"Michigan"	"26"	"5-14 years"	"5-14"	"2024"	"2024"	0	1192505	0.0	0.0	0.0
+	"Michigan"	"26"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	1192505	0.0	0.0	0.0
+	"Michigan"	"26"	"15-24 years"	"15-24"	"2023"	"2023"	14	1313881	1.1	0.6	1.8
+	"Michigan"	"26"	"15-24 years"	"15-24"	"2024"	"2024"	12	1328125	0.9	0.5	1.6
+	"Michigan"	"26"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	1328125	Suppressed	Suppressed	Suppressed
+	"Michigan"	"26"	"25-34 years"	"25-34"	"2023"	"2023"	67	1318956	5.1	3.9	6.5
+	"Michigan"	"26"	"25-34 years"	"25-34"	"2024"	"2024"	33	1343069	2.5	1.7	3.5
+	"Michigan"	"26"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	31	1343069	2.3	1.6	3.3
+	"Michigan"	"26"	"35-44 years"	"35-44"	"2023"	"2023"	86	1224407	7.0	5.6	8.7
+	"Michigan"	"26"	"35-44 years"	"35-44"	"2024"	"2024"	46	1254067	3.7	2.7	4.9
+	"Michigan"	"26"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	47	1254067	3.7	2.8	5.0
+	"Michigan"	"26"	"45-54 years"	"45-54"	"2023"	"2023"	62	1193335	5.2	4.0	6.7
+	"Michigan"	"26"	"45-54 years"	"45-54"	"2024"	"2024"	29	1190388	2.4	1.6	3.5
+	"Michigan"	"26"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	34	1190388	2.9	2.0	4.0
+	"Michigan"	"26"	"55-64 years"	"55-64"	"2023"	"2023"	44	1338793	3.3	2.4	4.4
+	"Michigan"	"26"	"55-64 years"	"55-64"	"2024"	"2024"	20	1320208	1.5	0.9	2.3
+	"Michigan"	"26"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	25	1320208	1.9	1.2	2.8
+	"Michigan"	"26"	"65-74 years"	"65-74"	"2023"	"2023"	13	1154448	1.1	0.6	1.9
+	"Michigan"	"26"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	1178712	Suppressed	Suppressed	Suppressed
+	"Michigan"	"26"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	14	1178712	1.2	0.6	2.0
+	"Michigan"	"26"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	584330	Suppressed	Suppressed	Suppressed
+	"Michigan"	"26"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	613991	Suppressed	Suppressed	Suppressed
+	"Michigan"	"26"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	613991	0.0	0.0	0.0
+	"Michigan"	"26"	"85+ years"	"85+"	"2023"	"2023"	0	187974	0.0	0.0	0.0
+	"Michigan"	"26"	"85+ years"	"85+"	"2024"	"2024"	0	193220	0.0	0.0	0.0
+	"Michigan"	"26"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	193220	0.0	0.0	0.0
+	"Michigan"	"26"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Michigan"	"26"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	63637	Suppressed	Suppressed	Suppressed
+	"Minnesota"	"27"	"< 1 year"	"1"	"2024"	"2024"	0	61413	0.0	0.0	0.0
+	"Minnesota"	"27"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	61413	0.0	0.0	0.0
+	"Minnesota"	"27"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	264793	Suppressed	Suppressed	Suppressed
+	"Minnesota"	"27"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	264367	Suppressed	Suppressed	Suppressed
+	"Minnesota"	"27"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	264367	0.0	0.0	0.0
+	"Minnesota"	"27"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	735858	Suppressed	Suppressed	Suppressed
+	"Minnesota"	"27"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	735221	Suppressed	Suppressed	Suppressed
+	"Minnesota"	"27"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	735221	0.0	0.0	0.0
+	"Minnesota"	"27"	"15-24 years"	"15-24"	"2023"	"2023"	22	743439	3.0	1.9	4.5
+	"Minnesota"	"27"	"15-24 years"	"15-24"	"2024"	"2024"	15	755873	2.0	1.1	3.3
+	"Minnesota"	"27"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	10	755873	1.3	0.6	2.4
+	"Minnesota"	"27"	"25-34 years"	"25-34"	"2023"	"2023"	65	738130	8.8	6.8	11.2
+	"Minnesota"	"27"	"25-34 years"	"25-34"	"2024"	"2024"	39	748414	5.2	3.7	7.1
+	"Minnesota"	"27"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	33	748414	4.4	3.0	6.2
+	"Minnesota"	"27"	"35-44 years"	"35-44"	"2023"	"2023"	53	781476	6.8	5.1	8.9
+	"Minnesota"	"27"	"35-44 years"	"35-44"	"2024"	"2024"	34	791496	4.3	3.0	6.0
+	"Minnesota"	"27"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	44	791496	5.6	4.0	7.5
+	"Minnesota"	"27"	"45-54 years"	"45-54"	"2023"	"2023"	45	661837	6.8	5.0	9.1
+	"Minnesota"	"27"	"45-54 years"	"45-54"	"2024"	"2024"	27	666586	4.1	2.7	5.9
+	"Minnesota"	"27"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	14	666586	2.1	1.1	3.5
+	"Minnesota"	"27"	"55-64 years"	"55-64"	"2023"	"2023"	27	725498	3.7	2.5	5.4
+	"Minnesota"	"27"	"55-64 years"	"55-64"	"2024"	"2024"	23	712634	3.2	2.0	4.8
+	"Minnesota"	"27"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	16	712634	2.2	1.3	3.6
+	"Minnesota"	"27"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	603143	Suppressed	Suppressed	Suppressed
+	"Minnesota"	"27"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	618099	Suppressed	Suppressed	Suppressed
+	"Minnesota"	"27"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	10	618099	1.6	0.8	3.0
+	"Minnesota"	"27"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	303991	Suppressed	Suppressed	Suppressed
+	"Minnesota"	"27"	"75-84 years"	"75-84"	"2024"	"2024"	0	319089	0.0	0.0	0.0
+	"Minnesota"	"27"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	319089	Suppressed	Suppressed	Suppressed
+	"Minnesota"	"27"	"85+ years"	"85+"	"2023"	"2023"	0	116113	0.0	0.0	0.0
+	"Minnesota"	"27"	"85+ years"	"85+"	"2024"	"2024"	0	119959	0.0	0.0	0.0
+	"Minnesota"	"27"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	119959	0.0	0.0	0.0
+	"Minnesota"	"27"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Minnesota"	"27"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"< 1 year"	"1"	"2023"	"2023"	0	34372	0.0	0.0	0.0
+	"Mississippi"	"28"	"< 1 year"	"1"	"2024"	"2024"	0	33395	0.0	0.0	0.0
+	"Mississippi"	"28"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	33395	0.0	0.0	0.0
+	"Mississippi"	"28"	"1-4 years"	"1-4"	"2023"	"2023"	0	139498	0.0	0.0	0.0
+	"Mississippi"	"28"	"1-4 years"	"1-4"	"2024"	"2024"	0	140217	0.0	0.0	0.0
+	"Mississippi"	"28"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	140217	0.0	0.0	0.0
+	"Mississippi"	"28"	"5-14 years"	"5-14"	"2023"	"2023"	0	376177	0.0	0.0	0.0
+	"Mississippi"	"28"	"5-14 years"	"5-14"	"2024"	"2024"	0	371460	0.0	0.0	0.0
+	"Mississippi"	"28"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	371460	0.0	0.0	0.0
+	"Mississippi"	"28"	"15-24 years"	"15-24"	"2023"	"2023"	17	413310	4.1	2.4	6.6
+	"Mississippi"	"28"	"15-24 years"	"15-24"	"2024"	"2024"	12	416221	2.9	1.5	5.0
+	"Mississippi"	"28"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	416221	Suppressed	Suppressed	Suppressed
+	"Mississippi"	"28"	"25-34 years"	"25-34"	"2023"	"2023"	54	375637	14.4	10.8	18.8
+	"Mississippi"	"28"	"25-34 years"	"25-34"	"2024"	"2024"	33	374486	8.8	6.1	12.4
+	"Mississippi"	"28"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	18	374486	4.8	2.8	7.6
+	"Mississippi"	"28"	"35-44 years"	"35-44"	"2023"	"2023"	73	364767	20.0	15.7	25.2
+	"Mississippi"	"28"	"35-44 years"	"35-44"	"2024"	"2024"	31	365496	8.5	5.8	12.0
+	"Mississippi"	"28"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	31	365496	8.5	5.8	12.0
+	"Mississippi"	"28"	"45-54 years"	"45-54"	"2023"	"2023"	36	351331	10.2	7.2	14.2
+	"Mississippi"	"28"	"45-54 years"	"45-54"	"2024"	"2024"	28	350697	8.0	5.3	11.5
+	"Mississippi"	"28"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	19	350697	5.4	3.3	8.5
+	"Mississippi"	"28"	"55-64 years"	"55-64"	"2023"	"2023"	16	366936	4.4	2.5	7.1
+	"Mississippi"	"28"	"55-64 years"	"55-64"	"2024"	"2024"	16	362286	4.4	2.5	7.2
+	"Mississippi"	"28"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	20	362286	5.5	3.4	8.5
+	"Mississippi"	"28"	"65-74 years"	"65-74"	"2023"	"2023"	11	308593	3.6	1.8	6.4
+	"Mississippi"	"28"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	313279	Suppressed	Suppressed	Suppressed
+	"Mississippi"	"28"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	313279	Suppressed	Suppressed	Suppressed
+	"Mississippi"	"28"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	158435	Suppressed	Suppressed	Suppressed
+	"Mississippi"	"28"	"75-84 years"	"75-84"	"2024"	"2024"	0	164130	0.0	0.0	0.0
+	"Mississippi"	"28"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	164130	0.0	0.0	0.0
+	"Mississippi"	"28"	"85+ years"	"85+"	"2023"	"2023"	0	50634	0.0	0.0	0.0
+	"Mississippi"	"28"	"85+ years"	"85+"	"2024"	"2024"	0	51378	0.0	0.0	0.0
+	"Mississippi"	"28"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	51378	0.0	0.0	0.0
+	"Mississippi"	"28"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mississippi"	"28"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"< 1 year"	"1"	"2023"	"2023"	0	67996	0.0	0.0	0.0
+	"Missouri"	"29"	"< 1 year"	"1"	"2024"	"2024"	0	67214	0.0	0.0	0.0
+	"Missouri"	"29"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	67214	0.0	0.0	0.0
+	"Missouri"	"29"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	283521	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	282292	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	282292	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"5-14 years"	"5-14"	"2023"	"2023"	0	771959	0.0	0.0	0.0
+	"Missouri"	"29"	"5-14 years"	"5-14"	"2024"	"2024"	0	771403	0.0	0.0	0.0
+	"Missouri"	"29"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	771403	0.0	0.0	0.0
+	"Missouri"	"29"	"15-24 years"	"15-24"	"2023"	"2023"	17	815029	2.1	1.2	3.3
+	"Missouri"	"29"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	823063	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	823063	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"25-34 years"	"25-34"	"2023"	"2023"	48	812667	5.9	4.4	7.8
+	"Missouri"	"29"	"25-34 years"	"25-34"	"2024"	"2024"	28	822309	3.4	2.3	4.9
+	"Missouri"	"29"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	15	822309	1.8	1.0	3.0
+	"Missouri"	"29"	"35-44 years"	"35-44"	"2023"	"2023"	42	799226	5.3	3.8	7.1
+	"Missouri"	"29"	"35-44 years"	"35-44"	"2024"	"2024"	19	810239	2.3	1.4	3.7
+	"Missouri"	"29"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	20	810239	2.5	1.5	3.8
+	"Missouri"	"29"	"45-54 years"	"45-54"	"2023"	"2023"	25	719855	3.5	2.2	5.1
+	"Missouri"	"29"	"45-54 years"	"45-54"	"2024"	"2024"	11	723935	1.5	0.8	2.7
+	"Missouri"	"29"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	723935	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"55-64 years"	"55-64"	"2023"	"2023"	22	789288	2.8	1.7	4.2
+	"Missouri"	"29"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	775428	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	775428	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	667826	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	681952	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	681952	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	348565	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	363006	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	363006	Suppressed	Suppressed	Suppressed
+	"Missouri"	"29"	"85+ years"	"85+"	"2023"	"2023"	0	120224	0.0	0.0	0.0
+	"Missouri"	"29"	"85+ years"	"85+"	"2024"	"2024"	0	124625	0.0	0.0	0.0
+	"Missouri"	"29"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	124625	0.0	0.0	0.0
+	"Missouri"	"29"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Missouri"	"29"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"< 1 year"	"1"	"2023"	"2023"	0	11266	0.0	0.0	0.0
+	"Montana"	"30"	"< 1 year"	"1"	"2024"	"2024"	0	11285	0.0	0.0	0.0
+	"Montana"	"30"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	11285	0.0	0.0	0.0
+	"Montana"	"30"	"1-4 years"	"1-4"	"2023"	"2023"	0	46308	0.0	0.0	0.0
+	"Montana"	"30"	"1-4 years"	"1-4"	"2024"	"2024"	0	45327	0.0	0.0	0.0
+	"Montana"	"30"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	45327	0.0	0.0	0.0
+	"Montana"	"30"	"5-14 years"	"5-14"	"2023"	"2023"	0	134485	0.0	0.0	0.0
+	"Montana"	"30"	"5-14 years"	"5-14"	"2024"	"2024"	0	132641	0.0	0.0	0.0
+	"Montana"	"30"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	132641	0.0	0.0	0.0
+	"Montana"	"30"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	145629	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	145973	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	145973	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	148147	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"25-34 years"	"25-34"	"2024"	"2024"	10	148095	6.8	3.2	12.4
+	"Montana"	"30"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	19	148095	12.8	7.7	20.0
+	"Montana"	"30"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	147330	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	148654	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	148654	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	126083	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	127759	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	127759	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	141580	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	138148	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	138148	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	140615	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	142778	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	142778	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	69624	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"75-84 years"	"75-84"	"2024"	"2024"	0	73766	0.0	0.0	0.0
+	"Montana"	"30"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	73766	Suppressed	Suppressed	Suppressed
+	"Montana"	"30"	"85+ years"	"85+"	"2023"	"2023"	0	21745	0.0	0.0	0.0
+	"Montana"	"30"	"85+ years"	"85+"	"2024"	"2024"	0	22807	0.0	0.0	0.0
+	"Montana"	"30"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	22807	0.0	0.0	0.0
+	"Montana"	"30"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Montana"	"30"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"< 1 year"	"1"	"2023"	"2023"	0	24144	0.0	0.0	0.0
+	"Nebraska"	"31"	"< 1 year"	"1"	"2024"	"2024"	0	24343	0.0	0.0	0.0
+	"Nebraska"	"31"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	24343	0.0	0.0	0.0
+	"Nebraska"	"31"	"1-4 years"	"1-4"	"2023"	"2023"	0	99515	0.0	0.0	0.0
+	"Nebraska"	"31"	"1-4 years"	"1-4"	"2024"	"2024"	0	100256	0.0	0.0	0.0
+	"Nebraska"	"31"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	100256	0.0	0.0	0.0
+	"Nebraska"	"31"	"5-14 years"	"5-14"	"2023"	"2023"	0	271469	0.0	0.0	0.0
+	"Nebraska"	"31"	"5-14 years"	"5-14"	"2024"	"2024"	0	272311	0.0	0.0	0.0
+	"Nebraska"	"31"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	272311	0.0	0.0	0.0
+	"Nebraska"	"31"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	280718	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"15-24 years"	"15-24"	"2024"	"2024"	0	288433	0.0	0.0	0.0
+	"Nebraska"	"31"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	288433	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	252578	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	259234	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	259234	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	259635	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	262147	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	262147	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	220602	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	223293	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	0	223293	0.0	0.0	0.0
+	"Nebraska"	"31"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	230172	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"55-64 years"	"55-64"	"2024"	"2024"	0	225999	0.0	0.0	0.0
+	"Nebraska"	"31"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	225999	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"65-74 years"	"65-74"	"2023"	"2023"	0	200769	0.0	0.0	0.0
+	"Nebraska"	"31"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	204717	Suppressed	Suppressed	Suppressed
+	"Nebraska"	"31"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	0	204717	0.0	0.0	0.0
+	"Nebraska"	"31"	"75-84 years"	"75-84"	"2023"	"2023"	0	101015	0.0	0.0	0.0
+	"Nebraska"	"31"	"75-84 years"	"75-84"	"2024"	"2024"	0	106577	0.0	0.0	0.0
+	"Nebraska"	"31"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	106577	0.0	0.0	0.0
+	"Nebraska"	"31"	"85+ years"	"85+"	"2023"	"2023"	0	37762	0.0	0.0	0.0
+	"Nebraska"	"31"	"85+ years"	"85+"	"2024"	"2024"	0	38155	0.0	0.0	0.0
+	"Nebraska"	"31"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	38155	0.0	0.0	0.0
+	"Nebraska"	"31"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nebraska"	"31"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	32716	Suppressed	Suppressed	Suppressed
+	"Nevada"	"32"	"< 1 year"	"1"	"2024"	"2024"	0	31955	0.0	0.0	0.0
+	"Nevada"	"32"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	31955	0.0	0.0	0.0
+	"Nevada"	"32"	"1-4 years"	"1-4"	"2023"	"2023"	0	138724	0.0	0.0	0.0
+	"Nevada"	"32"	"1-4 years"	"1-4"	"2024"	"2024"	0	138573	0.0	0.0	0.0
+	"Nevada"	"32"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	138573	0.0	0.0	0.0
+	"Nevada"	"32"	"5-14 years"	"5-14"	"2023"	"2023"	0	388252	0.0	0.0	0.0
+	"Nevada"	"32"	"5-14 years"	"5-14"	"2024"	"2024"	0	390160	0.0	0.0	0.0
+	"Nevada"	"32"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	390160	0.0	0.0	0.0
+	"Nevada"	"32"	"15-24 years"	"15-24"	"2023"	"2023"	13	380648	3.4	1.8	5.8
+	"Nevada"	"32"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	389683	Suppressed	Suppressed	Suppressed
+	"Nevada"	"32"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	389683	Suppressed	Suppressed	Suppressed
+	"Nevada"	"32"	"25-34 years"	"25-34"	"2023"	"2023"	61	458128	13.3	10.2	17.1
+	"Nevada"	"32"	"25-34 years"	"25-34"	"2024"	"2024"	50	470691	10.6	7.9	14.0
+	"Nevada"	"32"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	40	470691	8.5	6.1	11.6
+	"Nevada"	"32"	"35-44 years"	"35-44"	"2023"	"2023"	53	446124	11.9	8.9	15.5
+	"Nevada"	"32"	"35-44 years"	"35-44"	"2024"	"2024"	49	464139	10.6	7.8	14.0
+	"Nevada"	"32"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	46	464139	9.9	7.3	13.2
+	"Nevada"	"32"	"45-54 years"	"45-54"	"2023"	"2023"	22	398968	5.5	3.5	8.3
+	"Nevada"	"32"	"45-54 years"	"45-54"	"2024"	"2024"	30	405126	7.4	5.0	10.6
+	"Nevada"	"32"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	26	405126	6.4	4.2	9.4
+	"Nevada"	"32"	"55-64 years"	"55-64"	"2023"	"2023"	30	394907	7.6	5.1	10.8
+	"Nevada"	"32"	"55-64 years"	"55-64"	"2024"	"2024"	24	401174	6.0	3.8	8.9
+	"Nevada"	"32"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	13	401174	3.2	1.7	5.5
+	"Nevada"	"32"	"65-74 years"	"65-74"	"2023"	"2023"	11	330828	3.3	1.7	5.9
+	"Nevada"	"32"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	337988	Suppressed	Suppressed	Suppressed
+	"Nevada"	"32"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	337988	Suppressed	Suppressed	Suppressed
+	"Nevada"	"32"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	178101	Suppressed	Suppressed	Suppressed
+	"Nevada"	"32"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	188051	Suppressed	Suppressed	Suppressed
+	"Nevada"	"32"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	188051	0.0	0.0	0.0
+	"Nevada"	"32"	"85+ years"	"85+"	"2023"	"2023"	0	46780	0.0	0.0	0.0
+	"Nevada"	"32"	"85+ years"	"85+"	"2024"	"2024"	0	49927	0.0	0.0	0.0
+	"Nevada"	"32"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	49927	0.0	0.0	0.0
+	"Nevada"	"32"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nevada"	"32"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"< 1 year"	"1"	"2023"	"2023"	0	12164	0.0	0.0	0.0
+	"New Hampshire"	"33"	"< 1 year"	"1"	"2024"	"2024"	0	11838	0.0	0.0	0.0
+	"New Hampshire"	"33"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	11838	0.0	0.0	0.0
+	"New Hampshire"	"33"	"1-4 years"	"1-4"	"2023"	"2023"	0	50421	0.0	0.0	0.0
+	"New Hampshire"	"33"	"1-4 years"	"1-4"	"2024"	"2024"	0	50259	0.0	0.0	0.0
+	"New Hampshire"	"33"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	50259	0.0	0.0	0.0
+	"New Hampshire"	"33"	"5-14 years"	"5-14"	"2023"	"2023"	0	140989	0.0	0.0	0.0
+	"New Hampshire"	"33"	"5-14 years"	"5-14"	"2024"	"2024"	0	139325	0.0	0.0	0.0
+	"New Hampshire"	"33"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	139325	0.0	0.0	0.0
+	"New Hampshire"	"33"	"15-24 years"	"15-24"	"2023"	"2023"	0	168310	0.0	0.0	0.0
+	"New Hampshire"	"33"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	167737	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	167737	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	178543	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	179129	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	179129	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	176636	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"35-44 years"	"35-44"	"2024"	"2024"	0	180342	0.0	0.0	0.0
+	"New Hampshire"	"33"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	0	180342	0.0	0.0	0.0
+	"New Hampshire"	"33"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	169589	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"45-54 years"	"45-54"	"2024"	"2024"	0	166985	0.0	0.0	0.0
+	"New Hampshire"	"33"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	0	166985	0.0	0.0	0.0
+	"New Hampshire"	"33"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	213876	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	210073	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	0	210073	0.0	0.0	0.0
+	"New Hampshire"	"33"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	175450	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	180642	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	180642	Suppressed	Suppressed	Suppressed
+	"New Hampshire"	"33"	"75-84 years"	"75-84"	"2023"	"2023"	0	87217	0.0	0.0	0.0
+	"New Hampshire"	"33"	"75-84 years"	"75-84"	"2024"	"2024"	0	92764	0.0	0.0	0.0
+	"New Hampshire"	"33"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	92764	0.0	0.0	0.0
+	"New Hampshire"	"33"	"85+ years"	"85+"	"2023"	"2023"	0	28859	0.0	0.0	0.0
+	"New Hampshire"	"33"	"85+ years"	"85+"	"2024"	"2024"	0	29938	0.0	0.0	0.0
+	"New Hampshire"	"33"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	29938	0.0	0.0	0.0
+	"New Hampshire"	"33"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Hampshire"	"33"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	102477	Suppressed	Suppressed	Suppressed
+	"New Jersey"	"34"	"< 1 year"	"1"	"2024"	"2024"	0	102387	0.0	0.0	0.0
+	"New Jersey"	"34"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	102387	0.0	0.0	0.0
+	"New Jersey"	"34"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	416593	Suppressed	Suppressed	Suppressed
+	"New Jersey"	"34"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	426265	Suppressed	Suppressed	Suppressed
+	"New Jersey"	"34"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	426265	0.0	0.0	0.0
+	"New Jersey"	"34"	"5-14 years"	"5-14"	"2023"	"2023"	0	1125273	0.0	0.0	0.0
+	"New Jersey"	"34"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	1146147	Suppressed	Suppressed	Suppressed
+	"New Jersey"	"34"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	1146147	0.0	0.0	0.0
+	"New Jersey"	"34"	"15-24 years"	"15-24"	"2023"	"2023"	34	1138204	3.0	2.1	4.2
+	"New Jersey"	"34"	"15-24 years"	"15-24"	"2024"	"2024"	16	1174729	1.4	0.8	2.2
+	"New Jersey"	"34"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	12	1174729	1.0	0.5	1.8
+	"New Jersey"	"34"	"25-34 years"	"25-34"	"2023"	"2023"	123	1190470	10.3	8.5	12.2
+	"New Jersey"	"34"	"25-34 years"	"25-34"	"2024"	"2024"	72	1235264	5.8	4.6	7.3
+	"New Jersey"	"34"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	53	1235264	4.3	3.2	5.6
+	"New Jersey"	"34"	"35-44 years"	"35-44"	"2023"	"2023"	170	1233652	13.8	11.7	15.9
+	"New Jersey"	"34"	"35-44 years"	"35-44"	"2024"	"2024"	116	1274066	9.1	7.4	10.8
+	"New Jersey"	"34"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	79	1274066	6.2	4.9	7.7
+	"New Jersey"	"34"	"45-54 years"	"45-54"	"2023"	"2023"	148	1187108	12.5	10.5	14.5
+	"New Jersey"	"34"	"45-54 years"	"45-54"	"2024"	"2024"	98	1193096	8.2	6.7	10.0
+	"New Jersey"	"34"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	56	1193096	4.7	3.5	6.1
+	"New Jersey"	"34"	"55-64 years"	"55-64"	"2023"	"2023"	169	1248720	13.5	11.5	15.6
+	"New Jersey"	"34"	"55-64 years"	"55-64"	"2024"	"2024"	110	1242795	8.9	7.2	10.5
+	"New Jersey"	"34"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	71	1242795	5.7	4.5	7.2
+	"New Jersey"	"34"	"65-74 years"	"65-74"	"2023"	"2023"	51	949539	5.4	4.0	7.1
+	"New Jersey"	"34"	"65-74 years"	"65-74"	"2024"	"2024"	27	976703	2.8	1.8	4.0
+	"New Jersey"	"34"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	30	976703	3.1	2.1	4.4
+	"New Jersey"	"34"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	512100	Suppressed	Suppressed	Suppressed
+	"New Jersey"	"34"	"75-84 years"	"75-84"	"2024"	"2024"	0	536153	0.0	0.0	0.0
+	"New Jersey"	"34"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	536153	Suppressed	Suppressed	Suppressed
+	"New Jersey"	"34"	"85+ years"	"85+"	"2023"	"2023"	0	186705	0.0	0.0	0.0
+	"New Jersey"	"34"	"85+ years"	"85+"	"2024"	"2024"	0	193246	0.0	0.0	0.0
+	"New Jersey"	"34"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	193246	0.0	0.0	0.0
+	"New Jersey"	"34"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Jersey"	"34"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"< 1 year"	"1"	"2023"	"2023"	0	20589	0.0	0.0	0.0
+	"New Mexico"	"35"	"< 1 year"	"1"	"2024"	"2024"	0	20675	0.0	0.0	0.0
+	"New Mexico"	"35"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	20675	0.0	0.0	0.0
+	"New Mexico"	"35"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	86732	Suppressed	Suppressed	Suppressed
+	"New Mexico"	"35"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	86646	Suppressed	Suppressed	Suppressed
+	"New Mexico"	"35"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	86646	0.0	0.0	0.0
+	"New Mexico"	"35"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	256826	Suppressed	Suppressed	Suppressed
+	"New Mexico"	"35"	"5-14 years"	"5-14"	"2024"	"2024"	0	253331	0.0	0.0	0.0
+	"New Mexico"	"35"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	253331	0.0	0.0	0.0
+	"New Mexico"	"35"	"15-24 years"	"15-24"	"2023"	"2023"	35	287595	12.2	8.5	16.9
+	"New Mexico"	"35"	"15-24 years"	"15-24"	"2024"	"2024"	23	291536	7.9	5.0	11.8
+	"New Mexico"	"35"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	19	291536	6.5	3.9	10.2
+	"New Mexico"	"35"	"25-34 years"	"25-34"	"2023"	"2023"	106	276976	38.3	31.0	45.6
+	"New Mexico"	"35"	"25-34 years"	"25-34"	"2024"	"2024"	82	280468	29.2	23.3	36.3
+	"New Mexico"	"35"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	93	280468	33.2	26.8	40.6
+	"New Mexico"	"35"	"35-44 years"	"35-44"	"2023"	"2023"	142	273129	52.0	43.4	60.5
+	"New Mexico"	"35"	"35-44 years"	"35-44"	"2024"	"2024"	81	277484	29.2	23.2	36.3
+	"New Mexico"	"35"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	145	277484	52.3	43.7	60.8
+	"New Mexico"	"35"	"45-54 years"	"45-54"	"2023"	"2023"	97	235584	41.2	33.4	50.2
+	"New Mexico"	"35"	"45-54 years"	"45-54"	"2024"	"2024"	74	237034	31.2	24.5	39.2
+	"New Mexico"	"35"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	86	237034	36.3	29.0	44.8
+	"New Mexico"	"35"	"55-64 years"	"55-64"	"2023"	"2023"	63	258389	24.4	18.7	31.2
+	"New Mexico"	"35"	"55-64 years"	"55-64"	"2024"	"2024"	48	253501	18.9	14.0	25.1
+	"New Mexico"	"35"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	66	253501	26.0	20.1	33.1
+	"New Mexico"	"35"	"65-74 years"	"65-74"	"2023"	"2023"	28	245514	11.4	7.6	16.5
+	"New Mexico"	"35"	"65-74 years"	"65-74"	"2024"	"2024"	13	247437	5.3	2.8	9.0
+	"New Mexico"	"35"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	24	247437	9.7	6.2	14.4
+	"New Mexico"	"35"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	132897	Suppressed	Suppressed	Suppressed
+	"New Mexico"	"35"	"75-84 years"	"75-84"	"2024"	"2024"	0	140038	0.0	0.0	0.0
+	"New Mexico"	"35"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	140038	Suppressed	Suppressed	Suppressed
+	"New Mexico"	"35"	"85+ years"	"85+"	"2023"	"2023"	0	40140	0.0	0.0	0.0
+	"New Mexico"	"35"	"85+ years"	"85+"	"2024"	"2024"	0	42106	0.0	0.0	0.0
+	"New Mexico"	"35"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	42106	Suppressed	Suppressed	Suppressed
+	"New Mexico"	"35"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New Mexico"	"35"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"< 1 year"	"1"	"2023"	"2023"	0	209673	0.0	0.0	0.0
+	"New York"	"36"	"< 1 year"	"1"	"2024"	"2024"	0	209647	0.0	0.0	0.0
+	"New York"	"36"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	209647	0.0	0.0	0.0
+	"New York"	"36"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	829143	Suppressed	Suppressed	Suppressed
+	"New York"	"36"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	834164	Suppressed	Suppressed	Suppressed
+	"New York"	"36"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	834164	Suppressed	Suppressed	Suppressed
+	"New York"	"36"	"5-14 years"	"5-14"	"2023"	"2023"	0	2220494	0.0	0.0	0.0
+	"New York"	"36"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	2233666	Suppressed	Suppressed	Suppressed
+	"New York"	"36"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	2233666	0.0	0.0	0.0
+	"New York"	"36"	"15-24 years"	"15-24"	"2023"	"2023"	29	2441933	1.2	0.8	1.7
+	"New York"	"36"	"15-24 years"	"15-24"	"2024"	"2024"	15	2493146	0.6	0.3	1.0
+	"New York"	"36"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	14	2493146	0.6	0.3	0.9
+	"New York"	"36"	"25-34 years"	"25-34"	"2023"	"2023"	225	2736294	8.2	7.1	9.3
+	"New York"	"36"	"25-34 years"	"25-34"	"2024"	"2024"	87	2798580	3.1	2.5	3.8
+	"New York"	"36"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	60	2798580	2.1	1.6	2.8
+	"New York"	"36"	"35-44 years"	"35-44"	"2023"	"2023"	256	2545614	10.1	8.8	11.3
+	"New York"	"36"	"35-44 years"	"35-44"	"2024"	"2024"	133	2610723	5.1	4.2	6.0
+	"New York"	"36"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	94	2610723	3.6	2.9	4.4
+	"New York"	"36"	"45-54 years"	"45-54"	"2023"	"2023"	197	2362173	8.3	7.2	9.5
+	"New York"	"36"	"45-54 years"	"45-54"	"2024"	"2024"	83	2360563	3.5	2.8	4.4
+	"New York"	"36"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	76	2360563	3.2	2.5	4.0
+	"New York"	"36"	"55-64 years"	"55-64"	"2023"	"2023"	174	2591791	6.7	5.7	7.7
+	"New York"	"36"	"55-64 years"	"55-64"	"2024"	"2024"	89	2572207	3.5	2.8	4.3
+	"New York"	"36"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	57	2572207	2.2	1.7	2.9
+	"New York"	"36"	"65-74 years"	"65-74"	"2023"	"2023"	50	2078094	2.4	1.8	3.2
+	"New York"	"36"	"65-74 years"	"65-74"	"2024"	"2024"	35	2124587	1.6	1.1	2.3
+	"New York"	"36"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	20	2124587	0.9	0.6	1.5
+	"New York"	"36"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	1123360	Suppressed	Suppressed	Suppressed
+	"New York"	"36"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	1179317	Suppressed	Suppressed	Suppressed
+	"New York"	"36"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	1179317	Suppressed	Suppressed	Suppressed
+	"New York"	"36"	"85+ years"	"85+"	"2023"	"2023"	0	432647	0.0	0.0	0.0
+	"New York"	"36"	"85+ years"	"85+"	"2024"	"2024"	0	450648	0.0	0.0	0.0
+	"New York"	"36"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	450648	0.0	0.0	0.0
+	"New York"	"36"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"New York"	"36"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	120602	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"< 1 year"	"1"	"2024"	"2024"	0	121300	0.0	0.0	0.0
+	"North Carolina"	"37"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	Suppressed	121300	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	485853	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	496255	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	496255	0.0	0.0	0.0
+	"North Carolina"	"37"	"5-14 years"	"5-14"	"2023"	"2023"	0	1301550	0.0	0.0	0.0
+	"North Carolina"	"37"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	1310327	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	Suppressed	1310327	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"15-24 years"	"15-24"	"2023"	"2023"	19	1450807	1.3	0.8	2.0
+	"North Carolina"	"37"	"15-24 years"	"15-24"	"2024"	"2024"	14	1483798	0.9	0.5	1.6
+	"North Carolina"	"37"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	16	1483798	1.1	0.6	1.8
+	"North Carolina"	"37"	"25-34 years"	"25-34"	"2023"	"2023"	60	1457721	4.1	3.1	5.3
+	"North Carolina"	"37"	"25-34 years"	"25-34"	"2024"	"2024"	44	1494638	2.9	2.1	4.0
+	"North Carolina"	"37"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	65	1494638	4.3	3.4	5.5
+	"North Carolina"	"37"	"35-44 years"	"35-44"	"2023"	"2023"	76	1384128	5.5	4.3	6.9
+	"North Carolina"	"37"	"35-44 years"	"35-44"	"2024"	"2024"	48	1427182	3.4	2.5	4.5
+	"North Carolina"	"37"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	110	1427182	7.7	6.3	9.1
+	"North Carolina"	"37"	"45-54 years"	"45-54"	"2023"	"2023"	45	1353246	3.3	2.4	4.4
+	"North Carolina"	"37"	"45-54 years"	"45-54"	"2024"	"2024"	29	1358773	2.1	1.4	3.1
+	"North Carolina"	"37"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	88	1358773	6.5	5.2	8.0
+	"North Carolina"	"37"	"55-64 years"	"55-64"	"2023"	"2023"	18	1373095	1.3	0.8	2.1
+	"North Carolina"	"37"	"55-64 years"	"55-64"	"2024"	"2024"	34	1379682	2.5	1.7	3.4
+	"North Carolina"	"37"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	67	1379682	4.9	3.8	6.2
+	"North Carolina"	"37"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	1133459	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"65-74 years"	"65-74"	"2024"	"2024"	10	1159483	0.9	0.4	1.6
+	"North Carolina"	"37"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	20	1159483	1.7	1.1	2.7
+	"North Carolina"	"37"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	597388	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	629434	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	629434	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"85+ years"	"85+"	"2023"	"2023"	0	177642	0.0	0.0	0.0
+	"North Carolina"	"37"	"85+ years"	"85+"	"2024"	"2024"	Suppressed	185152	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	185152	Suppressed	Suppressed	Suppressed
+	"North Carolina"	"37"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Carolina"	"37"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"< 1 year"	"1"	"2023"	"2023"	0	9626	0.0	0.0	0.0
+	"North Dakota"	"38"	"< 1 year"	"1"	"2024"	"2024"	0	9574	0.0	0.0	0.0
+	"North Dakota"	"38"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	9574	0.0	0.0	0.0
+	"North Dakota"	"38"	"1-4 years"	"1-4"	"2023"	"2023"	0	39681	0.0	0.0	0.0
+	"North Dakota"	"38"	"1-4 years"	"1-4"	"2024"	"2024"	0	39420	0.0	0.0	0.0
+	"North Dakota"	"38"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	39420	0.0	0.0	0.0
+	"North Dakota"	"38"	"5-14 years"	"5-14"	"2023"	"2023"	0	104584	0.0	0.0	0.0
+	"North Dakota"	"38"	"5-14 years"	"5-14"	"2024"	"2024"	0	104977	0.0	0.0	0.0
+	"North Dakota"	"38"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	104977	0.0	0.0	0.0
+	"North Dakota"	"38"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	118409	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"15-24 years"	"15-24"	"2024"	"2024"	0	122015	0.0	0.0	0.0
+	"North Dakota"	"38"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	0	122015	0.0	0.0	0.0
+	"North Dakota"	"38"	"25-34 years"	"25-34"	"2023"	"2023"	13	109513	11.9	6.3	20.3
+	"North Dakota"	"38"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	111765	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	111765	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	102608	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	105116	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	105116	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	79137	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	80582	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	80582	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"55-64 years"	"55-64"	"2023"	"2023"	0	87052	0.0	0.0	0.0
+	"North Dakota"	"38"	"55-64 years"	"55-64"	"2024"	"2024"	0	85355	0.0	0.0	0.0
+	"North Dakota"	"38"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	0	85355	0.0	0.0	0.0
+	"North Dakota"	"38"	"65-74 years"	"65-74"	"2023"	"2023"	0	77525	0.0	0.0	0.0
+	"North Dakota"	"38"	"65-74 years"	"65-74"	"2024"	"2024"	0	79506	0.0	0.0	0.0
+	"North Dakota"	"38"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	79506	Suppressed	Suppressed	Suppressed
+	"North Dakota"	"38"	"75-84 years"	"75-84"	"2023"	"2023"	0	38256	0.0	0.0	0.0
+	"North Dakota"	"38"	"75-84 years"	"75-84"	"2024"	"2024"	0	40347	0.0	0.0	0.0
+	"North Dakota"	"38"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	40347	0.0	0.0	0.0
+	"North Dakota"	"38"	"85+ years"	"85+"	"2023"	"2023"	0	17535	0.0	0.0	0.0
+	"North Dakota"	"38"	"85+ years"	"85+"	"2024"	"2024"	0	17911	0.0	0.0	0.0
+	"North Dakota"	"38"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	17911	0.0	0.0	0.0
+	"North Dakota"	"38"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"North Dakota"	"38"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	128059	Suppressed	Suppressed	Suppressed
+	"Ohio"	"39"	"< 1 year"	"1"	"2024"	"2024"	0	126011	0.0	0.0	0.0
+	"Ohio"	"39"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	126011	0.0	0.0	0.0
+	"Ohio"	"39"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	530634	Suppressed	Suppressed	Suppressed
+	"Ohio"	"39"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	529516	Suppressed	Suppressed	Suppressed
+	"Ohio"	"39"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	529516	0.0	0.0	0.0
+	"Ohio"	"39"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	1450042	Suppressed	Suppressed	Suppressed
+	"Ohio"	"39"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	1448952	Suppressed	Suppressed	Suppressed
+	"Ohio"	"39"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	1448952	0.0	0.0	0.0
+	"Ohio"	"39"	"15-24 years"	"15-24"	"2023"	"2023"	72	1514330	4.8	3.7	6.0
+	"Ohio"	"39"	"15-24 years"	"15-24"	"2024"	"2024"	41	1528230	2.7	1.9	3.6
+	"Ohio"	"39"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	23	1528230	1.5	1.0	2.3
+	"Ohio"	"39"	"25-34 years"	"25-34"	"2023"	"2023"	363	1552263	23.4	21.0	25.8
+	"Ohio"	"39"	"25-34 years"	"25-34"	"2024"	"2024"	204	1575762	12.9	11.2	14.7
+	"Ohio"	"39"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	120	1575762	7.6	6.3	9.0
+	"Ohio"	"39"	"35-44 years"	"35-44"	"2023"	"2023"	543	1484643	36.6	33.5	39.7
+	"Ohio"	"39"	"35-44 years"	"35-44"	"2024"	"2024"	316	1514345	20.9	18.6	23.2
+	"Ohio"	"39"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	190	1514345	12.5	10.8	14.3
+	"Ohio"	"39"	"45-54 years"	"45-54"	"2023"	"2023"	349	1397184	25.0	22.4	27.6
+	"Ohio"	"39"	"45-54 years"	"45-54"	"2024"	"2024"	207	1395739	14.8	12.8	16.9
+	"Ohio"	"39"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	174	1395739	12.5	10.6	14.3
+	"Ohio"	"39"	"55-64 years"	"55-64"	"2023"	"2023"	297	1519830	19.5	17.3	21.8
+	"Ohio"	"39"	"55-64 years"	"55-64"	"2024"	"2024"	170	1495210	11.4	9.7	13.1
+	"Ohio"	"39"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	84	1495210	5.6	4.5	7.0
+	"Ohio"	"39"	"65-74 years"	"65-74"	"2023"	"2023"	82	1313819	6.2	5.0	7.7
+	"Ohio"	"39"	"65-74 years"	"65-74"	"2024"	"2024"	55	1335065	4.1	3.1	5.4
+	"Ohio"	"39"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	51	1335065	3.8	2.8	5.0
+	"Ohio"	"39"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	668583	Suppressed	Suppressed	Suppressed
+	"Ohio"	"39"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	701489	Suppressed	Suppressed	Suppressed
+	"Ohio"	"39"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	701489	Suppressed	Suppressed	Suppressed
+	"Ohio"	"39"	"85+ years"	"85+"	"2023"	"2023"	0	226548	0.0	0.0	0.0
+	"Ohio"	"39"	"85+ years"	"85+"	"2024"	"2024"	0	232985	0.0	0.0	0.0
+	"Ohio"	"39"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	232985	Suppressed	Suppressed	Suppressed
+	"Ohio"	"39"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Ohio"	"39"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	47714	Suppressed	Suppressed	Suppressed
+	"Oklahoma"	"40"	"< 1 year"	"1"	"2024"	"2024"	0	47258	0.0	0.0	0.0
+	"Oklahoma"	"40"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	Suppressed	47258	Suppressed	Suppressed	Suppressed
+	"Oklahoma"	"40"	"1-4 years"	"1-4"	"2023"	"2023"	0	196563	0.0	0.0	0.0
+	"Oklahoma"	"40"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	196875	Suppressed	Suppressed	Suppressed
+	"Oklahoma"	"40"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	196875	0.0	0.0	0.0
+	"Oklahoma"	"40"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	548221	Suppressed	Suppressed	Suppressed
+	"Oklahoma"	"40"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	546134	Suppressed	Suppressed	Suppressed
+	"Oklahoma"	"40"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	546134	0.0	0.0	0.0
+	"Oklahoma"	"40"	"15-24 years"	"15-24"	"2023"	"2023"	15	571866	2.6	1.5	4.3
+	"Oklahoma"	"40"	"15-24 years"	"15-24"	"2024"	"2024"	18	580505	3.1	1.8	4.9
+	"Oklahoma"	"40"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	16	580505	2.8	1.6	4.5
+	"Oklahoma"	"40"	"25-34 years"	"25-34"	"2023"	"2023"	64	547084	11.7	9.0	14.9
+	"Oklahoma"	"40"	"25-34 years"	"25-34"	"2024"	"2024"	43	554443	7.8	5.6	10.4
+	"Oklahoma"	"40"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	74	554443	13.3	10.5	16.8
+	"Oklahoma"	"40"	"35-44 years"	"35-44"	"2023"	"2023"	65	535572	12.1	9.4	15.5
+	"Oklahoma"	"40"	"35-44 years"	"35-44"	"2024"	"2024"	42	544229	7.7	5.6	10.4
+	"Oklahoma"	"40"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	62	544229	11.4	8.7	14.6
+	"Oklahoma"	"40"	"45-54 years"	"45-54"	"2023"	"2023"	45	463111	9.7	7.1	13.0
+	"Oklahoma"	"40"	"45-54 years"	"45-54"	"2024"	"2024"	36	468545	7.7	5.4	10.6
+	"Oklahoma"	"40"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	43	468545	9.2	6.6	12.4
+	"Oklahoma"	"40"	"55-64 years"	"55-64"	"2023"	"2023"	45	470055	9.6	7.0	12.8
+	"Oklahoma"	"40"	"55-64 years"	"55-64"	"2024"	"2024"	21	465521	4.5	2.8	6.9
+	"Oklahoma"	"40"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	19	465521	4.1	2.5	6.4
+	"Oklahoma"	"40"	"65-74 years"	"65-74"	"2023"	"2023"	10	397839	2.5	1.2	4.6
+	"Oklahoma"	"40"	"65-74 years"	"65-74"	"2024"	"2024"	14	405202	3.5	1.9	5.8
+	"Oklahoma"	"40"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	11	405202	2.7	1.4	4.9
+	"Oklahoma"	"40"	"75-84 years"	"75-84"	"2023"	"2023"	0	208447	0.0	0.0	0.0
+	"Oklahoma"	"40"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	216572	Suppressed	Suppressed	Suppressed
+	"Oklahoma"	"40"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	216572	Suppressed	Suppressed	Suppressed
+	"Oklahoma"	"40"	"85+ years"	"85+"	"2023"	"2023"	0	67352	0.0	0.0	0.0
+	"Oklahoma"	"40"	"85+ years"	"85+"	"2024"	"2024"	0	70109	0.0	0.0	0.0
+	"Oklahoma"	"40"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	70109	0.0	0.0	0.0
+	"Oklahoma"	"40"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oklahoma"	"40"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"< 1 year"	"1"	"2023"	"2023"	0	38904	0.0	0.0	0.0
+	"Oregon"	"41"	"< 1 year"	"1"	"2024"	"2024"	0	38672	0.0	0.0	0.0
+	"Oregon"	"41"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	38672	0.0	0.0	0.0
+	"Oregon"	"41"	"1-4 years"	"1-4"	"2023"	"2023"	0	163428	0.0	0.0	0.0
+	"Oregon"	"41"	"1-4 years"	"1-4"	"2024"	"2024"	0	162727	0.0	0.0	0.0
+	"Oregon"	"41"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	162727	0.0	0.0	0.0
+	"Oregon"	"41"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	473272	Suppressed	Suppressed	Suppressed
+	"Oregon"	"41"	"5-14 years"	"5-14"	"2024"	"2024"	0	467516	0.0	0.0	0.0
+	"Oregon"	"41"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	Suppressed	467516	Suppressed	Suppressed	Suppressed
+	"Oregon"	"41"	"15-24 years"	"15-24"	"2023"	"2023"	16	513994	3.1	1.8	5.1
+	"Oregon"	"41"	"15-24 years"	"15-24"	"2024"	"2024"	14	524020	2.7	1.5	4.5
+	"Oregon"	"41"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	10	524020	1.9	0.9	3.5
+	"Oregon"	"41"	"25-34 years"	"25-34"	"2023"	"2023"	68	589392	11.5	9.0	14.6
+	"Oregon"	"41"	"25-34 years"	"25-34"	"2024"	"2024"	93	593377	15.7	12.7	19.2
+	"Oregon"	"41"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	59	593377	9.9	7.6	12.8
+	"Oregon"	"41"	"35-44 years"	"35-44"	"2023"	"2023"	78	596434	13.1	10.3	16.3
+	"Oregon"	"41"	"35-44 years"	"35-44"	"2024"	"2024"	117	606689	19.3	15.8	22.8
+	"Oregon"	"41"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	88	606689	14.5	11.6	17.9
+	"Oregon"	"41"	"45-54 years"	"45-54"	"2023"	"2023"	51	523299	9.7	7.3	12.8
+	"Oregon"	"41"	"45-54 years"	"45-54"	"2024"	"2024"	78	527967	14.8	11.7	18.4
+	"Oregon"	"41"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	61	527967	11.6	8.8	14.8
+	"Oregon"	"41"	"55-64 years"	"55-64"	"2023"	"2023"	46	505361	9.1	6.7	12.1
+	"Oregon"	"41"	"55-64 years"	"55-64"	"2024"	"2024"	66	500599	13.2	10.2	16.8
+	"Oregon"	"41"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	44	500599	8.8	6.4	11.8
+	"Oregon"	"41"	"65-74 years"	"65-74"	"2023"	"2023"	16	490942	3.3	1.9	5.3
+	"Oregon"	"41"	"65-74 years"	"65-74"	"2024"	"2024"	19	492629	3.9	2.3	6.0
+	"Oregon"	"41"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	26	492629	5.3	3.4	7.7
+	"Oregon"	"41"	"75-84 years"	"75-84"	"2023"	"2023"	0	261324	0.0	0.0	0.0
+	"Oregon"	"41"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	277148	Suppressed	Suppressed	Suppressed
+	"Oregon"	"41"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	277148	Suppressed	Suppressed	Suppressed
+	"Oregon"	"41"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	77008	Suppressed	Suppressed	Suppressed
+	"Oregon"	"41"	"85+ years"	"85+"	"2024"	"2024"	0	81027	0.0	0.0	0.0
+	"Oregon"	"41"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	81027	0.0	0.0	0.0
+	"Oregon"	"41"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oregon"	"41"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	128878	Suppressed	Suppressed	Suppressed
+	"Pennsylvania"	"42"	"< 1 year"	"1"	"2024"	"2024"	0	127300	0.0	0.0	0.0
+	"Pennsylvania"	"42"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	127300	0.0	0.0	0.0
+	"Pennsylvania"	"42"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	537029	Suppressed	Suppressed	Suppressed
+	"Pennsylvania"	"42"	"1-4 years"	"1-4"	"2024"	"2024"	0	536630	0.0	0.0	0.0
+	"Pennsylvania"	"42"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	536630	0.0	0.0	0.0
+	"Pennsylvania"	"42"	"5-14 years"	"5-14"	"2023"	"2023"	0	1480223	0.0	0.0	0.0
+	"Pennsylvania"	"42"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	1480891	Suppressed	Suppressed	Suppressed
+	"Pennsylvania"	"42"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	1480891	0.0	0.0	0.0
+	"Pennsylvania"	"42"	"15-24 years"	"15-24"	"2023"	"2023"	102	1647069	6.2	5.0	7.4
+	"Pennsylvania"	"42"	"15-24 years"	"15-24"	"2024"	"2024"	28	1670695	1.7	1.1	2.4
+	"Pennsylvania"	"42"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	11	1670695	0.7	0.3	1.2
+	"Pennsylvania"	"42"	"25-34 years"	"25-34"	"2023"	"2023"	434	1663164	26.1	23.6	28.5
+	"Pennsylvania"	"42"	"25-34 years"	"25-34"	"2024"	"2024"	189	1675945	11.3	9.7	12.9
+	"Pennsylvania"	"42"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	119	1675945	7.1	5.8	8.4
+	"Pennsylvania"	"42"	"35-44 years"	"35-44"	"2023"	"2023"	514	1649156	31.2	28.5	33.9
+	"Pennsylvania"	"42"	"35-44 years"	"35-44"	"2024"	"2024"	341	1694931	20.1	18.0	22.3
+	"Pennsylvania"	"42"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	232	1694931	13.7	11.9	15.4
+	"Pennsylvania"	"42"	"45-54 years"	"45-54"	"2023"	"2023"	371	1523080	24.4	21.9	26.8
+	"Pennsylvania"	"42"	"45-54 years"	"45-54"	"2024"	"2024"	246	1517511	16.2	14.2	18.2
+	"Pennsylvania"	"42"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	160	1517511	10.5	8.9	12.2
+	"Pennsylvania"	"42"	"55-64 years"	"55-64"	"2023"	"2023"	318	1737410	18.3	16.3	20.3
+	"Pennsylvania"	"42"	"55-64 years"	"55-64"	"2024"	"2024"	181	1708916	10.6	9.0	12.1
+	"Pennsylvania"	"42"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	117	1708916	6.8	5.6	8.1
+	"Pennsylvania"	"42"	"65-74 years"	"65-74"	"2023"	"2023"	90	1507366	6.0	4.8	7.3
+	"Pennsylvania"	"42"	"65-74 years"	"65-74"	"2024"	"2024"	64	1536095	4.2	3.2	5.3
+	"Pennsylvania"	"42"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	35	1536095	2.3	1.6	3.2
+	"Pennsylvania"	"42"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	795815	Suppressed	Suppressed	Suppressed
+	"Pennsylvania"	"42"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	831250	Suppressed	Suppressed	Suppressed
+	"Pennsylvania"	"42"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	831250	Suppressed	Suppressed	Suppressed
+	"Pennsylvania"	"42"	"85+ years"	"85+"	"2023"	"2023"	0	292493	0.0	0.0	0.0
+	"Pennsylvania"	"42"	"85+ years"	"85+"	"2024"	"2024"	0	298587	0.0	0.0	0.0
+	"Pennsylvania"	"42"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	298587	0.0	0.0	0.0
+	"Pennsylvania"	"42"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Pennsylvania"	"42"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"< 1 year"	"1"	"2023"	"2023"	0	10018	0.0	0.0	0.0
+	"Rhode Island"	"44"	"< 1 year"	"1"	"2024"	"2024"	0	9966	0.0	0.0	0.0
+	"Rhode Island"	"44"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	9966	0.0	0.0	0.0
+	"Rhode Island"	"44"	"1-4 years"	"1-4"	"2023"	"2023"	0	42192	0.0	0.0	0.0
+	"Rhode Island"	"44"	"1-4 years"	"1-4"	"2024"	"2024"	0	42434	0.0	0.0	0.0
+	"Rhode Island"	"44"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	42434	0.0	0.0	0.0
+	"Rhode Island"	"44"	"5-14 years"	"5-14"	"2023"	"2023"	0	113745	0.0	0.0	0.0
+	"Rhode Island"	"44"	"5-14 years"	"5-14"	"2024"	"2024"	0	114387	0.0	0.0	0.0
+	"Rhode Island"	"44"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	114387	0.0	0.0	0.0
+	"Rhode Island"	"44"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	146694	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	149312	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	0	149312	0.0	0.0	0.0
+	"Rhode Island"	"44"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	150573	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	152318	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	152318	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"35-44 years"	"35-44"	"2023"	"2023"	12	142005	8.5	4.4	14.8
+	"Rhode Island"	"44"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	148111	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	148111	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"45-54 years"	"45-54"	"2023"	"2023"	10	128161	7.8	3.7	14.3
+	"Rhode Island"	"44"	"45-54 years"	"45-54"	"2024"	"2024"	10	127479	7.8	3.8	14.4
+	"Rhode Island"	"44"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	127479	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	151026	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"55-64 years"	"55-64"	"2024"	"2024"	14	149702	9.4	5.1	15.7
+	"Rhode Island"	"44"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	149702	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	123358	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	126561	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	126561	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"75-84 years"	"75-84"	"2023"	"2023"	0	63864	0.0	0.0	0.0
+	"Rhode Island"	"44"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	67206	Suppressed	Suppressed	Suppressed
+	"Rhode Island"	"44"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	67206	0.0	0.0	0.0
+	"Rhode Island"	"44"	"85+ years"	"85+"	"2023"	"2023"	0	24326	0.0	0.0	0.0
+	"Rhode Island"	"44"	"85+ years"	"85+"	"2024"	"2024"	0	24832	0.0	0.0	0.0
+	"Rhode Island"	"44"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	24832	0.0	0.0	0.0
+	"Rhode Island"	"44"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Rhode Island"	"44"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"< 1 year"	"1"	"2023"	"2023"	0	57279	0.0	0.0	0.0
+	"South Carolina"	"45"	"< 1 year"	"1"	"2024"	"2024"	Suppressed	57766	Suppressed	Suppressed	Suppressed
+	"South Carolina"	"45"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	57766	0.0	0.0	0.0
+	"South Carolina"	"45"	"1-4 years"	"1-4"	"2023"	"2023"	0	234333	0.0	0.0	0.0
+	"South Carolina"	"45"	"1-4 years"	"1-4"	"2024"	"2024"	0	237956	0.0	0.0	0.0
+	"South Carolina"	"45"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	237956	0.0	0.0	0.0
+	"South Carolina"	"45"	"5-14 years"	"5-14"	"2023"	"2023"	0	641047	0.0	0.0	0.0
+	"South Carolina"	"45"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	641763	Suppressed	Suppressed	Suppressed
+	"South Carolina"	"45"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	641763	0.0	0.0	0.0
+	"South Carolina"	"45"	"15-24 years"	"15-24"	"2023"	"2023"	42	698357	6.0	4.3	8.1
+	"South Carolina"	"45"	"15-24 years"	"15-24"	"2024"	"2024"	29	714339	4.1	2.7	5.8
+	"South Carolina"	"45"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	15	714339	2.1	1.2	3.5
+	"South Carolina"	"45"	"25-34 years"	"25-34"	"2023"	"2023"	192	689486	27.8	23.9	31.8
+	"South Carolina"	"45"	"25-34 years"	"25-34"	"2024"	"2024"	96	703289	13.7	11.1	16.7
+	"South Carolina"	"45"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	74	703289	10.5	8.3	13.2
+	"South Carolina"	"45"	"35-44 years"	"35-44"	"2023"	"2023"	234	671491	34.8	30.4	39.3
+	"South Carolina"	"45"	"35-44 years"	"35-44"	"2024"	"2024"	157	692449	22.7	19.1	26.2
+	"South Carolina"	"45"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	99	692449	14.3	11.6	17.4
+	"South Carolina"	"45"	"45-54 years"	"45-54"	"2023"	"2023"	167	641277	26.0	22.1	30.0
+	"South Carolina"	"45"	"45-54 years"	"45-54"	"2024"	"2024"	105	648117	16.2	13.1	19.3
+	"South Carolina"	"45"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	88	648117	13.6	10.9	16.7
+	"South Carolina"	"45"	"55-64 years"	"55-64"	"2023"	"2023"	133	702354	18.9	15.7	22.2
+	"South Carolina"	"45"	"55-64 years"	"55-64"	"2024"	"2024"	78	706207	11.0	8.7	13.8
+	"South Carolina"	"45"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	56	706207	7.9	6.0	10.3
+	"South Carolina"	"45"	"65-74 years"	"65-74"	"2023"	"2023"	34	619808	5.5	3.8	7.7
+	"South Carolina"	"45"	"65-74 years"	"65-74"	"2024"	"2024"	23	635076	3.6	2.3	5.4
+	"South Carolina"	"45"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	28	635076	4.4	2.9	6.4
+	"South Carolina"	"45"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	328554	Suppressed	Suppressed	Suppressed
+	"South Carolina"	"45"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	348064	Suppressed	Suppressed	Suppressed
+	"South Carolina"	"45"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	348064	Suppressed	Suppressed	Suppressed
+	"South Carolina"	"45"	"85+ years"	"85+"	"2023"	"2023"	0	89569	0.0	0.0	0.0
+	"South Carolina"	"45"	"85+ years"	"85+"	"2024"	"2024"	0	93805	0.0	0.0	0.0
+	"South Carolina"	"45"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	93805	Suppressed	Suppressed	Suppressed
+	"South Carolina"	"45"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Carolina"	"45"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"< 1 year"	"1"	"2023"	"2023"	0	11434	0.0	0.0	0.0
+	"South Dakota"	"46"	"< 1 year"	"1"	"2024"	"2024"	0	11392	0.0	0.0	0.0
+	"South Dakota"	"46"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	11392	0.0	0.0	0.0
+	"South Dakota"	"46"	"1-4 years"	"1-4"	"2023"	"2023"	0	46501	0.0	0.0	0.0
+	"South Dakota"	"46"	"1-4 years"	"1-4"	"2024"	"2024"	0	45952	0.0	0.0	0.0
+	"South Dakota"	"46"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	45952	0.0	0.0	0.0
+	"South Dakota"	"46"	"5-14 years"	"5-14"	"2023"	"2023"	0	125046	0.0	0.0	0.0
+	"South Dakota"	"46"	"5-14 years"	"5-14"	"2024"	"2024"	0	124277	0.0	0.0	0.0
+	"South Dakota"	"46"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	124277	0.0	0.0	0.0
+	"South Dakota"	"46"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	124344	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	125549	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	125549	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	115187	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	115661	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	115661	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	116885	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	117702	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	117702	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	97675	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	99310	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	99310	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	113409	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"55-64 years"	"55-64"	"2024"	"2024"	0	111026	0.0	0.0	0.0
+	"South Dakota"	"46"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	111026	Suppressed	Suppressed	Suppressed
+	"South Dakota"	"46"	"65-74 years"	"65-74"	"2023"	"2023"	0	103464	0.0	0.0	0.0
+	"South Dakota"	"46"	"65-74 years"	"65-74"	"2024"	"2024"	0	105740	0.0	0.0	0.0
+	"South Dakota"	"46"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	0	105740	0.0	0.0	0.0
+	"South Dakota"	"46"	"75-84 years"	"75-84"	"2023"	"2023"	0	46632	0.0	0.0	0.0
+	"South Dakota"	"46"	"75-84 years"	"75-84"	"2024"	"2024"	0	48983	0.0	0.0	0.0
+	"South Dakota"	"46"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	48983	0.0	0.0	0.0
+	"South Dakota"	"46"	"85+ years"	"85+"	"2023"	"2023"	0	18741	0.0	0.0	0.0
+	"South Dakota"	"46"	"85+ years"	"85+"	"2024"	"2024"	0	19077	0.0	0.0	0.0
+	"South Dakota"	"46"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	19077	0.0	0.0	0.0
+	"South Dakota"	"46"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"South Dakota"	"46"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	81959	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"< 1 year"	"1"	"2024"	"2024"	0	83031	0.0	0.0	0.0
+	"Tennessee"	"47"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	83031	0.0	0.0	0.0
+	"Tennessee"	"47"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	329421	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	333151	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	333151	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	874627	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"5-14 years"	"5-14"	"2024"	"2024"	0	879167	0.0	0.0	0.0
+	"Tennessee"	"47"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	Suppressed	879167	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"15-24 years"	"15-24"	"2023"	"2023"	89	919233	9.7	7.8	11.9
+	"Tennessee"	"47"	"15-24 years"	"15-24"	"2024"	"2024"	39	934245	4.2	3.0	5.7
+	"Tennessee"	"47"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	15	934245	1.6	0.9	2.6
+	"Tennessee"	"47"	"25-34 years"	"25-34"	"2023"	"2023"	285	987278	28.9	25.5	32.2
+	"Tennessee"	"47"	"25-34 years"	"25-34"	"2024"	"2024"	164	1003483	16.3	13.8	18.8
+	"Tennessee"	"47"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	104	1003483	10.4	8.4	12.4
+	"Tennessee"	"47"	"35-44 years"	"35-44"	"2023"	"2023"	346	912154	37.9	33.9	41.9
+	"Tennessee"	"47"	"35-44 years"	"35-44"	"2024"	"2024"	225	932419	24.1	21.0	27.3
+	"Tennessee"	"47"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	134	932419	14.4	11.9	16.8
+	"Tennessee"	"47"	"45-54 years"	"45-54"	"2023"	"2023"	257	876661	29.3	25.7	32.9
+	"Tennessee"	"47"	"45-54 years"	"45-54"	"2024"	"2024"	167	880780	19.0	16.1	21.8
+	"Tennessee"	"47"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	108	880780	12.3	9.9	14.6
+	"Tennessee"	"47"	"55-64 years"	"55-64"	"2023"	"2023"	176	903160	19.5	16.6	22.4
+	"Tennessee"	"47"	"55-64 years"	"55-64"	"2024"	"2024"	107	903515	11.8	9.6	14.1
+	"Tennessee"	"47"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	83	903515	9.2	7.3	11.4
+	"Tennessee"	"47"	"65-74 years"	"65-74"	"2023"	"2023"	31	742495	4.2	2.8	5.9
+	"Tennessee"	"47"	"65-74 years"	"65-74"	"2024"	"2024"	33	756187	4.4	3.0	6.1
+	"Tennessee"	"47"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	19	756187	2.5	1.5	3.9
+	"Tennessee"	"47"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	386690	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	404269	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	404269	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"85+ years"	"85+"	"2023"	"2023"	0	112811	0.0	0.0	0.0
+	"Tennessee"	"47"	"85+ years"	"85+"	"2024"	"2024"	0	117503	0.0	0.0	0.0
+	"Tennessee"	"47"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	117503	Suppressed	Suppressed	Suppressed
+	"Tennessee"	"47"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Tennessee"	"47"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	389814	Suppressed	Suppressed	Suppressed
+	"Texas"	"48"	"< 1 year"	"1"	"2024"	"2024"	0	388999	0.0	0.0	0.0
+	"Texas"	"48"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	388999	0.0	0.0	0.0
+	"Texas"	"48"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	1547079	Suppressed	Suppressed	Suppressed
+	"Texas"	"48"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	1588475	Suppressed	Suppressed	Suppressed
+	"Texas"	"48"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	1588475	0.0	0.0	0.0
+	"Texas"	"48"	"5-14 years"	"5-14"	"2023"	"2023"	0	4266554	0.0	0.0	0.0
+	"Texas"	"48"	"5-14 years"	"5-14"	"2024"	"2024"	Suppressed	4307609	Suppressed	Suppressed	Suppressed
+	"Texas"	"48"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	4307609	0.0	0.0	0.0
+	"Texas"	"48"	"15-24 years"	"15-24"	"2023"	"2023"	97	4323772	2.2	1.8	2.7
+	"Texas"	"48"	"15-24 years"	"15-24"	"2024"	"2024"	64	4452315	1.4	1.1	1.8
+	"Texas"	"48"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	43	4452315	1.0	0.7	1.3
+	"Texas"	"48"	"25-34 years"	"25-34"	"2023"	"2023"	204	4401337	4.6	4.0	5.3
+	"Texas"	"48"	"25-34 years"	"25-34"	"2024"	"2024"	156	4549530	3.4	2.9	4.0
+	"Texas"	"48"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	121	4549530	2.7	2.2	3.1
+	"Texas"	"48"	"35-44 years"	"35-44"	"2023"	"2023"	194	4307936	4.5	3.9	5.1
+	"Texas"	"48"	"35-44 years"	"35-44"	"2024"	"2024"	152	4451213	3.4	2.9	4.0
+	"Texas"	"48"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	153	4451213	3.4	2.9	4.0
+	"Texas"	"48"	"45-54 years"	"45-54"	"2023"	"2023"	106	3739360	2.8	2.3	3.4
+	"Texas"	"48"	"45-54 years"	"45-54"	"2024"	"2024"	96	3820067	2.5	2.0	3.1
+	"Texas"	"48"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	90	3820067	2.4	1.9	2.9
+	"Texas"	"48"	"55-64 years"	"55-64"	"2023"	"2023"	70	3339386	2.1	1.6	2.6
+	"Texas"	"48"	"55-64 years"	"55-64"	"2024"	"2024"	47	3369911	1.4	1.0	1.9
+	"Texas"	"48"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	50	3369911	1.5	1.1	2.0
+	"Texas"	"48"	"65-74 years"	"65-74"	"2023"	"2023"	27	2534040	1.1	0.7	1.6
+	"Texas"	"48"	"65-74 years"	"65-74"	"2024"	"2024"	22	2615776	0.8	0.5	1.3
+	"Texas"	"48"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	15	2615776	0.6	0.3	0.9
+	"Texas"	"48"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	1262258	Suppressed	Suppressed	Suppressed
+	"Texas"	"48"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	1335659	Suppressed	Suppressed	Suppressed
+	"Texas"	"48"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	1335659	Suppressed	Suppressed	Suppressed
+	"Texas"	"48"	"85+ years"	"85+"	"2023"	"2023"	0	391765	0.0	0.0	0.0
+	"Texas"	"48"	"85+ years"	"85+"	"2024"	"2024"	0	411277	0.0	0.0	0.0
+	"Texas"	"48"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	411277	Suppressed	Suppressed	Suppressed
+	"Texas"	"48"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Texas"	"48"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"< 1 year"	"1"	"2023"	"2023"	0	45759	0.0	0.0	0.0
+	"Utah"	"49"	"< 1 year"	"1"	"2024"	"2024"	0	45749	0.0	0.0	0.0
+	"Utah"	"49"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	45749	0.0	0.0	0.0
+	"Utah"	"49"	"1-4 years"	"1-4"	"2023"	"2023"	0	185536	0.0	0.0	0.0
+	"Utah"	"49"	"1-4 years"	"1-4"	"2024"	"2024"	0	185238	0.0	0.0	0.0
+	"Utah"	"49"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	185238	0.0	0.0	0.0
+	"Utah"	"49"	"5-14 years"	"5-14"	"2023"	"2023"	0	526841	0.0	0.0	0.0
+	"Utah"	"49"	"5-14 years"	"5-14"	"2024"	"2024"	0	524626	0.0	0.0	0.0
+	"Utah"	"49"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	524626	0.0	0.0	0.0
+	"Utah"	"49"	"15-24 years"	"15-24"	"2023"	"2023"	17	574850	3.0	1.7	4.7
+	"Utah"	"49"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	595940	Suppressed	Suppressed	Suppressed
+	"Utah"	"49"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	595940	Suppressed	Suppressed	Suppressed
+	"Utah"	"49"	"25-34 years"	"25-34"	"2023"	"2023"	48	508841	9.4	7.0	12.5
+	"Utah"	"49"	"25-34 years"	"25-34"	"2024"	"2024"	34	532051	6.4	4.4	8.9
+	"Utah"	"49"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	29	532051	5.5	3.7	7.8
+	"Utah"	"49"	"35-44 years"	"35-44"	"2023"	"2023"	55	464839	11.8	8.9	15.4
+	"Utah"	"49"	"35-44 years"	"35-44"	"2024"	"2024"	44	472629	9.3	6.8	12.5
+	"Utah"	"49"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	49	472629	10.4	7.7	13.7
+	"Utah"	"49"	"45-54 years"	"45-54"	"2023"	"2023"	33	384920	8.6	5.9	12.0
+	"Utah"	"49"	"45-54 years"	"45-54"	"2024"	"2024"	38	401768	9.5	6.7	13.0
+	"Utah"	"49"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	21	401768	5.2	3.2	8.0
+	"Utah"	"49"	"55-64 years"	"55-64"	"2023"	"2023"	31	309012	10.0	6.8	14.2
+	"Utah"	"49"	"55-64 years"	"55-64"	"2024"	"2024"	20	312539	6.4	3.9	9.9
+	"Utah"	"49"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	22	312539	7.0	4.4	10.7
+	"Utah"	"49"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	253707	Suppressed	Suppressed	Suppressed
+	"Utah"	"49"	"65-74 years"	"65-74"	"2024"	"2024"	11	261550	4.2	2.1	7.5
+	"Utah"	"49"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	261550	Suppressed	Suppressed	Suppressed
+	"Utah"	"49"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	126794	Suppressed	Suppressed	Suppressed
+	"Utah"	"49"	"75-84 years"	"75-84"	"2024"	"2024"	0	133700	0.0	0.0	0.0
+	"Utah"	"49"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	133700	Suppressed	Suppressed	Suppressed
+	"Utah"	"49"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	36635	Suppressed	Suppressed	Suppressed
+	"Utah"	"49"	"85+ years"	"85+"	"2024"	"2024"	Suppressed	37823	Suppressed	Suppressed	Suppressed
+	"Utah"	"49"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	37823	0.0	0.0	0.0
+	"Utah"	"49"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Utah"	"49"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"< 1 year"	"1"	"2023"	"2023"	0	5112	0.0	0.0	0.0
+	"Vermont"	"50"	"< 1 year"	"1"	"2024"	"2024"	0	5028	0.0	0.0	0.0
+	"Vermont"	"50"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	5028	0.0	0.0	0.0
+	"Vermont"	"50"	"1-4 years"	"1-4"	"2023"	"2023"	0	22236	0.0	0.0	0.0
+	"Vermont"	"50"	"1-4 years"	"1-4"	"2024"	"2024"	0	21766	0.0	0.0	0.0
+	"Vermont"	"50"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	21766	0.0	0.0	0.0
+	"Vermont"	"50"	"5-14 years"	"5-14"	"2023"	"2023"	0	65200	0.0	0.0	0.0
+	"Vermont"	"50"	"5-14 years"	"5-14"	"2024"	"2024"	0	64243	0.0	0.0	0.0
+	"Vermont"	"50"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	64243	0.0	0.0	0.0
+	"Vermont"	"50"	"15-24 years"	"15-24"	"2023"	"2023"	0	85603	0.0	0.0	0.0
+	"Vermont"	"50"	"15-24 years"	"15-24"	"2024"	"2024"	0	85417	0.0	0.0	0.0
+	"Vermont"	"50"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	0	85417	0.0	0.0	0.0
+	"Vermont"	"50"	"25-34 years"	"25-34"	"2023"	"2023"	Suppressed	77192	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"25-34 years"	"25-34"	"2024"	"2024"	0	77063	0.0	0.0	0.0
+	"Vermont"	"50"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	0	77063	0.0	0.0	0.0
+	"Vermont"	"50"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	80817	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	81886	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	81886	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	76367	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	76024	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	76024	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"55-64 years"	"55-64"	"2023"	"2023"	0	91814	0.0	0.0	0.0
+	"Vermont"	"50"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	89445	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	89445	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"65-74 years"	"65-74"	"2023"	"2023"	0	85541	0.0	0.0	0.0
+	"Vermont"	"50"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	86678	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	0	86678	0.0	0.0	0.0
+	"Vermont"	"50"	"75-84 years"	"75-84"	"2023"	"2023"	0	44105	0.0	0.0	0.0
+	"Vermont"	"50"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	46791	Suppressed	Suppressed	Suppressed
+	"Vermont"	"50"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	46791	0.0	0.0	0.0
+	"Vermont"	"50"	"85+ years"	"85+"	"2023"	"2023"	0	13477	0.0	0.0	0.0
+	"Vermont"	"50"	"85+ years"	"85+"	"2024"	"2024"	0	14152	0.0	0.0	0.0
+	"Vermont"	"50"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	14152	0.0	0.0	0.0
+	"Vermont"	"50"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Vermont"	"50"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"< 1 year"	"1"	"2023"	"2023"	0	95290	0.0	0.0	0.0
+	"Virginia"	"51"	"< 1 year"	"1"	"2024"	"2024"	0	93267	0.0	0.0	0.0
+	"Virginia"	"51"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	93267	0.0	0.0	0.0
+	"Virginia"	"51"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	390656	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"1-4 years"	"1-4"	"2024"	"2024"	0	389615	0.0	0.0	0.0
+	"Virginia"	"51"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	389615	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"5-14 years"	"5-14"	"2023"	"2023"	0	1056419	0.0	0.0	0.0
+	"Virginia"	"51"	"5-14 years"	"5-14"	"2024"	"2024"	0	1059900	0.0	0.0	0.0
+	"Virginia"	"51"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	1059900	0.0	0.0	0.0
+	"Virginia"	"51"	"15-24 years"	"15-24"	"2023"	"2023"	11	1140788	1.0	0.5	1.7
+	"Virginia"	"51"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	1155379	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	1155379	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"25-34 years"	"25-34"	"2023"	"2023"	44	1171287	3.8	2.7	5.0
+	"Virginia"	"51"	"25-34 years"	"25-34"	"2024"	"2024"	22	1183908	1.9	1.2	2.8
+	"Virginia"	"51"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	17	1183908	1.4	0.8	2.3
+	"Virginia"	"51"	"35-44 years"	"35-44"	"2023"	"2023"	48	1185567	4.0	3.0	5.4
+	"Virginia"	"51"	"35-44 years"	"35-44"	"2024"	"2024"	39	1207640	3.2	2.3	4.4
+	"Virginia"	"51"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	15	1207640	1.2	0.7	2.0
+	"Virginia"	"51"	"45-54 years"	"45-54"	"2023"	"2023"	25	1075254	2.3	1.5	3.4
+	"Virginia"	"51"	"45-54 years"	"45-54"	"2024"	"2024"	30	1079002	2.8	1.9	4.0
+	"Virginia"	"51"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	14	1079002	1.3	0.7	2.2
+	"Virginia"	"51"	"55-64 years"	"55-64"	"2023"	"2023"	25	1101558	2.3	1.5	3.4
+	"Virginia"	"51"	"55-64 years"	"55-64"	"2024"	"2024"	19	1095371	1.7	1.0	2.7
+	"Virginia"	"51"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	13	1095371	1.2	0.6	2.0
+	"Virginia"	"51"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	876869	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"65-74 years"	"65-74"	"2024"	"2024"	Suppressed	894161	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	894161	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	472393	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	496314	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	496314	0.0	0.0	0.0
+	"Virginia"	"51"	"85+ years"	"85+"	"2023"	"2023"	Suppressed	149617	Suppressed	Suppressed	Suppressed
+	"Virginia"	"51"	"85+ years"	"85+"	"2024"	"2024"	0	156638	0.0	0.0	0.0
+	"Virginia"	"51"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	156638	0.0	0.0	0.0
+	"Virginia"	"51"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Virginia"	"51"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"< 1 year"	"1"	"2023"	"2023"	0	82456	0.0	0.0	0.0
+	"Washington"	"53"	"< 1 year"	"1"	"2024"	"2024"	Suppressed	82846	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	Suppressed	82846	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	338671	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"1-4 years"	"1-4"	"2024"	"2024"	Suppressed	341887	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	Suppressed	341887	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"5-14 years"	"5-14"	"2023"	"2023"	Suppressed	933768	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"5-14 years"	"5-14"	"2024"	"2024"	0	932921	0.0	0.0	0.0
+	"Washington"	"53"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	Suppressed	932921	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"15-24 years"	"15-24"	"2023"	"2023"	103	949001	10.9	8.8	12.9
+	"Washington"	"53"	"15-24 years"	"15-24"	"2024"	"2024"	68	972558	7.0	5.4	8.9
+	"Washington"	"53"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	58	972558	6.0	4.5	7.7
+	"Washington"	"53"	"25-34 years"	"25-34"	"2023"	"2023"	371	1183601	31.3	28.2	34.5
+	"Washington"	"53"	"25-34 years"	"25-34"	"2024"	"2024"	326	1214807	26.8	23.9	29.7
+	"Washington"	"53"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	261	1214807	21.5	18.9	24.1
+	"Washington"	"53"	"35-44 years"	"35-44"	"2023"	"2023"	474	1132655	41.8	38.1	45.6
+	"Washington"	"53"	"35-44 years"	"35-44"	"2024"	"2024"	455	1171359	38.8	35.3	42.4
+	"Washington"	"53"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	408	1171359	34.8	31.5	38.2
+	"Washington"	"53"	"45-54 years"	"45-54"	"2023"	"2023"	377	933407	40.4	36.3	44.5
+	"Washington"	"53"	"45-54 years"	"45-54"	"2024"	"2024"	318	943217	33.7	30.0	37.4
+	"Washington"	"53"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	318	943217	33.7	30.0	37.4
+	"Washington"	"53"	"55-64 years"	"55-64"	"2023"	"2023"	347	921562	37.7	33.7	41.6
+	"Washington"	"53"	"55-64 years"	"55-64"	"2024"	"2024"	339	918996	36.9	33.0	40.8
+	"Washington"	"53"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	291	918996	31.7	28.0	35.3
+	"Washington"	"53"	"65-74 years"	"65-74"	"2023"	"2023"	112	800441	14.0	11.4	16.6
+	"Washington"	"53"	"65-74 years"	"65-74"	"2024"	"2024"	104	813059	12.8	10.3	15.2
+	"Washington"	"53"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	101	813059	12.4	10.0	14.8
+	"Washington"	"53"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	410176	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	434088	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	434088	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"85+ years"	"85+"	"2023"	"2023"	0	127142	0.0	0.0	0.0
+	"Washington"	"53"	"85+ years"	"85+"	"2024"	"2024"	0	132442	0.0	0.0	0.0
+	"Washington"	"53"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	Suppressed	132442	Suppressed	Suppressed	Suppressed
+	"Washington"	"53"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Washington"	"53"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"< 1 year"	"1"	"2023"	"2023"	0	17135	0.0	0.0	0.0
+	"West Virginia"	"54"	"< 1 year"	"1"	"2024"	"2024"	0	16528	0.0	0.0	0.0
+	"West Virginia"	"54"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	16528	0.0	0.0	0.0
+	"West Virginia"	"54"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	70264	Suppressed	Suppressed	Suppressed
+	"West Virginia"	"54"	"1-4 years"	"1-4"	"2024"	"2024"	0	69592	0.0	0.0	0.0
+	"West Virginia"	"54"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	69592	0.0	0.0	0.0
+	"West Virginia"	"54"	"5-14 years"	"5-14"	"2023"	"2023"	0	198702	0.0	0.0	0.0
+	"West Virginia"	"54"	"5-14 years"	"5-14"	"2024"	"2024"	0	196251	0.0	0.0	0.0
+	"West Virginia"	"54"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	196251	0.0	0.0	0.0
+	"West Virginia"	"54"	"15-24 years"	"15-24"	"2023"	"2023"	21	221416	9.5	5.9	14.5
+	"West Virginia"	"54"	"15-24 years"	"15-24"	"2024"	"2024"	11	222296	4.9	2.5	8.9
+	"West Virginia"	"54"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	222296	Suppressed	Suppressed	Suppressed
+	"West Virginia"	"54"	"25-34 years"	"25-34"	"2023"	"2023"	117	214074	54.7	44.8	64.6
+	"West Virginia"	"54"	"25-34 years"	"25-34"	"2024"	"2024"	38	215471	17.6	12.5	24.2
+	"West Virginia"	"54"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	25	215471	11.6	7.5	17.1
+	"West Virginia"	"54"	"35-44 years"	"35-44"	"2023"	"2023"	159	210206	75.6	63.9	87.4
+	"West Virginia"	"54"	"35-44 years"	"35-44"	"2024"	"2024"	94	209822	44.8	36.2	54.8
+	"West Virginia"	"54"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	52	209822	24.8	18.5	32.5
+	"West Virginia"	"54"	"45-54 years"	"45-54"	"2023"	"2023"	126	222259	56.7	46.8	66.6
+	"West Virginia"	"54"	"45-54 years"	"45-54"	"2024"	"2024"	52	221143	23.5	17.6	30.8
+	"West Virginia"	"54"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	57	221143	25.8	19.5	33.4
+	"West Virginia"	"54"	"55-64 years"	"55-64"	"2023"	"2023"	86	235336	36.5	29.2	45.1
+	"West Virginia"	"54"	"55-64 years"	"55-64"	"2024"	"2024"	45	231430	19.4	14.2	26.0
+	"West Virginia"	"54"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	32	231430	13.8	9.5	19.5
+	"West Virginia"	"54"	"65-74 years"	"65-74"	"2023"	"2023"	25	224099	11.2	7.2	16.5
+	"West Virginia"	"54"	"65-74 years"	"65-74"	"2024"	"2024"	11	223947	4.9	2.5	8.8
+	"West Virginia"	"54"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	13	223947	5.8	3.1	9.9
+	"West Virginia"	"54"	"75-84 years"	"75-84"	"2023"	"2023"	Suppressed	119555	Suppressed	Suppressed	Suppressed
+	"West Virginia"	"54"	"75-84 years"	"75-84"	"2024"	"2024"	0	124879	0.0	0.0	0.0
+	"West Virginia"	"54"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	124879	Suppressed	Suppressed	Suppressed
+	"West Virginia"	"54"	"85+ years"	"85+"	"2023"	"2023"	0	37025	0.0	0.0	0.0
+	"West Virginia"	"54"	"85+ years"	"85+"	"2024"	"2024"	Suppressed	38620	Suppressed	Suppressed	Suppressed
+	"West Virginia"	"54"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	38620	0.0	0.0	0.0
+	"West Virginia"	"54"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"West Virginia"	"54"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	59547	Suppressed	Suppressed	Suppressed
+	"Wisconsin"	"55"	"< 1 year"	"1"	"2024"	"2024"	0	59096	0.0	0.0	0.0
+	"Wisconsin"	"55"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	59096	0.0	0.0	0.0
+	"Wisconsin"	"55"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	250827	Suppressed	Suppressed	Suppressed
+	"Wisconsin"	"55"	"1-4 years"	"1-4"	"2024"	"2024"	0	248772	0.0	0.0	0.0
+	"Wisconsin"	"55"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	248772	0.0	0.0	0.0
+	"Wisconsin"	"55"	"5-14 years"	"5-14"	"2023"	"2023"	0	703639	0.0	0.0	0.0
+	"Wisconsin"	"55"	"5-14 years"	"5-14"	"2024"	"2024"	0	697958	0.0	0.0	0.0
+	"Wisconsin"	"55"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	697958	0.0	0.0	0.0
+	"Wisconsin"	"55"	"15-24 years"	"15-24"	"2023"	"2023"	18	787515	2.3	1.4	3.6
+	"Wisconsin"	"55"	"15-24 years"	"15-24"	"2024"	"2024"	11	799726	1.4	0.7	2.5
+	"Wisconsin"	"55"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	799726	Suppressed	Suppressed	Suppressed
+	"Wisconsin"	"55"	"25-34 years"	"25-34"	"2023"	"2023"	86	739843	11.6	9.3	14.4
+	"Wisconsin"	"55"	"25-34 years"	"25-34"	"2024"	"2024"	49	754684	6.5	4.8	8.6
+	"Wisconsin"	"55"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	27	754684	3.6	2.4	5.2
+	"Wisconsin"	"55"	"35-44 years"	"35-44"	"2023"	"2023"	125	749317	16.7	13.8	19.6
+	"Wisconsin"	"55"	"35-44 years"	"35-44"	"2024"	"2024"	66	755004	8.7	6.8	11.1
+	"Wisconsin"	"55"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	46	755004	6.1	4.5	8.1
+	"Wisconsin"	"55"	"45-54 years"	"45-54"	"2023"	"2023"	83	688762	12.1	9.6	14.9
+	"Wisconsin"	"55"	"45-54 years"	"45-54"	"2024"	"2024"	62	689311	9.0	6.9	11.5
+	"Wisconsin"	"55"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	30	689311	4.4	2.9	6.2
+	"Wisconsin"	"55"	"55-64 years"	"55-64"	"2023"	"2023"	72	801703	9.0	7.0	11.3
+	"Wisconsin"	"55"	"55-64 years"	"55-64"	"2024"	"2024"	41	787691	5.2	3.7	7.1
+	"Wisconsin"	"55"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	23	787691	2.9	1.9	4.4
+	"Wisconsin"	"55"	"65-74 years"	"65-74"	"2023"	"2023"	17	680227	2.5	1.5	4.0
+	"Wisconsin"	"55"	"65-74 years"	"65-74"	"2024"	"2024"	13	696633	1.9	1.0	3.2
+	"Wisconsin"	"55"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	10	696633	1.4	0.7	2.6
+	"Wisconsin"	"55"	"75-84 years"	"75-84"	"2023"	"2023"	0	335542	0.0	0.0	0.0
+	"Wisconsin"	"55"	"75-84 years"	"75-84"	"2024"	"2024"	0	354163	0.0	0.0	0.0
+	"Wisconsin"	"55"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	Suppressed	354163	Suppressed	Suppressed	Suppressed
+	"Wisconsin"	"55"	"85+ years"	"85+"	"2023"	"2023"	0	114033	0.0	0.0	0.0
+	"Wisconsin"	"55"	"85+ years"	"85+"	"2024"	"2024"	0	117937	0.0	0.0	0.0
+	"Wisconsin"	"55"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	117937	0.0	0.0	0.0
+	"Wisconsin"	"55"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wisconsin"	"55"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"< 1 year"	"1"	"2023"	"2023"	0	5847	0.0	0.0	0.0
+	"Wyoming"	"56"	"< 1 year"	"1"	"2024"	"2024"	0	5979	0.0	0.0	0.0
+	"Wyoming"	"56"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	5979	0.0	0.0	0.0
+	"Wyoming"	"56"	"1-4 years"	"1-4"	"2023"	"2023"	0	24938	0.0	0.0	0.0
+	"Wyoming"	"56"	"1-4 years"	"1-4"	"2024"	"2024"	0	24760	0.0	0.0	0.0
+	"Wyoming"	"56"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	24760	0.0	0.0	0.0
+	"Wyoming"	"56"	"5-14 years"	"5-14"	"2023"	"2023"	0	73850	0.0	0.0	0.0
+	"Wyoming"	"56"	"5-14 years"	"5-14"	"2024"	"2024"	0	72322	0.0	0.0	0.0
+	"Wyoming"	"56"	"5-14 years"	"5-14"	"2025 (provisional)"	"2025"	0	72322	0.0	0.0	0.0
+	"Wyoming"	"56"	"15-24 years"	"15-24"	"2023"	"2023"	Suppressed	78353	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"15-24 years"	"15-24"	"2024"	"2024"	Suppressed	79640	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"15-24 years"	"15-24"	"2025 (provisional)"	"2025"	Suppressed	79640	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"25-34 years"	"25-34"	"2023"	"2023"	10	72813	13.7	6.6	25.3
+	"Wyoming"	"56"	"25-34 years"	"25-34"	"2024"	"2024"	Suppressed	73033	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"25-34 years"	"25-34"	"2025 (provisional)"	"2025"	Suppressed	73033	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"35-44 years"	"35-44"	"2023"	"2023"	Suppressed	78363	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"35-44 years"	"35-44"	"2024"	"2024"	Suppressed	78713	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"35-44 years"	"35-44"	"2025 (provisional)"	"2025"	Suppressed	78713	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"45-54 years"	"45-54"	"2023"	"2023"	Suppressed	66440	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"45-54 years"	"45-54"	"2024"	"2024"	Suppressed	67450	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"45-54 years"	"45-54"	"2025 (provisional)"	"2025"	Suppressed	67450	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"55-64 years"	"55-64"	"2023"	"2023"	Suppressed	71588	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"55-64 years"	"55-64"	"2024"	"2024"	Suppressed	70053	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"55-64 years"	"55-64"	"2025 (provisional)"	"2025"	Suppressed	70053	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"65-74 years"	"65-74"	"2023"	"2023"	Suppressed	69033	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"65-74 years"	"65-74"	"2024"	"2024"	0	70557	0.0	0.0	0.0
+	"Wyoming"	"56"	"65-74 years"	"65-74"	"2025 (provisional)"	"2025"	Suppressed	70557	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"75-84 years"	"75-84"	"2023"	"2023"	0	32461	0.0	0.0	0.0
+	"Wyoming"	"56"	"75-84 years"	"75-84"	"2024"	"2024"	Suppressed	34327	Suppressed	Suppressed	Suppressed
+	"Wyoming"	"56"	"75-84 years"	"75-84"	"2025 (provisional)"	"2025"	0	34327	0.0	0.0	0.0
+	"Wyoming"	"56"	"85+ years"	"85+"	"2023"	"2023"	0	10371	0.0	0.0	0.0
+	"Wyoming"	"56"	"85+ years"	"85+"	"2024"	"2024"	0	10784	0.0	0.0	0.0
+	"Wyoming"	"56"	"85+ years"	"85+"	"2025 (provisional)"	"2025"	0	10784	0.0	0.0	0.0
+	"Wyoming"	"56"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Wyoming"	"56"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+"---"
+"Dataset: Provisional Mortality Statistics, 2018 through Last Week"
+"Query Parameters:"
+"Title: provisional_state_annual_2023_2025_t50_9_and_t40_4"
+"MCD - ICD-10 Codes: T50.9 (Other and unspecified drugs, medicaments and biological substances)"
+"MCD - ICD-10 Codes: AND"
+"MCD - ICD-10 Codes: T40.4 (Other synthetic narcotics)"
+"UCD - Drug/Alcohol Induced Causes: Drug poisonings (overdose) Unintentional (X40-X44); Drug poisonings (overdose) Suicide"
+"(X60-X64); Drug poisonings (overdose) Homicide (X85); Drug poisonings (overdose) Undetermined (Y10-Y14)"
+"Year/Month: 2023; 2024; 2025 (provisional)"
+"Group By: Residence State (without Puerto Rico); Ten-Year Age Groups; Year"
+"Show Totals: Disabled"
+"Show Zero Values: True"
+"Show Suppressed: True"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/mcd-provisional.html for more information."
+"---"
+"Query Date: Dec 2, 2026 5:17:12 AM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Provisional Mortality on CDC WONDER Online Database. Data are from the final Multiple Cause of Death Files, 2018-2024,"
+"and from provisional data for years 2025 and later, as compiled from data provided by the 57 vital statistics jurisdictions"
+"through the Vital Statistics Cooperative Program. Accessed at http://wonder.cdc.gov/mcd-icd10-provisional.html on Dec 2, 2026"
+"5:17:12 AM"
+"---"
+Messages:
+"1. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"---"
+Caveats:
+"1. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Assurance of Confidentiality."
+"2. Deaths of persons with Age ""Not Stated"" are included in ""All"" counts and rates, but are not distributed among age groups,"
+"so are not included in age-specific counts, age-specific rates or in any age-adjusted rates. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Not Stated."
+"3. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Confidence-Intervals."
+"4. The population estimates for years 2022 - 2026 are from separate series of estimates based on the Modified Blended Base"
+"produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The Modified Blended Base consists of"
+"the blend of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020"
+"Census data from the internal Census Edited File (CEF). Each subsequent series of estimates adjusts the methodology. The"
+"population figures for years 2024 and later are single-race estimates of the July 1 resident population, from the Vintage 2024"
+"postcensal series released by the Census Bureau on June 26, 2025. The population figures for year 2023 are single-race estimates"
+"of the July 1 resident population, from the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. The"
+"population figures for year 2022 are single-race estimates of the July 1 resident population, from the Vintage 2022 postcensal"
+"series released by the Census Bureau on June 22, 2023. The population figures for year 2021 are single-race estimates of the"
+"July 1 resident population, based on the Blended Base produced by the US Census Bureau in lieu of the April 1, 2020 decennial"
+"population count, from the Vintage 2021 postcensal series released by the Census Bureau on June 30, 2022. The population figures"
+"for year 2020 are single-race estimates of the July 1 resident population, from the Vintage 2020 postcensal series based on"
+"April 2010 Census, released by the Census Bureau on July 27, 2021. The population figures for year 2019 are single-race"
+"estimates of the July 1 resident population, from the Vintage 2019 postcensal series based on April 2010 Census, released by the"
+"Census Bureau on June 25, 2020. The population figures for year 2018 are single-race estimates of the July 1 resident"
+"population, from the Vintage 2018 postcensal series based on April 2010 Census, released by the Census Bureau on June 20, 2019."
+"The July 1, 2020 annual Puerto Rico municipio resident population estimates by age and sex from the Census Bureau's ""Vintage"
+"2020"" postcensal series released by the Census Bureau on June 17, 2021 are denominators for calculating rates for deaths of"
+"Puerto Rico residents in year 2020. The July 1, 2021 annual Puerto Rico municipio resident population estimates by age and sex"
+"from the Census Bureau's ""Vintage 2021"" postcensal series released by the Census Bureau on June 30, 2022 are denominators for"
+"calculating rates for deaths of Puerto Rico residents in year 2021. The July 1, 2022 annual Puerto Rico municipio resident"
+"population estimates by age and sex from the Census Bureau's ""Vintage 2022"" postcensal series released by the Census Bureau on"
+"June 22, 2023 are denominators for calculating rates for deaths of Puerto Rico residents in year 2022. The July 1, 2023 annual"
+"Puerto Rico municipio resident population estimates by age and sex from the Census Bureau's ""Vintage 2023"" postcensal series"
+"released by the Census Bureau on June 27, 2024 are denominators for calculating rates for deaths of Puerto Rico residents in"
+"year 2023, and for the provisional mortality updates for deaths of Puerto Rico residents in year 2024 and later. Population"
+"denominators are also updated annually for prior vintages, therefore death rates may differ slightly from the previously"
+"published numbers in NVSR Deaths: Final Data for 2020-2022. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Dates-of-Population-Updates."
+"5. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Age"
+"Group."
+"6. Connecticut population estimates for 2022 and later years are reported for 9 planning regions as county equivalent areas,"
+"instead of the former 8 legacy counties in the Vintage 2022 postcensal series released by the Census Bureau on June 22, 2023,"
+"and in the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. Populations estimates for the former"
+"counties are not available for 2022 and later years. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Connecticut-2022."
+"7. After the creation of the final 2023 dataset, North Carolina updated the cause of death information for over 900 death"
+"certificates to include a cause of death code indicating drug overdose (ICD-10 underlying cause-of-death codes: X40-X44,"
+"X60-X64, X85, and Y10-Y14). Jurisdictions can continue to update death certificates after the closing of the mortality file. As"
+"a result, users should consider that the actual death count for drug overdose deaths for North Carolina in 2023 is over 4,400"
+"deaths, with a crude rate of approximately 41.0 per 100,000 population, and an age-adjusted rate of approximately 42.1 per"
+"100,000 population. These deaths will not be updated on the final mortality datasets."
+"8. Deaths of US and Puerto Rico residents are reported here. US totals include deaths for US residents that died in the US."
+"Puerto Rico death totals include only deaths for Puerto Rican residents that died in Puerto Rico. The number of deaths reported"
+"on CDC WONDER may differ from other reports due to the exclusion of deaths of persons residing outside the US and Puerto Rico."
+"9. Changes to cause of death classification affect reporting trends. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#ICD-10 Changes."
+"10. Deaths occurring through November 21, 2026 as of November 29, 2026."

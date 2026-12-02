@@ -1,0 +1,510 @@
+"Notes"	"Hispanic Origin"	"Hispanic Origin Code"	"Sex"	"Sex Code"	"Five-Year Age Groups"	"Five-Year Age Groups Code"	"Year"	"Year Code"	Deaths	Population	Crude Rate	Crude Rate Lower 95% Confidence Interval	Crude Rate Upper 95% Confidence Interval
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"< 1 year"	"1"	"2023"	"2023"	0	10389	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"< 1 year"	"1"	"2024"	"2024"	0	11349	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	11349	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"1-4 years"	"1-4"	"2023"	"2023"	Suppressed	41248	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"1-4 years"	"1-4"	"2024"	"2024"	0	44759	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	44759	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"5-9 years"	"5-9"	"2023"	"2023"	0	49567	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"5-9 years"	"5-9"	"2024"	"2024"	0	52007	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"5-9 years"	"5-9"	"2025 (provisional)"	"2025"	0	52007	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"10-14 years"	"10-14"	"2023"	"2023"	0	43270	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"10-14 years"	"10-14"	"2024"	"2024"	0	45416	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"10-14 years"	"10-14"	"2025 (provisional)"	"2025"	0	45416	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"15-19 years"	"15-19"	"2023"	"2023"	Suppressed	39347	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"15-19 years"	"15-19"	"2024"	"2024"	Suppressed	41652	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"15-19 years"	"15-19"	"2025 (provisional)"	"2025"	Suppressed	41652	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"20-24 years"	"20-24"	"2023"	"2023"	Suppressed	34455	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"20-24 years"	"20-24"	"2024"	"2024"	Suppressed	36847	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"20-24 years"	"20-24"	"2025 (provisional)"	"2025"	Suppressed	36847	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"25-29 years"	"25-29"	"2023"	"2023"	Suppressed	33103	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"25-29 years"	"25-29"	"2024"	"2024"	Suppressed	35793	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"25-29 years"	"25-29"	"2025 (provisional)"	"2025"	Suppressed	35793	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"30-34 years"	"30-34"	"2023"	"2023"	Suppressed	34983	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"30-34 years"	"30-34"	"2024"	"2024"	0	36753	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"30-34 years"	"30-34"	"2025 (provisional)"	"2025"	Suppressed	36753	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"35-39 years"	"35-39"	"2023"	"2023"	Suppressed	31944	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"35-39 years"	"35-39"	"2024"	"2024"	Suppressed	34274	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"35-39 years"	"35-39"	"2025 (provisional)"	"2025"	Suppressed	34274	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"40-44 years"	"40-44"	"2023"	"2023"	Suppressed	30959	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"40-44 years"	"40-44"	"2024"	"2024"	Suppressed	32412	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"40-44 years"	"40-44"	"2025 (provisional)"	"2025"	Suppressed	32412	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"45-49 years"	"45-49"	"2023"	"2023"	Suppressed	27409	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"45-49 years"	"45-49"	"2024"	"2024"	Suppressed	28885	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"45-49 years"	"45-49"	"2025 (provisional)"	"2025"	Suppressed	28885	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"50-54 years"	"50-54"	"2023"	"2023"	Suppressed	24053	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"50-54 years"	"50-54"	"2024"	"2024"	Suppressed	24835	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"50-54 years"	"50-54"	"2025 (provisional)"	"2025"	0	24835	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"55-59 years"	"55-59"	"2023"	"2023"	Suppressed	19967	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"55-59 years"	"55-59"	"2024"	"2024"	0	20940	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"55-59 years"	"55-59"	"2025 (provisional)"	"2025"	Suppressed	20940	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"60-64 years "	"60-64"	"2023"	"2023"	0	16826	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"60-64 years "	"60-64"	"2024"	"2024"	0	17787	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"60-64 years "	"60-64"	"2025 (provisional)"	"2025"	0	17787	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"65-69 years"	"65-69"	"2023"	"2023"	0	12527	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"65-69 years"	"65-69"	"2024"	"2024"	Suppressed	13411	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"65-69 years"	"65-69"	"2025 (provisional)"	"2025"	Suppressed	13411	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"70-74 years"	"70-74"	"2023"	"2023"	0	8771	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"70-74 years"	"70-74"	"2024"	"2024"	0	9525	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"70-74 years"	"70-74"	"2025 (provisional)"	"2025"	0	9525	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"75-79 years"	"75-79"	"2023"	"2023"	0	5784	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"75-79 years"	"75-79"	"2024"	"2024"	0	6347	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"75-79 years"	"75-79"	"2025 (provisional)"	"2025"	0	6347	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"80-84 years"	"80-84"	"2023"	"2023"	0	3471	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"80-84 years"	"80-84"	"2024"	"2024"	0	3768	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"80-84 years"	"80-84"	"2025 (provisional)"	"2025"	0	3768	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"85-89 years"	"85-89"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"85-89 years"	"85-89"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"85-89 years"	"85-89"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"90-94 years"	"90-94"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"90-94 years"	"90-94"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"90-94 years"	"90-94"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"95-99 years"	"95-99"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"95-99 years"	"95-99"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"95-99 years"	"95-99"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"100+ years"	"100+"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"100+ years"	"100+"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"100+ years"	"100+"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Female"	"F"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"< 1 year"	"1"	"2023"	"2023"	0	11134	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"< 1 year"	"1"	"2024"	"2024"	0	11942	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	Suppressed	11942	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"1-4 years"	"1-4"	"2023"	"2023"	0	43374	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"1-4 years"	"1-4"	"2024"	"2024"	0	46344	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	46344	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"5-9 years"	"5-9"	"2023"	"2023"	0	51808	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"5-9 years"	"5-9"	"2024"	"2024"	0	54520	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"5-9 years"	"5-9"	"2025 (provisional)"	"2025"	0	54520	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"10-14 years"	"10-14"	"2023"	"2023"	0	45229	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"10-14 years"	"10-14"	"2024"	"2024"	Suppressed	47628	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"10-14 years"	"10-14"	"2025 (provisional)"	"2025"	0	47628	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"15-19 years"	"15-19"	"2023"	"2023"	0	41268	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"15-19 years"	"15-19"	"2024"	"2024"	Suppressed	43930	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"15-19 years"	"15-19"	"2025 (provisional)"	"2025"	0	43930	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"20-24 years"	"20-24"	"2023"	"2023"	Suppressed	35960	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"20-24 years"	"20-24"	"2024"	"2024"	Suppressed	38596	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"20-24 years"	"20-24"	"2025 (provisional)"	"2025"	Suppressed	38596	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"25-29 years"	"25-29"	"2023"	"2023"	13	33811	38.4	20.5	65.7
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"25-29 years"	"25-29"	"2024"	"2024"	Suppressed	36148	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"25-29 years"	"25-29"	"2025 (provisional)"	"2025"	Suppressed	36148	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"30-34 years"	"30-34"	"2023"	"2023"	Suppressed	35687	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"30-34 years"	"30-34"	"2024"	"2024"	Suppressed	36913	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"30-34 years"	"30-34"	"2025 (provisional)"	"2025"	11	36913	29.8	14.9	53.3
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"35-39 years"	"35-39"	"2023"	"2023"	10	35210	28.4	13.6	52.2
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"35-39 years"	"35-39"	"2024"	"2024"	Suppressed	36991	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"35-39 years"	"35-39"	"2025 (provisional)"	"2025"	Suppressed	36991	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"40-44 years"	"40-44"	"2023"	"2023"	Suppressed	33528	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"40-44 years"	"40-44"	"2024"	"2024"	Suppressed	35262	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"40-44 years"	"40-44"	"2025 (provisional)"	"2025"	Suppressed	35262	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"45-49 years"	"45-49"	"2023"	"2023"	Suppressed	27978	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"45-49 years"	"45-49"	"2024"	"2024"	Suppressed	29663	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"45-49 years"	"45-49"	"2025 (provisional)"	"2025"	Suppressed	29663	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"50-54 years"	"50-54"	"2023"	"2023"	Suppressed	23961	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"50-54 years"	"50-54"	"2024"	"2024"	0	24804	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"50-54 years"	"50-54"	"2025 (provisional)"	"2025"	Suppressed	24804	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"55-59 years"	"55-59"	"2023"	"2023"	Suppressed	19632	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"55-59 years"	"55-59"	"2024"	"2024"	Suppressed	20576	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"55-59 years"	"55-59"	"2025 (provisional)"	"2025"	Suppressed	20576	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"60-64 years "	"60-64"	"2023"	"2023"	0	15654	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"60-64 years "	"60-64"	"2024"	"2024"	Suppressed	16605	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"60-64 years "	"60-64"	"2025 (provisional)"	"2025"	0	16605	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"65-69 years"	"65-69"	"2023"	"2023"	0	11076	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"65-69 years"	"65-69"	"2024"	"2024"	0	11979	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"65-69 years"	"65-69"	"2025 (provisional)"	"2025"	Suppressed	11979	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"70-74 years"	"70-74"	"2023"	"2023"	Suppressed	7245	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"70-74 years"	"70-74"	"2024"	"2024"	0	7656	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"70-74 years"	"70-74"	"2025 (provisional)"	"2025"	Suppressed	7656	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"75-79 years"	"75-79"	"2023"	"2023"	0	4312	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"75-79 years"	"75-79"	"2024"	"2024"	0	4846	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"75-79 years"	"75-79"	"2025 (provisional)"	"2025"	Suppressed	4846	Suppressed	Suppressed	Suppressed
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"80-84 years"	"80-84"	"2023"	"2023"	0	2325	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"80-84 years"	"80-84"	"2024"	"2024"	0	2461	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"80-84 years"	"80-84"	"2025 (provisional)"	"2025"	0	2461	0.0	0.0	0.0
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"85-89 years"	"85-89"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"85-89 years"	"85-89"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"85-89 years"	"85-89"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"90-94 years"	"90-94"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"90-94 years"	"90-94"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"90-94 years"	"90-94"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"95-99 years"	"95-99"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"95-99 years"	"95-99"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"95-99 years"	"95-99"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"100+ years"	"100+"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"100+ years"	"100+"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"100+ years"	"100+"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Hispanic or Latino"	"2135-2"	"Male"	"M"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"< 1 year"	"1"	"2023"	"2023"	0	97773	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"< 1 year"	"1"	"2024"	"2024"	0	99914	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	99914	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"1-4 years"	"1-4"	"2023"	"2023"	0	424542	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"1-4 years"	"1-4"	"2024"	"2024"	0	449471	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	449471	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"5-9 years"	"5-9"	"2023"	"2023"	0	599927	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"5-9 years"	"5-9"	"2024"	"2024"	0	626925	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"5-9 years"	"5-9"	"2025 (provisional)"	"2025"	0	626925	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"10-14 years"	"10-14"	"2023"	"2023"	Suppressed	582028	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"10-14 years"	"10-14"	"2024"	"2024"	Suppressed	613730	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"10-14 years"	"10-14"	"2025 (provisional)"	"2025"	Suppressed	613730	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"15-19 years"	"15-19"	"2023"	"2023"	12	605329	2.0	1.0	3.5
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"15-19 years"	"15-19"	"2024"	"2024"	16	633591	2.5	1.4	4.1
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"15-19 years"	"15-19"	"2025 (provisional)"	"2025"	10	633591	1.6	0.8	2.9
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"20-24 years"	"20-24"	"2023"	"2023"	31	660078	4.7	3.2	6.7
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"20-24 years"	"20-24"	"2024"	"2024"	30	740497	4.1	2.7	5.8
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"20-24 years"	"20-24"	"2025 (provisional)"	"2025"	23	740497	3.1	2.0	4.7
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"25-29 years"	"25-29"	"2023"	"2023"	34	769907	4.4	3.1	6.2
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"25-29 years"	"25-29"	"2024"	"2024"	21	857210	2.4	1.5	3.7
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"25-29 years"	"25-29"	"2025 (provisional)"	"2025"	20	857210	2.3	1.4	3.6
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"30-34 years"	"30-34"	"2023"	"2023"	25	919823	2.7	1.8	4.0
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"30-34 years"	"30-34"	"2024"	"2024"	29	990844	2.9	2.0	4.2
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"30-34 years"	"30-34"	"2025 (provisional)"	"2025"	31	990844	3.1	2.1	4.4
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"35-39 years"	"35-39"	"2023"	"2023"	30	935632	3.2	2.2	4.6
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"35-39 years"	"35-39"	"2024"	"2024"	24	1010298	2.4	1.5	3.5
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"35-39 years"	"35-39"	"2025 (provisional)"	"2025"	41	1010298	4.1	2.9	5.5
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"40-44 years"	"40-44"	"2023"	"2023"	50	890878	5.6	4.2	7.4
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"40-44 years"	"40-44"	"2024"	"2024"	30	948499	3.2	2.1	4.5
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"40-44 years"	"40-44"	"2025 (provisional)"	"2025"	30	948499	3.2	2.1	4.5
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"45-49 years"	"45-49"	"2023"	"2023"	36	808682	4.5	3.1	6.2
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"45-49 years"	"45-49"	"2024"	"2024"	22	845934	2.6	1.6	3.9
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"45-49 years"	"45-49"	"2025 (provisional)"	"2025"	32	845934	3.8	2.6	5.3
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"50-54 years"	"50-54"	"2023"	"2023"	21	770366	2.7	1.7	4.2
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"50-54 years"	"50-54"	"2024"	"2024"	24	803643	3.0	1.9	4.4
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"50-54 years"	"50-54"	"2025 (provisional)"	"2025"	25	803643	3.1	2.0	4.6
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"55-59 years"	"55-59"	"2023"	"2023"	19	661788	2.9	1.7	4.5
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"55-59 years"	"55-59"	"2024"	"2024"	26	693187	3.8	2.5	5.5
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"55-59 years"	"55-59"	"2025 (provisional)"	"2025"	14	693187	2.0	1.1	3.4
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"60-64 years "	"60-64"	"2023"	"2023"	Suppressed	612625	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"60-64 years "	"60-64"	"2024"	"2024"	10	644474	1.6	0.7	2.9
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"60-64 years "	"60-64"	"2025 (provisional)"	"2025"	15	644474	2.3	1.3	3.8
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"65-69 years"	"65-69"	"2023"	"2023"	11	552839	2.0	1.0	3.6
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"65-69 years"	"65-69"	"2024"	"2024"	16	578310	2.8	1.6	4.5
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"65-69 years"	"65-69"	"2025 (provisional)"	"2025"	Suppressed	578310	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"70-74 years"	"70-74"	"2023"	"2023"	Suppressed	456901	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"70-74 years"	"70-74"	"2024"	"2024"	Suppressed	482611	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"70-74 years"	"70-74"	"2025 (provisional)"	"2025"	Suppressed	482611	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"75-79 years"	"75-79"	"2023"	"2023"	Suppressed	314891	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"75-79 years"	"75-79"	"2024"	"2024"	Suppressed	348199	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"75-79 years"	"75-79"	"2025 (provisional)"	"2025"	Suppressed	348199	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"80-84 years"	"80-84"	"2023"	"2023"	Suppressed	196221	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"80-84 years"	"80-84"	"2024"	"2024"	Suppressed	212080	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"80-84 years"	"80-84"	"2025 (provisional)"	"2025"	Suppressed	212080	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"85-89 years"	"85-89"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"85-89 years"	"85-89"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"85-89 years"	"85-89"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"90-94 years"	"90-94"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"90-94 years"	"90-94"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"90-94 years"	"90-94"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"95-99 years"	"95-99"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"95-99 years"	"95-99"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"95-99 years"	"95-99"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"100+ years"	"100+"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"100+ years"	"100+"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"100+ years"	"100+"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Female"	"F"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"< 1 year"	"1"	"2023"	"2023"	Suppressed	103346	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"< 1 year"	"1"	"2024"	"2024"	Suppressed	106218	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	Suppressed	106218	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"1-4 years"	"1-4"	"2023"	"2023"	0	448761	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"1-4 years"	"1-4"	"2024"	"2024"	0	475284	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	475284	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"5-9 years"	"5-9"	"2023"	"2023"	0	637231	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"5-9 years"	"5-9"	"2024"	"2024"	0	662725	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"5-9 years"	"5-9"	"2025 (provisional)"	"2025"	0	662725	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"10-14 years"	"10-14"	"2023"	"2023"	Suppressed	613455	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"10-14 years"	"10-14"	"2024"	"2024"	Suppressed	647365	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"10-14 years"	"10-14"	"2025 (provisional)"	"2025"	0	647365	0.0	0.0	0.0
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"15-19 years"	"15-19"	"2023"	"2023"	18	622728	2.9	1.7	4.6
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"15-19 years"	"15-19"	"2024"	"2024"	15	657326	2.3	1.3	3.8
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"15-19 years"	"15-19"	"2025 (provisional)"	"2025"	Suppressed	657326	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"20-24 years"	"20-24"	"2023"	"2023"	63	669522	9.4	7.2	12.0
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"20-24 years"	"20-24"	"2024"	"2024"	64	755660	8.5	6.5	10.8
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"20-24 years"	"20-24"	"2025 (provisional)"	"2025"	42	755660	5.6	4.0	7.5
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"25-29 years"	"25-29"	"2023"	"2023"	123	755024	16.3	13.4	19.2
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"25-29 years"	"25-29"	"2024"	"2024"	73	823200	8.9	7.0	11.1
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"25-29 years"	"25-29"	"2025 (provisional)"	"2025"	69	823200	8.4	6.5	10.6
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"30-34 years"	"30-34"	"2023"	"2023"	146	878297	16.6	13.9	19.3
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"30-34 years"	"30-34"	"2024"	"2024"	133	939765	14.2	11.7	16.6
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"30-34 years"	"30-34"	"2025 (provisional)"	"2025"	109	939765	11.6	9.4	13.8
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"35-39 years"	"35-39"	"2023"	"2023"	133	878441	15.1	12.6	17.7
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"35-39 years"	"35-39"	"2024"	"2024"	132	953030	13.9	11.5	16.2
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"35-39 years"	"35-39"	"2025 (provisional)"	"2025"	128	953030	13.4	11.1	15.8
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"40-44 years"	"40-44"	"2023"	"2023"	143	807036	17.7	14.8	20.6
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"40-44 years"	"40-44"	"2024"	"2024"	129	871586	14.8	12.2	17.4
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"40-44 years"	"40-44"	"2025 (provisional)"	"2025"	111	871586	12.7	10.4	15.1
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"45-49 years"	"45-49"	"2023"	"2023"	104	719349	14.5	11.7	17.2
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"45-49 years"	"45-49"	"2024"	"2024"	97	751779	12.9	10.5	15.7
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"45-49 years"	"45-49"	"2025 (provisional)"	"2025"	94	751779	12.5	10.1	15.3
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"50-54 years"	"50-54"	"2023"	"2023"	97	687497	14.1	11.4	17.2
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"50-54 years"	"50-54"	"2024"	"2024"	96	718231	13.4	10.8	16.3
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"50-54 years"	"50-54"	"2025 (provisional)"	"2025"	79	718231	11.0	8.7	13.7
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"55-59 years"	"55-59"	"2023"	"2023"	62	580744	10.7	8.2	13.7
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"55-59 years"	"55-59"	"2024"	"2024"	66	606553	10.9	8.4	13.8
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"55-59 years"	"55-59"	"2025 (provisional)"	"2025"	71	606553	11.7	9.1	14.8
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"60-64 years "	"60-64"	"2023"	"2023"	38	525603	7.2	5.1	9.9
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"60-64 years "	"60-64"	"2024"	"2024"	42	553478	7.6	5.5	10.3
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"60-64 years "	"60-64"	"2025 (provisional)"	"2025"	48	553478	8.7	6.4	11.5
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"65-69 years"	"65-69"	"2023"	"2023"	28	451667	6.2	4.1	9.0
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"65-69 years"	"65-69"	"2024"	"2024"	28	473877	5.9	3.9	8.5
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"65-69 years"	"65-69"	"2025 (provisional)"	"2025"	23	473877	4.9	3.1	7.3
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"70-74 years"	"70-74"	"2023"	"2023"	13	355289	3.7	1.9	6.3
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"70-74 years"	"70-74"	"2024"	"2024"	13	375851	3.5	1.8	5.9
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"70-74 years"	"70-74"	"2025 (provisional)"	"2025"	11	375851	2.9	1.5	5.2
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"75-79 years"	"75-79"	"2023"	"2023"	Suppressed	246510	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"75-79 years"	"75-79"	"2024"	"2024"	Suppressed	269058	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"75-79 years"	"75-79"	"2025 (provisional)"	"2025"	Suppressed	269058	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"80-84 years"	"80-84"	"2023"	"2023"	Suppressed	150633	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"80-84 years"	"80-84"	"2024"	"2024"	Suppressed	161538	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"80-84 years"	"80-84"	"2025 (provisional)"	"2025"	Suppressed	161538	Suppressed	Suppressed	Suppressed
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"85-89 years"	"85-89"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"85-89 years"	"85-89"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"85-89 years"	"85-89"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"90-94 years"	"90-94"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"90-94 years"	"90-94"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"90-94 years"	"90-94"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"95-99 years"	"95-99"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"95-99 years"	"95-99"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"95-99 years"	"95-99"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"100+ years"	"100+"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"100+ years"	"100+"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"100+ years"	"100+"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Hispanic or Latino"	"2186-2"	"Male"	"M"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"< 1 year"	"1"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"< 1 year"	"1"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"1-4 years"	"1-4"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"1-4 years"	"1-4"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"5-9 years"	"5-9"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"5-9 years"	"5-9"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"5-9 years"	"5-9"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"10-14 years"	"10-14"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"10-14 years"	"10-14"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"10-14 years"	"10-14"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"15-19 years"	"15-19"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"15-19 years"	"15-19"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"15-19 years"	"15-19"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"20-24 years"	"20-24"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"20-24 years"	"20-24"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"20-24 years"	"20-24"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"25-29 years"	"25-29"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"25-29 years"	"25-29"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"25-29 years"	"25-29"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"30-34 years"	"30-34"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"30-34 years"	"30-34"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"30-34 years"	"30-34"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"35-39 years"	"35-39"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"35-39 years"	"35-39"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"35-39 years"	"35-39"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"40-44 years"	"40-44"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"40-44 years"	"40-44"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"40-44 years"	"40-44"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"45-49 years"	"45-49"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"45-49 years"	"45-49"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"45-49 years"	"45-49"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"50-54 years"	"50-54"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"50-54 years"	"50-54"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"50-54 years"	"50-54"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"55-59 years"	"55-59"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"55-59 years"	"55-59"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"55-59 years"	"55-59"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"60-64 years "	"60-64"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"60-64 years "	"60-64"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"60-64 years "	"60-64"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"65-69 years"	"65-69"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"65-69 years"	"65-69"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"65-69 years"	"65-69"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"70-74 years"	"70-74"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"70-74 years"	"70-74"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"70-74 years"	"70-74"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"75-79 years"	"75-79"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"75-79 years"	"75-79"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"75-79 years"	"75-79"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"80-84 years"	"80-84"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"80-84 years"	"80-84"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"80-84 years"	"80-84"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"85-89 years"	"85-89"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"85-89 years"	"85-89"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"85-89 years"	"85-89"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"90-94 years"	"90-94"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"90-94 years"	"90-94"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"90-94 years"	"90-94"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"95-99 years"	"95-99"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"95-99 years"	"95-99"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"95-99 years"	"95-99"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"100+ years"	"100+"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"100+ years"	"100+"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"100+ years"	"100+"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"Not Stated"	"NS"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Female"	"F"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"< 1 year"	"1"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"< 1 year"	"1"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"< 1 year"	"1"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"1-4 years"	"1-4"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"1-4 years"	"1-4"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"1-4 years"	"1-4"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"5-9 years"	"5-9"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"5-9 years"	"5-9"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"5-9 years"	"5-9"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"10-14 years"	"10-14"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"10-14 years"	"10-14"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"10-14 years"	"10-14"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"15-19 years"	"15-19"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"15-19 years"	"15-19"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"15-19 years"	"15-19"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"20-24 years"	"20-24"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"20-24 years"	"20-24"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"20-24 years"	"20-24"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"25-29 years"	"25-29"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"25-29 years"	"25-29"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"25-29 years"	"25-29"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"30-34 years"	"30-34"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"30-34 years"	"30-34"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"30-34 years"	"30-34"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"35-39 years"	"35-39"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"35-39 years"	"35-39"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"35-39 years"	"35-39"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"40-44 years"	"40-44"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"40-44 years"	"40-44"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"40-44 years"	"40-44"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"45-49 years"	"45-49"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"45-49 years"	"45-49"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"45-49 years"	"45-49"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"50-54 years"	"50-54"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"50-54 years"	"50-54"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"50-54 years"	"50-54"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"55-59 years"	"55-59"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"55-59 years"	"55-59"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"55-59 years"	"55-59"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"60-64 years "	"60-64"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"60-64 years "	"60-64"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"60-64 years "	"60-64"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"65-69 years"	"65-69"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"65-69 years"	"65-69"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"65-69 years"	"65-69"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"70-74 years"	"70-74"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"70-74 years"	"70-74"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"70-74 years"	"70-74"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"75-79 years"	"75-79"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"75-79 years"	"75-79"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"75-79 years"	"75-79"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"80-84 years"	"80-84"	"2023"	"2023"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"80-84 years"	"80-84"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"80-84 years"	"80-84"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"85-89 years"	"85-89"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"85-89 years"	"85-89"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"85-89 years"	"85-89"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"90-94 years"	"90-94"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"90-94 years"	"90-94"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"90-94 years"	"90-94"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"95-99 years"	"95-99"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"95-99 years"	"95-99"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"95-99 years"	"95-99"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"100+ years"	"100+"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"100+ years"	"100+"	"2024"	"2024"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"100+ years"	"100+"	"2025 (provisional)"	"2025"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"Not Stated"	"NS"	"2023"	"2023"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"Not Stated"	"NS"	"2024"	"2024"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Not Stated"	"NS"	"Male"	"M"	"Not Stated"	"NS"	"2025 (provisional)"	"2025"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+"---"
+"Dataset: Provisional Mortality Statistics, 2018 through Last Week"
+"Query Parameters:"
+"Title: provisional_national_api_annual_2023_2025_all_drugs"
+"MCD - ICD-10 Codes: T36-T50 (Poisoning by drugs, medicaments and biological substances)"
+"Single Race 6: Asian; Native Hawaiian or Other Pacific Islander"
+"UCD - Drug/Alcohol Induced Causes: Drug poisonings (overdose) Unintentional (X40-X44); Drug poisonings (overdose) Suicide"
+"(X60-X64); Drug poisonings (overdose) Homicide (X85); Drug poisonings (overdose) Undetermined (Y10-Y14)"
+"Year/Month: 2023; 2024; 2025 (provisional)"
+"Group By: Hispanic Origin; Sex; Five-Year Age Groups; Year"
+"Show Totals: Disabled"
+"Show Zero Values: True"
+"Show Suppressed: True"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/mcd-provisional.html for more information."
+"---"
+"Query Date: Dec 2, 2026 4:59:01 AM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Provisional Mortality on CDC WONDER Online Database. Data are from the final Multiple Cause of Death Files, 2018-2024,"
+"and from provisional data for years 2025 and later, as compiled from data provided by the 57 vital statistics jurisdictions"
+"through the Vital Statistics Cooperative Program. Accessed at http://wonder.cdc.gov/mcd-icd10-provisional.html on Dec 2, 2026"
+"4:59:01 AM"
+"---"
+Messages:
+"1. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"---"
+Caveats:
+"1. Population and rates are labeled 'Not Applicable' when they include a subset of ages 85-100+ because populations are not"
+"available for those ages. More information: http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Ages 85-100."
+"2. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Assurance of Confidentiality."
+"3. Deaths of persons with Age ""Not Stated"" are included in ""All"" counts and rates, but are not distributed among age groups,"
+"so are not included in age-specific counts, age-specific rates or in any age-adjusted rates. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Not Stated."
+"4. Deaths of persons with Hispanic origin ""Not Stated"" are included in ""All"" counts and rates, but are not distributed among"
+"Hispanic Origin groups, so are not included in the Hispanic Origin specific counts and rates. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Not Stated."
+"5. Information included on the death certificate about the race and Hispanic ethnicity of the decedent is reported by the"
+"funeral director as provided by an informant, often the surviving next of kin, or, in the absence of an informant, on the basis"
+"of observation. Race and ethnicity information from the census is by self-report. To the extent that race and Hispanic origin"
+"are inconsistent between these two data sources, death rates will be biased. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Racial Differences."
+"6. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Confidence-Intervals."
+"7. The population estimates for years 2022 - 2026 are from separate series of estimates based on the Modified Blended Base"
+"produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The Modified Blended Base consists of"
+"the blend of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020"
+"Census data from the internal Census Edited File (CEF). Each subsequent series of estimates adjusts the methodology. The"
+"population figures for years 2024 and later are single-race estimates of the July 1 resident population, from the Vintage 2024"
+"postcensal series released by the Census Bureau on June 26, 2025. The population figures for year 2023 are single-race estimates"
+"of the July 1 resident population, from the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. The"
+"population figures for year 2022 are single-race estimates of the July 1 resident population, from the Vintage 2022 postcensal"
+"series released by the Census Bureau on June 22, 2023. The population figures for year 2021 are single-race estimates of the"
+"July 1 resident population, based on the Blended Base produced by the US Census Bureau in lieu of the April 1, 2020 decennial"
+"population count, from the Vintage 2021 postcensal series released by the Census Bureau on June 30, 2022. The population figures"
+"for year 2020 are single-race estimates of the July 1 resident population, from the Vintage 2020 postcensal series based on"
+"April 2010 Census, released by the Census Bureau on July 27, 2021. The population figures for year 2019 are single-race"
+"estimates of the July 1 resident population, from the Vintage 2019 postcensal series based on April 2010 Census, released by the"
+"Census Bureau on June 25, 2020. The population figures for year 2018 are single-race estimates of the July 1 resident"
+"population, from the Vintage 2018 postcensal series based on April 2010 Census, released by the Census Bureau on June 20, 2019."
+"The July 1, 2020 annual Puerto Rico municipio resident population estimates by age and sex from the Census Bureau's ""Vintage"
+"2020"" postcensal series released by the Census Bureau on June 17, 2021 are denominators for calculating rates for deaths of"
+"Puerto Rico residents in year 2020. The July 1, 2021 annual Puerto Rico municipio resident population estimates by age and sex"
+"from the Census Bureau's ""Vintage 2021"" postcensal series released by the Census Bureau on June 30, 2022 are denominators for"
+"calculating rates for deaths of Puerto Rico residents in year 2021. The July 1, 2022 annual Puerto Rico municipio resident"
+"population estimates by age and sex from the Census Bureau's ""Vintage 2022"" postcensal series released by the Census Bureau on"
+"June 22, 2023 are denominators for calculating rates for deaths of Puerto Rico residents in year 2022. The July 1, 2023 annual"
+"Puerto Rico municipio resident population estimates by age and sex from the Census Bureau's ""Vintage 2023"" postcensal series"
+"released by the Census Bureau on June 27, 2024 are denominators for calculating rates for deaths of Puerto Rico residents in"
+"year 2023, and for the provisional mortality updates for deaths of Puerto Rico residents in year 2024 and later. Population"
+"denominators are also updated annually for prior vintages, therefore death rates may differ slightly from the previously"
+"published numbers in NVSR Deaths: Final Data for 2020-2022. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Dates-of-Population-Updates."
+"8. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Age"
+"Group."
+"9. Connecticut population estimates for 2022 and later years are reported for 9 planning regions as county equivalent areas,"
+"instead of the former 8 legacy counties in the Vintage 2022 postcensal series released by the Census Bureau on June 22, 2023,"
+"and in the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. Populations estimates for the former"
+"counties are not available for 2022 and later years. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Connecticut-2022."
+"10. After the creation of the final 2023 dataset, North Carolina updated the cause of death information for over 900 death"
+"certificates to include a cause of death code indicating drug overdose (ICD-10 underlying cause-of-death codes: X40-X44,"
+"X60-X64, X85, and Y10-Y14). Jurisdictions can continue to update death certificates after the closing of the mortality file. As"
+"a result, users should consider that the actual death count for drug overdose deaths for North Carolina in 2023 is over 4,400"
+"deaths, with a crude rate of approximately 41.0 per 100,000 population, and an age-adjusted rate of approximately 42.1 per"
+"100,000 population. These deaths will not be updated on the final mortality datasets."
+"11. Deaths of US and Puerto Rico residents are reported here. US totals include deaths for US residents that died in the US."
+"Puerto Rico death totals include only deaths for Puerto Rican residents that died in Puerto Rico. The number of deaths reported"
+"on CDC WONDER may differ from other reports due to the exclusion of deaths of persons residing outside the US and Puerto Rico."
+"12. Deaths occurring through November 21, 2026 as of November 29, 2026."

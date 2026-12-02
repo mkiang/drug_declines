@@ -13,6 +13,23 @@ knitr::opts_chunk$set(
 )
 ```
 
+```{r, include = FALSE}
+## Link to the current provisional supplement, rendered by htmlpreview
+SUPPLEMENT_HTML <- fs::dir_ls(
+    here::here("qmds", "provisional"),
+    glob = "*90_provisional_declines_*.html"
+) |>
+    fs::path_file()
+if (length(SUPPLEMENT_HTML) != 1) {
+    stop("Expected one current supplement HTML in qmds/provisional")
+}
+SUPPLEMENT_URL <- paste0(
+    "https://htmlpreview.github.io/?",
+    "https://github.com/mkiang/drug_declines/blob/main/qmds/provisional/",
+    SUPPLEMENT_HTML
+)
+```
+
 ## Racial and geographic inequities during periods of declining drug overdose mortality rates
 
 <img src="./plots/fig02_race_contributions.jpg" width="750px" style="display: block; margin: auto;" />
@@ -25,6 +42,14 @@ The full citation is:
 
 The code and data as they stood at publication are in the [`at-publication`](https://github.com/mkiang/drug_declines/releases/tag/at-publication) release. We may update this repository with more recent analyses as new data become available, so results from the current version may differ from the paper.
 
+## Updated analyses with provisional data (unpublished)
+
+We also created a (not peer-reviewed) unpublished supplement that applies the paper's decomposition to more recent provisional death data from [CDC WONDER](https://wonder.cdc.gov/mcd-icd10-provisional.html). 
+
+It extends our analyses to the 2024-2025 decline as well as the decline from the latest 12 months available (compared to the 12 months earlier), which we will update regularly. You can [view the current version](`r SUPPLEMENT_URL`) in a browser or download its HTML and Word files from [`./qmds/provisional`](./qmds/provisional).
+
+Note that provisional counts change as death records are completed, so these results may differ from the final data and from the paper. We had to adapt our method (which used individual-level data) to the aggregated and suppressed provisional data, so the method is not identical. Details are described in the appendix of the document. 
+
 ## Issues
 
 Please report issues via email or the [issues page](https://github.com/mkiang/drug_declines/issues).
@@ -33,13 +58,13 @@ Please report issues via email or the [issues page](https://github.com/mkiang/dr
 
 All code can be found in the `./code` folder and is designed to be run sequentially. The first few lines of each code file contain a brief description of the tasks related to that file.
 
-- **`./code`**: Contains all analytic code. Scripts `01` through `04` ingest death data, population data, and compute overdispersion parameters. Scripts `05` through `07` run Monte Carlo simulations of age-standardized rates and Kitagawa decompositions. Scripts `08` through `12` perform different analyses (geographic concentration, equity metrics, ecological correlations with MSR spatial adjustment). Scripts `13` through `26` generate all manuscript figures. The `utils.R` file contains shared utility functions and `mk_nytimes.R` contains the custom ggplot2 theme.
+- **`./code`**: Contains all analytic code. Scripts `01` through `04` ingest death data, population data, and compute overdispersion parameters. Scripts `05` through `07` run Monte Carlo simulations of age-standardized rates and Kitagawa decompositions. Scripts `08` through `12` perform different analyses (geographic concentration, equity metrics, ecological correlations with MSR spatial adjustment). Scripts `13` through `26` generate all manuscript figures. Scripts `90` through `98` produce the unpublished provisional supplement. The `utils.R` file contains shared utility functions and `mk_nytimes.R` contains the custom ggplot2 theme.
 - **`./data`**: Contains processed analysis-ready data files (RDS format). These are the intermediate outputs used by figure scripts and QMD table files.
-- **`./data_raw`**: Contains publicly available raw data (SEER bridged-race population estimates). See `./data_raw/README.md` for sources and access dates.
+- **`./data_raw`**: Contains publicly available raw data (SEER bridged-race population estimates, plus the CDC WONDER exports, Census Bureau population estimates, and NCHS provisional overdose counts used by the provisional supplement). See `./data_raw/README.md` for sources and access dates.
 - **`./data_private`**: Contains restricted-use NCHS multiple cause-of-death data and derived files. These files are **not included in this repository** due to data use agreement restrictions. See the **Reproducibility** section below.
 - **`./output`**: Contains CSV representations of all figures (plotted data only), and a `tables/` subfolder with CSV and XLSX twins of every rendered table.
 - **`./plots`**: Contains all manuscript figures in PDF (vector) and JPG formats.
-- **`./qmds`**: Contains Quarto documents that generate inline manuscript numbers (`00`) and all supplemental tables (`01`-`17`).
+- **`./qmds`**: Contains Quarto documents that generate inline manuscript numbers (`00`) and all supplemental tables (`01`-`17`). The `provisional/` subfolder holds the unpublished provisional supplement.
 - **`./temp_output`**: Contains Monte Carlo simulation parquets (age-standardized rates, decomposition batches, MSR permutation bounds). This folder is large and **not included on GitHub**.
 - The project root also contains `_quarto.yml` and `_quarto_param_qmds.sh` files, which are helpful for generating all Tables and eTables.
 
@@ -61,6 +86,7 @@ The analytic pipeline in the `./code` folder is designed to have each file run s
 - **`12_adjust_correlations_msr.R`**: Combines geographic and fentanyl correlation results and applies Benjamini-Hochberg FDR correction.
 - **`13` to `15`**: Figures 1 to 5 for the main manuscript (`15` emits Figures 3, 4, and 5, one per decline period).
 - **`16` to `26`**: eFigures 1 to 14 for supplemental materials.
+- **`90` to `98`**: The unpublished provisional supplement (CDC WONDER ingest, Census Bureau and VSRR downloads, simulations, summaries, and validation against the paper).
 
 ### `./qmds` folder
 
@@ -77,6 +103,7 @@ You can render all related tables (including the parameterized tables) by runnin
 - **`15`**: eTables 19-21 — ecological correlations.
 - **`16`**: eTable 22 — fentanyl market duration threshold sensitivity.
 - **`17`**: eTable 23 — substances involved in drug deaths.
+- **`provisional/`**: The unpublished provisional supplement. Run `quarto render` inside this folder to build its HTML and Word files.
 
 ## Authors (alphabetical)
 

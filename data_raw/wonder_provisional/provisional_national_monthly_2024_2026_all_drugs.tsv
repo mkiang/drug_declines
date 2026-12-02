@@ -1,0 +1,82 @@
+"Notes"	"Month"	"Month Code"	Deaths	Population	Crude Rate	Crude Rate Lower 95% Confidence Interval	Crude Rate Upper 95% Confidence Interval
+	"Jan., 2024"	"2024/01"	7920	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Feb., 2024"	"2024/02"	7270	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mar., 2024"	"2024/03"	7359	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Apr., 2024"	"2024/04"	7114	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"May, 2024"	"2024/05"	7136	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Jun., 2024"	"2024/06"	6984	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Jul., 2024"	"2024/07"	6848	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Aug., 2024"	"2024/08"	6276	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Sep., 2024"	"2024/09"	5573	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oct., 2024"	"2024/10"	5631	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nov., 2024"	"2024/11"	5449	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Dec., 2024"	"2024/12"	5803	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Jan., 2025 (provisional)"	"2025/01"	6403	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Feb., 2025 (provisional)"	"2025/02"	5803	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mar., 2025 (provisional)"	"2025/03"	6609	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Apr., 2025 (provisional)"	"2025/04"	6079	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"May., 2025 (provisional)"	"2025/05"	6063	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Jun., 2025 (provisional)"	"2025/06"	6033	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Jul., 2025 (provisional)"	"2025/07"	6005	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Aug., 2025 (provisional)"	"2025/08"	5700	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Sep., 2025 (provisional)"	"2025/09"	5153	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oct., 2025 (provisional)"	"2025/10"	5187	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nov., 2025 (provisional)"	"2025/11"	5103	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Dec., 2025 (provisional)"	"2025/12"	5484	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Jan., 2026 (provisional)"	"2026/01"	5432	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Feb., 2026 (provisional and partial)"	"2026/02"	5148	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Mar., 2026 (provisional and partial)"	"2026/03"	5355	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Apr., 2026 (provisional and partial)"	"2026/04"	5069	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"May., 2026 (provisional and partial)"	"2026/05"	5073	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Jun., 2026 (provisional and partial)"	"2026/06"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Jul., 2026 (provisional and partial)"	"2026/07"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Aug., 2026 (provisional and partial)"	"2026/08"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Sep., 2026 (provisional and partial)"	"2026/09"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Oct., 2026 (provisional and partial)"	"2026/10"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Nov., 2026 (provisional and partial)"	"2026/11"	0	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+"---"
+"Dataset: Provisional Mortality Statistics, 2018 through Last Week"
+"Query Parameters:"
+"Title: provisional_national_monthly_2024_2026_all_drugs"
+"MCD - ICD-10 Codes: T36-T50 (Poisoning by drugs, medicaments and biological substances)"
+"UCD - Drug/Alcohol Induced Causes: Drug poisonings (overdose) Unintentional (X40-X44); Drug poisonings (overdose) Suicide"
+"(X60-X64); Drug poisonings (overdose) Homicide (X85); Drug poisonings (overdose) Undetermined (Y10-Y14)"
+"Year/Month: 2024; 2025 (provisional); 2026 (provisional and partial)"
+"Group By: Month"
+"Show Totals: False"
+"Show Zero Values: True"
+"Show Suppressed: True"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/mcd-provisional.html for more information."
+"---"
+"Query Date: Dec 2, 2026 5:06:48 AM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Provisional Mortality on CDC WONDER Online Database. Data are from the final Multiple Cause of Death Files, 2018-2024,"
+"and from provisional data for years 2025 and later, as compiled from data provided by the 57 vital statistics jurisdictions"
+"through the Vital Statistics Cooperative Program. Accessed at http://wonder.cdc.gov/mcd-icd10-provisional.html on Dec 2, 2026"
+"5:06:48 AM"
+"---"
+Caveats:
+"1. Population and rates are labeled 'Not Applicable' when location of Death's Occurrence, Autopsy, Place of Death, Weekday or"
+"Month are grouped by or limited, due to lack of a valid population. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#NotApplicableRates."
+"2. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Confidence-Intervals."
+"3. Connecticut population estimates for 2022 and later years are reported for 9 planning regions as county equivalent areas,"
+"instead of the former 8 legacy counties in the Vintage 2022 postcensal series released by the Census Bureau on June 22, 2023,"
+"and in the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. Populations estimates for the former"
+"counties are not available for 2022 and later years. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Connecticut-2022."
+"4. After the creation of the final 2023 dataset, North Carolina updated the cause of death information for over 900 death"
+"certificates to include a cause of death code indicating drug overdose (ICD-10 underlying cause-of-death codes: X40-X44,"
+"X60-X64, X85, and Y10-Y14). Jurisdictions can continue to update death certificates after the closing of the mortality file. As"
+"a result, users should consider that the actual death count for drug overdose deaths for North Carolina in 2023 is over 4,400"
+"deaths, with a crude rate of approximately 41.0 per 100,000 population, and an age-adjusted rate of approximately 42.1 per"
+"100,000 population. These deaths will not be updated on the final mortality datasets."
+"5. Deaths of US and Puerto Rico residents are reported here. US totals include deaths for US residents that died in the US."
+"Puerto Rico death totals include only deaths for Puerto Rican residents that died in Puerto Rico. The number of deaths reported"
+"on CDC WONDER may differ from other reports due to the exclusion of deaths of persons residing outside the US and Puerto Rico."
+"6. Deaths occurring through November 21, 2026 as of November 29, 2026."

@@ -14,6 +14,8 @@ manuscript/**
 !data_private/README.md
 temp_output/age_std_rates**
 temp_output/decomposition_sims**
+temp_output/provisional_sims**
+temp_output/provisional_review**
 temp_output/fentanyl_msr**
 /qmds/cache/**
 /qmds/_old**
@@ -135,3 +137,5 @@ $RECYCLE.BIN/
 /.quarto/
 **/*.quarto_ipynb
 .positai
+data_raw/wonder_provisional/_saved_urls.tsv
+data_raw/wonder_provisional/_state_saved_urls.tsv

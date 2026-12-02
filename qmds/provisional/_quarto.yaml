@@ -1,0 +1,4 @@
+# Named .yaml so here::here() still finds the repository root
+project:
+  type: default
+  execute-dir: project
